@@ -1,0 +1,8 @@
+Unmodified copy of the authors' official QPA code.
+Source:  https://github.com/CYLphysics/QPA   (branch main)
+Commit:  f98604f6137caa4445764501bd4cb77751fd7155  (2025-11-17)
+Copied:  2026-11-17
+Paper:   Liu, Yang, Goan, Hsieh, "A Quantum Circuit-Based Compression Perspective
+         for Parameter-Efficient Learning", ICLR 2025, arXiv:2410.09846
+Backend: TorchQuantum 0.1.7 (not included; install per README.md)
+Do not edit files in this folder. EQPA changes go in a separate copy.

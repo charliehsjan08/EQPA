@@ -1,0 +1,18 @@
+FD check qpa: max |adjoint - FD| = 2.74e-10
+FD check eqpa: max |adjoint - FD| = 2.35e-10
+qpa  zz   n=10 L=  1 P=   10  Var_mean=4.913e-02  Var_mid=1.335e-33  (0.4s)
+qpa  zz   n=10 L=  2 P=   20  Var_mean=3.606e-02  Var_mid=1.491e-33  (0.8s)
+qpa  zz   n=10 L=  4 P=   40  Var_mean=2.210e-02  Var_mid=7.133e-02  (1.6s)
+qpa  zz   n=10 L=  8 P=   80  Var_mean=7.399e-03  Var_mid=2.476e-02  (3.2s)
+qpa  zz   n=10 L= 16 P=  160  Var_mean=8.557e-04  Var_mid=1.316e-03  (6.4s)
+qpa  zz   n=10 L= 32 P=  320  Var_mean=8.240e-04  Var_mid=9.259e-04  (12.8s)
+qpa  zz   n=10 L= 64 P=  640  Var_mean=8.982e-04  Var_mid=9.347e-04  (25.7s)
+qpa  zz   n=10 L=128 P= 1280  Var_mean=9.336e-04  Var_mid=1.104e-03  (50.4s)
+eqpa zz   n=10 L=  1 P=   19  Var_mean=3.293e-02  Var_mid=1.787e-01  (0.7s)
+eqpa zz   n=10 L=  2 P=   38  Var_mean=2.869e-02  Var_mid=1.250e-01  (1.4s)
+eqpa zz   n=10 L=  4 P=   76  Var_mean=2.500e-02  Var_mid=1.214e-01  (2.9s)
+eqpa zz   n=10 L=  8 P=  152  Var_mean=2.032e-02  Var_mid=8.842e-02  (5.9s)
+eqpa zz   n=10 L= 16 P=  304  Var_mean=1.591e-02  Var_mid=5.862e-02  (11.8s)
+eqpa zz   n=10 L= 32 P=  608  Var_mean=1.213e-02  Var_mid=3.627e-02  (23.9s)
+eqpa zz   n=10 L= 64 P= 1216  Var_mean=9.966e-03  Var_mid=1.830e-02  (47.8s)
+eqpa zz   n=10 L=128 P= 2432  Var_mean=9.691e-03  Var_mid=1.286e-02  (94.6s)

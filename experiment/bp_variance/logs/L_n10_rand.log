@@ -1,0 +1,18 @@
+FD check qpa: max |adjoint - FD| = 2.69e-10
+FD check eqpa: max |adjoint - FD| = 3.12e-10
+qpa  rand n=10 L=  1 P=   10  Var_mean=1.813e-02  Var_mid=1.884e-02  (0.4s)
+qpa  rand n=10 L=  2 P=   20  Var_mean=6.713e-03  Var_mid=6.901e-03  (0.8s)
+qpa  rand n=10 L=  4 P=   40  Var_mean=2.851e-03  Var_mid=2.950e-03  (1.6s)
+qpa  rand n=10 L=  8 P=   80  Var_mean=1.241e-03  Var_mid=1.357e-03  (3.2s)
+qpa  rand n=10 L= 16 P=  160  Var_mean=9.768e-04  Var_mid=9.215e-04  (6.5s)
+qpa  rand n=10 L= 32 P=  320  Var_mean=9.706e-04  Var_mid=9.544e-04  (12.8s)
+qpa  rand n=10 L= 64 P=  640  Var_mean=9.719e-04  Var_mid=9.178e-04  (25.6s)
+qpa  rand n=10 L=128 P= 1280  Var_mean=9.707e-04  Var_mid=1.014e-03  (50.6s)
+eqpa rand n=10 L=  1 P=   19  Var_mean=7.682e-04  Var_mid=7.475e-04  (0.7s)
+eqpa rand n=10 L=  2 P=   38  Var_mean=8.362e-04  Var_mid=6.903e-04  (1.4s)
+eqpa rand n=10 L=  4 P=   76  Var_mean=8.595e-04  Var_mid=7.526e-04  (2.9s)
+eqpa rand n=10 L=  8 P=  152  Var_mean=7.571e-04  Var_mid=6.210e-04  (5.9s)
+eqpa rand n=10 L= 16 P=  304  Var_mean=6.932e-04  Var_mid=6.343e-04  (12.0s)
+eqpa rand n=10 L= 32 P=  608  Var_mean=6.689e-04  Var_mid=6.777e-04  (23.7s)
+eqpa rand n=10 L= 64 P= 1216  Var_mean=6.454e-04  Var_mid=6.405e-04  (48.0s)
+eqpa rand n=10 L=128 P= 2432  Var_mean=6.512e-04  Var_mid=5.715e-04  (95.0s)

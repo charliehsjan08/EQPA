@@ -1,0 +1,43 @@
+index, name, memory.total [MiB]
+0, NVIDIA H200, 143771 MiB
+1, NVIDIA H200, 143771 MiB
+2, NVIDIA H200, 143771 MiB
+3, NVIDIA H200, 143771 MiB
+4, NVIDIA H200, 143771 MiB
+5, NVIDIA H200, 143771 MiB
+started row 18 on GPU 0: 18	lora	1	0	10
+started row 19 on GPU 1: 19	lora	2	0	10
+started row 20 on GPU 2: 20	lora	4	0	10
+started row 21 on GPU 3: 21	lora	8	0	10
+started row 22 on GPU 4: 22	lora	16	0	10
+started row 23 on GPU 5: 23	lora	32	0	10
+started row 29 on GPU 0: 29	qpa	4	65536	10
+started row 28 on GPU 1: 28	qpa	4	32768	10
+started row 27 on GPU 2: 27	qpa	4	16258	10
+started row 26 on GPU 3: 26	qpa	4	8192	10
+started row 25 on GPU 4: 25	qpa	4	4096	10
+started row 24 on GPU 5: 24	qpa	4	1024	10
+started row 30 on GPU 0: 30	eqpa	4	1024	10
+started row 31 on GPU 1: 31	eqpa	4	4096	10
+started row 32 on GPU 2: 32	eqpa	4	8192	10
+started row 33 on GPU 3: 33	eqpa	4	16258	10
+started row 34 on GPU 4: 34	eqpa	4	32768	10
+started row 35 on GPU 5: 35	eqpa	4	65536	10
+row 18 done: FINAL w10 lora_r1 | test loss 0.368292 | test perplexity 1.445265
+row 19 done: FINAL w10 lora_r2 | test loss 0.357075 | test perplexity 1.429143
+row 20 done: FINAL w10 lora_r4 | test loss 0.349969 | test perplexity 1.419024
+row 21 done: FINAL w10 lora_r8 | test loss 0.346528 | test perplexity 1.414149
+row 22 done: FINAL w10 lora_r16 | test loss 0.344139 | test perplexity 1.410774
+row 23 done: FINAL w10 lora_r32 | test loss 0.342376 | test perplexity 1.408290
+row 29 done: FINAL w10 qpa_n65536 | test loss 0.353526 | test perplexity 1.424080
+row 28 done: FINAL w10 qpa_n32768 | test loss 0.355137 | test perplexity 1.426376
+row 27 done: FINAL w10 qpa_n16258 | test loss 0.355177 | test perplexity 1.426433
+row 26 done: FINAL w10 qpa_n8192 | test loss 0.355138 | test perplexity 1.426378
+row 25 done: FINAL w10 qpa_n4096 | test loss 0.359874 | test perplexity 1.433149
+row 24 done: FINAL w10 qpa_n1024 | test loss 0.370430 | test perplexity 1.448357
+row 30 done: FINAL w10 eqpa_n1024 | test loss 0.369900 | test perplexity 1.447589
+row 31 done: FINAL w10 eqpa_n4096 | test loss 0.360708 | test perplexity 1.434345
+row 32 done: FINAL w10 eqpa_n8192 | test loss 0.354845 | test perplexity 1.425960
+row 33 done: FINAL w10 eqpa_n16258 | test loss 0.354469 | test perplexity 1.425423
+row 34 done: FINAL w10 eqpa_n32768 | test loss 0.355437 | test perplexity 1.426804
+row 35 done: FINAL w10 eqpa_n65536 | test loss 0.353595 | test perplexity 1.424179

@@ -1,0 +1,132 @@
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 16.12244747095974,
+  "completed_epochs": 5,
+  "global_step": 183590,
+  "final_test_loss": 0.3540521858571189,
+  "final_test_perplexity": 1.4248295404905764,
+  "total_training_seconds": 25418.61067190609,
+  "total_evaluation_seconds": 1959.105844050995,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 36718,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 1.181968745648218,
+        "last_loss": 1.1071703433990479,
+        "seconds": 4883.846324217971,
+        "seconds_per_update": 0.13300959540873608,
+        "median_seconds_per_update": 0.13277553749503568,
+        "peak_allocated_GiB": 11.656164646148682,
+        "quantum_gradient_norm": 1.889039665926317,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.3885705272836791,
+        "perplexity": 1.4748709984420287,
+        "batches": 2179,
+        "seconds": 390.52826525398996,
+        "seconds_per_batch": 0.1792236187489628,
+        "peak_allocated_GiB": 12.883100509643555
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 73436,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.37033275690209133,
+        "last_loss": 0.01417511235922575,
+        "seconds": 5044.209830369044,
+        "seconds_per_update": 0.13737703116643182,
+        "median_seconds_per_update": 0.13371527701383457,
+        "peak_allocated_GiB": 11.656164646148682,
+        "quantum_gradient_norm": 0.035988766192917854,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.36072161921974016,
+        "perplexity": 1.434364105895783,
+        "batches": 2179,
+        "seconds": 393.2978644450195,
+        "seconds_per_batch": 0.18049466013998142,
+        "peak_allocated_GiB": 12.883100509643555
+      }
+    },
+    {
+      "epoch": 3,
+      "global_step": 110154,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.35971373757272385,
+        "last_loss": 0.7447232604026794,
+        "seconds": 5182.098628682026,
+        "seconds_per_update": 0.14113237727223776,
+        "median_seconds_per_update": 0.14099611050914973,
+        "peak_allocated_GiB": 11.656164646148682,
+        "quantum_gradient_norm": 0.0006713128350370524,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.3562619862706153,
+        "perplexity": 1.4279816108388068,
+        "batches": 2179,
+        "seconds": 392.6119582760148,
+        "seconds_per_batch": 0.1801798798880288,
+        "peak_allocated_GiB": 12.883100509643555
+      }
+    },
+    {
+      "epoch": 4,
+      "global_step": 146872,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.35679474495370794,
+        "last_loss": 0.07492530345916748,
+        "seconds": 5171.880147475051,
+        "seconds_per_update": 0.14085408103586936,
+        "median_seconds_per_update": 0.14067431149305776,
+        "peak_allocated_GiB": 11.656164646148682,
+        "quantum_gradient_norm": 0.1744857968057318,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.3545832520495278,
+        "perplexity": 1.4255864202483133,
+        "batches": 2179,
+        "seconds": 392.5332206549938,
+        "seconds_per_batch": 0.18014374513767498,
+        "peak_allocated_GiB": 12.883100509643555
+      }
+    },
+    {
+      "epoch": 5,
+      "global_step": 183590,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.3556778302593349,
+        "last_loss": 0.09561080485582352,
+        "seconds": 5136.575741162,
+        "seconds_per_update": 0.13989257969284818,
+        "median_seconds_per_update": 0.14039112100726925,
+        "peak_allocated_GiB": 11.656164646148682,
+        "quantum_gradient_norm": 0.02888520485382151,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.3540521858571189,
+        "perplexity": 1.4248295404905764,
+        "batches": 2179,
+        "seconds": 390.13453542097704,
+        "seconds_per_batch": 0.17904292584716708,
+        "peak_allocated_GiB": 12.883100509643555
+      }
+    }
+  ],
+  "resumed_from": null,
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 27394.220493428,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}

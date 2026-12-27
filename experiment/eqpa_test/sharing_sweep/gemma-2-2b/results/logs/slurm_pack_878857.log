@@ -1,0 +1,29 @@
+index, name, memory.total [MiB]
+0, NVIDIA H200, 143771 MiB
+1, NVIDIA H200, 143771 MiB
+2, NVIDIA H200, 143771 MiB
+3, NVIDIA H200, 143771 MiB
+started row 0 on GPU 0: 0	eqpa_v2	4	1024	0
+started row 1 on GPU 1: 1	eqpa_v2	4	4096	0
+started row 2 on GPU 2: 2	eqpa_v2	4	8192	0
+started row 3 on GPU 3: 3	eqpa_v2	4	16258	0
+started row 4 on GPU 0: 4	eqpa_v2	4	32768	0
+started row 5 on GPU 1: 5	eqpa_v2	4	65536	0
+started row 6 on GPU 2: 6	eqpa_v2	4	1024	0.25
+started row 7 on GPU 3: 7	eqpa_v2	4	4096	0.25
+started row 8 on GPU 0: 8	eqpa_v2	4	8192	0.25
+started row 9 on GPU 1: 9	eqpa_v2	4	16258	0.25
+started row 10 on GPU 2: 10	eqpa_v2	4	32768	0.25
+started row 11 on GPU 3: 11	eqpa_v2	4	65536	0.25
+row 0 done: FINAL eqpa_v2_s0_n1024 | test loss 0.362541 | test perplexity 1.436977
+row 1 done: FINAL eqpa_v2_s0_n4096 | test loss 0.356982 | test perplexity 1.429010
+row 2 done: FINAL eqpa_v2_s0_n8192 | test loss 0.353099 | test perplexity 1.423472
+row 3 done: FINAL eqpa_v2_s0_n16258 | test loss 0.351470 | test perplexity 1.421156
+row 4 done: FINAL eqpa_v2_s0_n32768 | test loss 0.351090 | test perplexity 1.420615
+row 5 done: FINAL eqpa_v2_s0_n65536 | test loss 0.350209 | test perplexity 1.419364
+row 6 done: FINAL eqpa_v2_s0.25_n1024 | test loss 0.363834 | test perplexity 1.438835
+row 7 done: FINAL eqpa_v2_s0.25_n4096 | test loss 0.360102 | test perplexity 1.433475
+row 8 done: FINAL eqpa_v2_s0.25_n8192 | test loss 0.358093 | test perplexity 1.430598
+row 9 done: FINAL eqpa_v2_s0.25_n16258 | test loss 0.359356 | test perplexity 1.432406
+row 10 done: FINAL eqpa_v2_s0.25_n32768 | test loss 0.359083 | test perplexity 1.432016
+row 11 done: FINAL eqpa_v2_s0.25_n65536 | test loss 0.357650 | test perplexity 1.429965

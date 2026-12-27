@@ -1,0 +1,44 @@
+Wed Nov 25 23:52:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:DA:00.0 Off |                    0 |
+| N/A   35C    P0             78W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/_dynamo/eval_frame.py:632: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+gemma-2-2b s=0   n_mlp=  1024 qubits=10: params    71,128 (expected    71,128) | max|p_i-p_ibar| 8.9e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp=  4096 qubits= 8: params   169,336 (expected   169,336) | max|p_i-p_ibar| 6.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp=  8192 qubits= 7: params   300,360 (expected   300,360) | max|p_i-p_ibar| 2.1e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 16258 qubits= 6: params   558,424 (expected   558,424) | max|p_i-p_ibar| 3.3e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 32768 qubits= 5: params 1,086,696 (expected 1,086,696) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 65536 qubits= 4: params 2,135,224 (expected 2,135,224) | max|p_i-p_ibar| 6.0e-08 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp=  1024 qubits=10: params    53,448 (expected    53,448) | max|p_i-p_ibar| 1.6e-06 | pair relation 1.73e-05 | deterministic True | no-grad [] -> FAIL
+gemma-2-2b s=0.5 n_mlp=  4096 qubits= 8: params   154,728 (expected   154,728) | max|p_i-p_ibar| 2.4e-07 | pair relation 1.68e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp=  8192 qubits= 7: params   289,848 (expected   289,848) | max|p_i-p_ibar| 9.5e-07 | pair relation 4.35e-05 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 16258 qubits= 6: params   555,978 (expected   555,978) | max|p_i-p_ibar| 1.5e-07 | pair relation 1.23e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 32768 qubits= 5: params 1,100,760 (expected 1,100,760) | max|p_i-p_ibar| 4.5e-07 | pair relation 4.20e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 65536 qubits= 4: params 2,182,056 (expected 2,182,056) | max|p_i-p_ibar| 6.0e-08 | pair relation 9.57e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  1024 qubits=10: params    72,632 (expected    72,632) | max|p_i-p_ibar| 8.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  4096 qubits= 8: params   173,912 (expected   173,912) | max|p_i-p_ibar| 2.7e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  8192 qubits= 7: params   309,032 (expected   309,032) | max|p_i-p_ibar| 4.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 16258 qubits= 6: params   575,162 (expected   575,162) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 32768 qubits= 5: params 1,119,944 (expected 1,119,944) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 65536 qubits= 4: params 2,201,240 (expected 2,201,240) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+check_v2 FAILED for [(0.5, 1024)]
+QUICK TEST FAILED: tools/check_v2.py

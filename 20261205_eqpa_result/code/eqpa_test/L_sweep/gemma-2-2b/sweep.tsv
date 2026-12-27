@@ -1,0 +1,9 @@
+task	method	rank	chunk	sharing	depth
+0	eqpa_v2	16	8192	0.75	16
+1	eqpa_v2	16	8192	0.75	32
+2	eqpa_v2	16	8192	0.75	64
+3	eqpa_v2	16	8192	0.75	128
+4	eqpa_v2	16	8192	0.75	256
+5	eqpa_v2	16	8192	0.75	1
+6	eqpa_v2	16	8192	0.75	2
+7	eqpa_v2	16	8192	0.75	4

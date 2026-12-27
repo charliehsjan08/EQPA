@@ -1,0 +1,14 @@
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/home/<NANO4_USER>/work/eqpa_fig2/gemma/.venv/bin/python -m pip install --upgrade pip' command.
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/home/<NANO4_USER>/work/eqpa_fig2/gemma/.venv/bin/python -m pip install --upgrade pip' command.
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:07<00:00,  1.10it/s]Fetching 9 files: 100%|██████████| 9/9 [00:17<00:00,  1.89s/it]
+downloaded to /home/<NANO4_USER>/work/eqpa_fig2/gemma/data/gemma-2b
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+torch 2.5.1+cu121 | transformers 4.44.2 | datasets 2.19.2 | numpy 1.26.4 | qiskit 0.45.0 | torchquantum 0.1.7
+gemma config: gemma vocab 256000 hidden 2048 layers 18
+tokenizer OK: [2, 17534, 2134]
+torchquantum OK: torch.Size([1, 4])
+weights: 5.01 GB
+Setup done. Next: sbatch job_quick.sbatch

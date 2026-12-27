@@ -1,0 +1,13 @@
+n=8, L=3, eps=0.01, steps=150; train on 8 UP states; test 60 UP and 60 DOWN
+EQNN  (readout avg ZZ) seed=0: train=1.00  test UP=0.98  test DOWN=0.98 (7s)
+EQNN  (readout avg ZZ) seed=1: train=1.00  test UP=0.98  test DOWN=0.98 (8s)
+EQNN  (readout avg ZZ) seed=2: train=1.00  test UP=1.00  test DOWN=1.00 (7s)
+EQNN  (readout avg ZZ) MEAN: test UP=0.99+-0.01  test DOWN=0.99+-0.01
+HEA   (readout Z_0) seed=0: train=1.00  test UP=0.98  test DOWN=0.58 (10s)
+HEA   (readout Z_0) seed=1: train=1.00  test UP=0.98  test DOWN=0.58 (10s)
+HEA   (readout Z_0) seed=2: train=1.00  test UP=0.98  test DOWN=0.58 (11s)
+HEA   (readout Z_0) MEAN: test UP=0.98+-0.00  test DOWN=0.58+-0.00
+HEA   (readout avg ZZ) seed=0: train=1.00  test UP=1.00  test DOWN=0.68 (11s)
+HEA   (readout avg ZZ) seed=1: train=1.00  test UP=1.00  test DOWN=0.68 (11s)
+HEA   (readout avg ZZ) seed=2: train=1.00  test UP=1.00  test DOWN=0.68 (10s)
+HEA   (readout avg ZZ) MEAN: test UP=1.00+-0.00  test DOWN=0.68+-0.00

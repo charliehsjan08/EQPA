@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "gpu": "NVIDIA H200",
+  "smoke_seconds_per_update": 0.08930339794605971,
+  "smoke_seconds_per_test_batch": 0.09630594593472779,
+  "projected_full_run_compute_hours": 2.907410684979327,
+  "tiny_final_test_loss_straight": 11.619930982589722,
+  "tiny_final_test_loss_resumed": 11.619930982589722,
+  "resume_loss_difference": 0.0,
+  "resume_reproduces_straight_run": true,
+  "note": "Quick-test losses are not results. Only outputs/full/summary.json is."
+}

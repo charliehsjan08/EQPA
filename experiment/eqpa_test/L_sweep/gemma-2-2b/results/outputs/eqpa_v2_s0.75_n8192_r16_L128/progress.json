@@ -1,0 +1,11 @@
+{
+  "phase": "Epoch 3/5",
+  "update_in_epoch": 16000,
+  "updates_in_epoch": 36718,
+  "global_step": 89436,
+  "total_steps": 183590,
+  "loss": 0.54875648021698,
+  "learning_rate": 5.128492837300507e-06,
+  "elapsed_phase_seconds": 22868.06825463695,
+  "updated_utc": "2026-12-02T14:27:48.078363+00:00"
+}

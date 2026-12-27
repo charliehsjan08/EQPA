@@ -1,0 +1,556 @@
+Wed Nov 25 23:50:26 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:18:00.0 Off |                    0 |
+| N/A   37C    P0             80W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/_dynamo/eval_frame.py:632: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+gpt2 s=0   n_mlp=   256 qubits=10: params    46,552 (expected    46,552) | max|p_i-p_ibar| 8.9e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0   n_mlp=   512 qubits= 9: params    54,696 (expected    54,696) | max|p_i-p_ibar| 9.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0   n_mlp=  1024 qubits= 8: params    71,032 (expected    71,032) | max|p_i-p_ibar| 3.9e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0   n_mlp=  2048 qubits= 7: params   103,752 (expected   103,752) | max|p_i-p_ibar| 8.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0   n_mlp=  4096 qubits= 6: params   169,240 (expected   169,240) | max|p_i-p_ibar| 1.5e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0   n_mlp=  8192 qubits= 5: params   300,264 (expected   300,264) | max|p_i-p_ibar| 1.8e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=   256 qubits=10: params    28,104 (expected    28,104) | max|p_i-p_ibar| 5.4e-07 | pair relation 6.75e-06 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=   512 qubits= 9: params    36,504 (expected    36,504) | max|p_i-p_ibar| 4.5e-07 | pair relation 5.98e-05 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=  1024 qubits= 8: params    53,352 (expected    53,352) | max|p_i-p_ibar| 5.1e-07 | pair relation 5.30e-06 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=  2048 qubits= 7: params    87,096 (expected    87,096) | max|p_i-p_ibar| 2.4e-07 | pair relation 9.47e-05 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=  4096 qubits= 6: params   154,632 (expected   154,632) | max|p_i-p_ibar| 1.5e-07 | pair relation 1.50e-04 | deterministic True | no-grad [] -> OK
+gpt2 s=0.5 n_mlp=  8192 qubits= 5: params   289,752 (expected   289,752) | max|p_i-p_ibar| 3.6e-07 | pair relation 1.34e-03 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=   256 qubits=10: params    47,288 (expected    47,288) | max|p_i-p_ibar| 3.9e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=   512 qubits= 9: params    55,688 (expected    55,688) | max|p_i-p_ibar| 3.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=  1024 qubits= 8: params    72,536 (expected    72,536) | max|p_i-p_ibar| 5.4e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=  2048 qubits= 7: params   106,280 (expected   106,280) | max|p_i-p_ibar| 1.8e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=  4096 qubits= 6: params   173,816 (expected   173,816) | max|p_i-p_ibar| 1.5e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gpt2 s=1   n_mlp=  8192 qubits= 5: params   308,936 (expected   308,936) | max|p_i-p_ibar| 6.0e-08 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+check_v2: all OK
+
+=== quick smoke: eqpa_v2_s0.5_n256 (EQPA_SHARING=0.5) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 3 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 256 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s0.5_n256
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 951.30 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 785.23 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 28104,
+  "qubits": 10,
+  "setup_seconds": 10.326628766022623,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/smoke_eqpa_v2_s0.5_n256"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 12.733290 | 0.1126 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 12.571933 | 0.1132 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 10.326628766022623,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 14.264568424224853,
+    "last_loss": 12.73328971862793,
+    "seconds": 1.6624592612497509,
+    "seconds_per_update": 0.16624592612497507,
+    "median_seconds_per_update": 0.11305858311243355,
+    "peak_allocated_GiB": 0.782078742980957,
+    "quantum_gradient_norm": 0.6139292778193866,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 12.960476303100586,
+    "last_loss": 12.571932792663574,
+    "seconds": 3.56720401532948,
+    "seconds_per_update": 0.11890680051098267,
+    "median_seconds_per_update": 0.11286427243612707,
+    "peak_allocated_GiB": 0.7820062637329102
+  },
+  "test": {
+    "loss": 15.285226249694825,
+    "perplexity": 4347998.79330663,
+    "batches": 10,
+    "seconds": 0.5327990315854549,
+    "seconds_per_batch": 0.05327990315854549,
+    "peak_allocated_GiB": 1.224350929260254
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 13098.059703486784,
+  "projected_full_evaluation_seconds": 348.2907269474119,
+  "projected_full_run_compute_hours": 3.735097341787277,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 16.106578723993152,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s0.5_n256 finished in 17.0 s (exit 0) ===
+
+=== quick smoke: eqpa_v2_s0.5_n2048 (EQPA_SHARING=0.5) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 3 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 2048 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s0.5_n2048
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 665.32 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 983.67 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 87096,
+  "qubits": 7,
+  "setup_seconds": 10.307131566107273,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/smoke_eqpa_v2_s0.5_n2048"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 31.769730 | 0.0821 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 29.464018 | 0.0830 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 10.307131566107273,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 36.030192375183105,
+    "last_loss": 31.769729614257812,
+    "seconds": 1.5059858267195523,
+    "seconds_per_update": 0.15059858267195522,
+    "median_seconds_per_update": 0.08270783396437764,
+    "peak_allocated_GiB": 0.7814617156982422,
+    "quantum_gradient_norm": 1.0659414171328507,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 35.80816942850749,
+    "last_loss": 29.464017868041992,
+    "seconds": 2.5405759690329432,
+    "seconds_per_update": 0.08468586563443144,
+    "median_seconds_per_update": 0.08256820403039455,
+    "peak_allocated_GiB": 0.7814121246337891
+  },
+  "test": {
+    "loss": 36.08595314025879,
+    "perplexity": 4698187261837290.0,
+    "batches": 10,
+    "seconds": 0.41741403890773654,
+    "seconds_per_batch": 0.04174140389077365,
+    "peak_allocated_GiB": 1.2251367568969727
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 9328.486843095161,
+  "projected_full_evaluation_seconds": 272.86355723398736,
+  "projected_full_run_compute_hours": 2.667041777869208,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 14.786437207832932,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s0.5_n2048 finished in 15.6 s (exit 0) ===
+
+=== quick smoke: eqpa_v2_s0_n2048 (EQPA_SHARING=0.0) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 3 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 2048 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s0_n2048
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 947.47 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 1115.71 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 105800,
+  "qubits": 7,
+  "setup_seconds": 10.1878467281349,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/smoke_eqpa_v2_s0_n2048"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 9.908658 | 0.0792 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 10.317499 | 0.0790 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 10.1878467281349,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 9.54891333580017,
+    "last_loss": 9.908658027648926,
+    "seconds": 1.467319667339325,
+    "seconds_per_update": 0.1467319667339325,
+    "median_seconds_per_update": 0.0797266187146306,
+    "peak_allocated_GiB": 0.7816519737243652,
+    "quantum_gradient_norm": 0.03444417847368112,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 9.36479188601176,
+    "last_loss": 10.317499160766602,
+    "seconds": 2.3953528343699872,
+    "seconds_per_update": 0.07984509447899958,
+    "median_seconds_per_update": 0.07957456121221185,
+    "peak_allocated_GiB": 0.7816023826599121
+  },
+  "test": {
+    "loss": 11.240594625473022,
+    "perplexity": 76160.22512988493,
+    "batches": 10,
+    "seconds": 0.41508075781166553,
+    "seconds_per_batch": 0.041508075781166553,
+    "peak_allocated_GiB": 1.2255988121032715
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 8795.25653723972,
+  "projected_full_evaluation_seconds": 271.33829138148576,
+  "projected_full_run_compute_hours": 2.5184985635058905,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 14.479727708734572,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s0_n2048 finished in 15.3 s (exit 0) ===
+
+=== quick smoke: eqpa_v2_s1_n2048 (EQPA_SHARING=1.0) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 3 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 2048 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s1_n2048
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 909.60 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 1034.58 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 106280,
+  "qubits": 7,
+  "setup_seconds": 10.467006194870919,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/smoke_eqpa_v2_s1_n2048"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 17.740093 | 0.0873 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 15.519447 | 0.0883 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 10.467006194870919,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 21.094800186157226,
+    "last_loss": 17.740093231201172,
+    "seconds": 1.5004315958358347,
+    "seconds_per_update": 0.15004315958358347,
+    "median_seconds_per_update": 0.08725213841535151,
+    "peak_allocated_GiB": 0.78167724609375,
+    "quantum_gradient_norm": 0.2024365620050309,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 18.750923283894856,
+    "last_loss": 15.519447326660156,
+    "seconds": 2.6524461139924824,
+    "seconds_per_update": 0.08841487046641608,
+    "median_seconds_per_update": 0.08792037959210575,
+    "peak_allocated_GiB": 0.7816276550292969
+  },
+  "test": {
+    "loss": 19.984027099609374,
+    "perplexity": 477477262.8147176,
+    "batches": 10,
+    "seconds": 0.4201979087665677,
+    "seconds_per_batch": 0.04201979087665677,
+    "peak_allocated_GiB": 1.225419044494629
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 9739.251641357596,
+  "projected_full_evaluation_seconds": 274.6833729607053,
+  "projected_full_run_compute_hours": 2.781648615088417,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 15.055831799749285,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s1_n2048 finished in 16.0 s (exit 0) ===
+Saving the dataset (0/1 shards):   0%|          | 0/24 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 7572.08 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 7268.11 examples/s]
+Saving the dataset (0/1 shards):   0%|          | 0/8 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 3036.60 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 2911.95 examples/s]
+
+=== quick: tiny 2-epoch EQPA v2 run (EQPA_SHARING=0.5) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 2 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 2048 --qnn-depth 8 --dataset outputs/quick/tiny_dataset --output-dir outputs/quick/tiny_full
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 617.27 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 699.08 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 87096,
+  "qubits": 7,
+  "setup_seconds": 10.294557631015778,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/tiny_full"
+}
+Epoch 1/2 | update 8/24 | global 8 | loss 40.458946 | 0.0829 s/update | lr 8.33e-06
+Epoch 1/2 | update 16/24 | global 16 | loss 36.867218 | 0.0830 s/update | lr 6.67e-06
+Epoch 1/2 | update 24/24 | global 24 | loss 39.695343 | 0.0825 s/update | lr 5e-06
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Epoch 1 | test loss 37.872723 | test perplexity 2.804881067304212e+16
+Epoch 2/2 | update 8/24 | global 32 | loss 38.451572 | 0.0830 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 30.590342 | 0.0829 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 28.489710 | 0.0824 s/update | lr 0
+Epoch 2 | test loss 37.321069 | test perplexity 1.615601407383795e+16
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 10.294557631015778,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 37.32106876373291,
+  "final_test_perplexity": 1.615601407383795e+16,
+  "total_training_seconds": 4.720985335763544,
+  "total_evaluation_seconds": 0.34502448001876473,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 36.518845081329346,
+        "last_loss": 39.695343017578125,
+        "seconds": 2.7102114097215235,
+        "seconds_per_update": 0.11292547540506348,
+        "median_seconds_per_update": 0.08267986867576838,
+        "peak_allocated_GiB": 0.7814617156982422,
+        "quantum_gradient_norm": 1.0551140048453564,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 37.87272262573242,
+        "perplexity": 2.804881067304212e+16,
+        "batches": 4,
+        "seconds": 0.1886820439249277,
+        "seconds_per_batch": 0.04717051098123193,
+        "peak_allocated_GiB": 1.2251367568969727
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 35.04091342290243,
+        "last_loss": 28.489709854125977,
+        "seconds": 2.0107739260420203,
+        "seconds_per_update": 0.08378224691841751,
+        "median_seconds_per_update": 0.08283659350126982,
+        "peak_allocated_GiB": 0.7814617156982422,
+        "quantum_gradient_norm": 2.1419778344303952,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 37.32106876373291,
+        "perplexity": 1.615601407383795e+16,
+        "batches": 4,
+        "seconds": 0.15634243609383702,
+        "seconds_per_batch": 0.039085609023459256,
+        "peak_allocated_GiB": 1.2251367568969727
+      }
+    }
+  ],
+  "resumed_from": null,
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 15.544753131922334,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick: tiny 2-epoch EQPA v2 run finished in 16.4 s (exit 0) ===
+
+=== quick: EQPA v2 resume (EQPA_SHARING=0.5) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gpt2/.venv/bin/python -u src/train.py --epochs 2 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gpt2 --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 4 --chunk-size 2048 --qnn-depth 8 --dataset outputs/quick/tiny_dataset --resume outputs/quick/tiny_resume/checkpoint_latest.pt
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 619.17 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 491.11 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 87096,
+  "qubits": 7,
+  "setup_seconds": 10.563335868064314,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/tiny_resume"
+}
+Epoch 2/2 | update 8/24 | global 32 | loss 38.451572 | 0.0815 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 30.590342 | 0.0814 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 28.489710 | 0.0816 s/update | lr 0
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Epoch 2 | test loss 37.321069 | test perplexity 1.615601407383795e+16
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 10.563335868064314,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 37.32106876373291,
+  "final_test_perplexity": 1.615601407383795e+16,
+  "total_training_seconds": 5.231488419696689,
+  "total_evaluation_seconds": 0.3724879641085863,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 36.518845081329346,
+        "last_loss": 39.695343017578125,
+        "seconds": 2.7102114097215235,
+        "seconds_per_update": 0.11292547540506348,
+        "median_seconds_per_update": 0.08267986867576838,
+        "peak_allocated_GiB": 0.7814617156982422,
+        "quantum_gradient_norm": 1.0551140048453564,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 37.87272262573242,
+        "perplexity": 2.804881067304212e+16,
+        "batches": 4,
+        "seconds": 0.1886820439249277,
+        "seconds_per_batch": 0.04717051098123193,
+        "peak_allocated_GiB": 1.2251367568969727
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 35.04091342290243,
+        "last_loss": 28.489709854125977,
+        "seconds": 2.521277009975165,
+        "seconds_per_update": 0.10505320874896522,
+        "median_seconds_per_update": 0.08189210202544928,
+        "peak_allocated_GiB": 0.7814617156982422,
+        "quantum_gradient_norm": 2.1419778344303952,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 37.32106876373291,
+        "perplexity": 1.615601407383795e+16,
+        "batches": 4,
+        "seconds": 0.1838059201836586,
+        "seconds_per_batch": 0.04595148004591465,
+        "peak_allocated_GiB": 1.2251367568969727
+      }
+    }
+  ],
+  "resumed_from": "/home/<NANO4_USER>/work/eqpa_v2/gpt2/outputs/quick/tiny_resume/checkpoint_latest.pt",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 13.317119455896318,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick: EQPA v2 resume finished in 14.2 s (exit 0) ===
+
+QUICK TEST REPORT
+{
+  "status": "PASS",
+  "trainable_parameters": {
+    "eqpa_v2_s0.5_n256": 28104,
+    "eqpa_v2_s0.5_n2048": 87096,
+    "eqpa_v2_s0_n2048": 105800,
+    "eqpa_v2_s1_n2048": 106280
+  },
+  "seconds_per_update": {
+    "eqpa_v2_s0.5_n256": 0.11890680051098267,
+    "eqpa_v2_s0.5_n2048": 0.08468586563443144,
+    "eqpa_v2_s0_n2048": 0.07984509447899958,
+    "eqpa_v2_s1_n2048": 0.08841487046641608
+  },
+  "projected_full_run_hours": {
+    "eqpa_v2_s0.5_n256": 3.74,
+    "eqpa_v2_s0.5_n2048": 2.67,
+    "eqpa_v2_s0_n2048": 2.52,
+    "eqpa_v2_s1_n2048": 2.78
+  },
+  "resume_loss_difference": 0.0,
+  "note": "Smoke losses are not results."
+}

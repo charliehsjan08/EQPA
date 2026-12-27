@@ -1,0 +1,11 @@
+task	method	rank	chunk	sharing
+0	qpa	4	2048	-
+1	qpa_share	4	2048	0
+2	qpa_share	4	2048	0.5
+3	qpa_share	4	2048	0.75
+4	qpa_share	4	2048	1
+5	qpa_share	4	256	0.5
+6	qpa_share	4	256	0.75
+7	qpa	4	256	-
+8	qpa_fixed	4	2048	-
+9	qpa_fixed	4	256	-

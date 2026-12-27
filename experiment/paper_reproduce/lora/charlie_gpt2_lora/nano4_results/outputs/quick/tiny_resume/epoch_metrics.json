@@ -1,0 +1,48 @@
+[
+  {
+    "epoch": 1,
+    "global_step": 24,
+    "training": {
+      "updates": 24,
+      "mean_loss": 8.860149582227072,
+      "last_loss": 8.273780822753906,
+      "seconds": 5.085674203932285,
+      "seconds_per_update": 0.2119030918305119,
+      "median_seconds_per_update": 0.08858143351972103,
+      "peak_allocated_GiB": 0.7819514274597168,
+      "lora_gradient_norm": 8.096137559966023,
+      "lora_parameters_changed": true
+    },
+    "test": {
+      "loss": 11.622957706451416,
+      "perplexity": 111631.40614974791,
+      "batches": 4,
+      "seconds": 0.48823456605896354,
+      "seconds_per_batch": 0.12205864151474088,
+      "peak_allocated_GiB": 1.2251529693603516
+    }
+  },
+  {
+    "epoch": 2,
+    "global_step": 48,
+    "training": {
+      "updates": 24,
+      "mean_loss": 8.91732887427012,
+      "last_loss": 10.932775497436523,
+      "seconds": 5.049268085043877,
+      "seconds_per_update": 0.21038617021016157,
+      "median_seconds_per_update": 0.08882923354394734,
+      "peak_allocated_GiB": 0.7819514274597168,
+      "lora_gradient_norm": 8.335954203137554,
+      "lora_parameters_changed": true
+    },
+    "test": {
+      "loss": 11.619930982589722,
+      "perplexity": 111294.0395244004,
+      "batches": 4,
+      "seconds": 0.4893714990466833,
+      "seconds_per_batch": 0.12234287476167083,
+      "peak_allocated_GiB": 1.2251529693603516
+    }
+  }
+]

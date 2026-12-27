@@ -1,0 +1,5 @@
+task	method	rank	chunk	sharing
+0	eqpa_v2	4	2048	0.5
+1	qpa	4	2048	-
+2	eqpa_v2	4	256	0.5
+3	qpa	4	256	-

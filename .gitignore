@@ -1,0 +1,81 @@
+# ==== 這個 repo 只放 code 與實驗（給別人復現用）====
+# 最上層採白名單：只有下面列出的資料夾會進 git；
+# notes/、papers/、報告 .tex/.pdf/.bib、投影片、備份等全部排除。
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/experiment/
+!/20261205_eqpa_result/
+!/results/
+!/figures/
+!/tools/
+!/shared_for_classmates/
+
+# 同學的筆記 PDF（只放 code）
+note-*.pdf
+.vscode/
+
+# ---- Model checkpoints / weights (幾 GB，不進 git) ----
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.tar
+20261205_eqpa_result/eqpa_pt_20261205/
+
+# ---- dataset / tokenizer ----
+# experiment/ 底下的 package 需要自帶 WikiText-2 和 GPT-2 tokenizer（get_data.sh 只下載 GPT-2 weights
+# 並用 SHA256 檢查這些檔案），所以 experiment/ 裡的保留；其他地方的副本排除。
+*.arrow
+**/data/wikitext-2-raw-v1/
+**/data/gpt2/
+!/experiment/**/data/wikitext-2-raw-v1/
+!/experiment/**/data/wikitext-2-raw-v1/**
+!/experiment/**/data/gpt2/
+!/experiment/**/data/gpt2/**
+experiment/paper_reproduce/lora/新增資料夾 (2)/assets/
+# setup.sh 找不到時會自己從 GitHub release 下載
+torchquantum-*.tar.gz
+
+# ---- 重複 / 待刪 ----
+_to_delete/
+shared_for_classmates.zip
+
+# ---- LaTeX build 產物 ----
+build/
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+*.nav
+*.snm
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# ---- 報告的手動備份（git 本身就有版本紀錄）----
+qisfp_report_20*_before_*.tex
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- 秘密 ----
+.env
+*.pem
+id_rsa*
+
+# ---- 不放 ----
+papers/
+
+# ---- 結果壓縮檔（內容已解壓在旁邊，且含 Nano4 帳號）----
+*.tgz
+shared_for_classmates/*.zip

@@ -1,0 +1,7 @@
+setting: n=12, L=12, N_train=4, shots=1000, steps=100
+ eqnn seed=0 final loss=0.122 train acc=1.00 test acc=0.95 output spread over test set=0.7929 rms grad(start)=4.72e-01 (18s)
+ eqnn seed=1 final loss=0.077 train acc=1.00 test acc=0.97 output spread over test set=0.7368 rms grad(start)=1.41e-01 (18s)
+ eqnn seed=2 final loss=0.104 train acc=1.00 test acc=0.95 output spread over test set=0.7636 rms grad(start)=3.09e-01 (17s)
+  hea seed=0 final loss=0.075 train acc=1.00 test acc=0.95 output spread over test set=0.7766 rms grad(start)=2.39e-02 (29s)
+  hea seed=1 final loss=0.064 train acc=1.00 test acc=0.95 output spread over test set=0.7519 rms grad(start)=2.63e-02 (29s)
+  hea seed=2 final loss=0.044 train acc=1.00 test acc=0.97 output spread over test set=0.7525 rms grad(start)=2.58e-02 (28s)

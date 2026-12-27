@@ -1,0 +1,25 @@
+[
+  {
+    "epoch": 1,
+    "global_step": 36718,
+    "training": {
+      "updates": 36718,
+      "mean_loss": 0.7923423152944672,
+      "last_loss": 0.01420683041214943,
+      "seconds": 105686.30653954699,
+      "seconds_per_update": 2.8783241608896724,
+      "median_seconds_per_update": 2.8686283654824365,
+      "peak_allocated_GiB": 11.653181552886963,
+      "quantum_gradient_norm": 2.8325409096053904,
+      "quantum_parameters_changed": true
+    },
+    "test": {
+      "loss": 0.3848736969730165,
+      "perplexity": 1.4694287164253323,
+      "batches": 2179,
+      "seconds": 2349.6145827989676,
+      "seconds_per_batch": 1.0782994872872729,
+      "peak_allocated_GiB": 12.859861373901367
+    }
+  }
+]

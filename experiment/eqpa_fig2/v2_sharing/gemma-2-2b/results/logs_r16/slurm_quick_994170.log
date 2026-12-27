@@ -1,0 +1,400 @@
+Tue Dec  8 20:00:45 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:5C:00.0 Off |                    0 |
+| N/A   41C    P0             81W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/_dynamo/eval_frame.py:632: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.5 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+gemma-2-2b s=0   n_mlp=  1024 qubits=10: params    71,128 (expected    71,128) | max|p_i-p_ibar| 8.9e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp=  4096 qubits= 8: params   169,336 (expected   169,336) | max|p_i-p_ibar| 6.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp=  8192 qubits= 7: params   300,360 (expected   300,360) | max|p_i-p_ibar| 2.1e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 16258 qubits= 6: params   558,424 (expected   558,424) | max|p_i-p_ibar| 3.3e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 32768 qubits= 5: params 1,086,696 (expected 1,086,696) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0   n_mlp= 65536 qubits= 4: params 2,135,224 (expected 2,135,224) | max|p_i-p_ibar| 6.0e-08 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp=  1024 qubits=10: params    53,448 (expected    53,448) | max|p_i-p_ibar| 1.6e-06 | pair relation 1.73e-05 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp=  4096 qubits= 8: params   154,728 (expected   154,728) | max|p_i-p_ibar| 2.4e-07 | pair relation 1.68e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp=  8192 qubits= 7: params   289,848 (expected   289,848) | max|p_i-p_ibar| 9.5e-07 | pair relation 4.35e-05 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 16258 qubits= 6: params   555,978 (expected   555,978) | max|p_i-p_ibar| 1.5e-07 | pair relation 1.23e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 32768 qubits= 5: params 1,100,760 (expected 1,100,760) | max|p_i-p_ibar| 4.5e-07 | pair relation 4.20e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=0.5 n_mlp= 65536 qubits= 4: params 2,182,056 (expected 2,182,056) | max|p_i-p_ibar| 6.0e-08 | pair relation 9.57e-04 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  1024 qubits=10: params    72,632 (expected    72,632) | max|p_i-p_ibar| 8.0e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  4096 qubits= 8: params   173,912 (expected   173,912) | max|p_i-p_ibar| 2.7e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp=  8192 qubits= 7: params   309,032 (expected   309,032) | max|p_i-p_ibar| 4.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 16258 qubits= 6: params   575,162 (expected   575,162) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 32768 qubits= 5: params 1,119,944 (expected 1,119,944) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+gemma-2-2b s=1   n_mlp= 65536 qubits= 4: params 2,201,240 (expected 2,201,240) | max|p_i-p_ibar| 1.2e-07 | pair relation 0.00e+00 | deterministic True | no-grad [] -> OK
+check_v2: all OK
+
+=== quick smoke: eqpa_v2_s0_n1024_r16 (EQPA_SHARING=0.0) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -u src/train.py --gpu 0 --epochs 5 --dropout 0.0 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gemma-2-2b --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 16 --chunk-size 1024 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s0_n1024_r16
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  2.96it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  2.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  3.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  3.15it/s]
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 1594.32 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 905.18 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 72248,
+  "qubits": 12,
+  "setup_seconds": 12.354417288908735,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gemma-2-2b/outputs/quick/smoke_eqpa_v2_s0_n1024_r16"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 0.891702 | 0.1623 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 0.891702 | 0.1596 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 12.354417288908735,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 1.1722719311714171,
+    "last_loss": 0.8917022943496704,
+    "seconds": 1.9390169300604612,
+    "seconds_per_update": 0.19390169300604612,
+    "median_seconds_per_update": 0.1603356464765966,
+    "peak_allocated_GiB": 11.626631736755371,
+    "quantum_gradient_norm": 0.0033603646048965723,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 1.2093417684237162,
+    "last_loss": 0.8917016386985779,
+    "seconds": 4.798495001159608,
+    "seconds_per_update": 0.15994983337198695,
+    "median_seconds_per_update": 0.15954192588105798,
+    "peak_allocated_GiB": 11.62647533416748
+  },
+  "test": {
+    "loss": 1.3357649266719818,
+    "perplexity": 3.802903776668782,
+    "batches": 10,
+    "seconds": 1.9102141170296818,
+    "seconds_per_batch": 0.19102141170296819,
+    "peak_allocated_GiB": 12.849029541015625
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 29365.189908763085,
+  "projected_full_evaluation_seconds": 2081.1782805038383,
+  "projected_full_run_compute_hours": 8.735102274796368,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 21.04019013303332,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s0_n1024_r16 finished in 22.0 s (exit 0) ===
+
+=== quick smoke: eqpa_v2_s0.75_n65536_r16 (EQPA_SHARING=0.75) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -u src/train.py --gpu 0 --epochs 5 --dropout 0.0 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gemma-2-2b --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 16 --chunk-size 65536 --qnn-depth 8 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke_eqpa_v2_s0.75_n65536_r16
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  8.09it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.95it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.39it/s]
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 1652.37 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 1941.22 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 2187008,
+  "qubits": 6,
+  "setup_seconds": 11.480619893874973,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gemma-2-2b/outputs/quick/smoke_eqpa_v2_s0.75_n65536_r16"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 7.062615 | 0.0979 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 5.595937 | 0.0984 s/update | lr 1e-05
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 11.480619893874973,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 8.840634441375732,
+    "last_loss": 7.062614917755127,
+    "seconds": 1.4017132420558482,
+    "seconds_per_update": 0.1401713242055848,
+    "median_seconds_per_update": 0.10242695652414113,
+    "peak_allocated_GiB": 11.644647598266602,
+    "quantum_gradient_norm": 0.07388989226014968,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 7.684815073013306,
+    "last_loss": 5.5959367752075195,
+    "seconds": 2.947358534904197,
+    "seconds_per_update": 0.09824528449680656,
+    "median_seconds_per_update": 0.09832747804466635,
+    "peak_allocated_GiB": 11.644491195678711
+  },
+  "test": {
+    "loss": 7.263514184951783,
+    "perplexity": 1427.26340209373,
+    "batches": 10,
+    "seconds": 1.6863861880265176,
+    "seconds_per_batch": 0.16863861880265177,
+    "peak_allocated_GiB": 12.880155563354492
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 18036.851780768717,
+  "projected_full_evaluation_seconds": 1837.317751854891,
+  "projected_full_run_compute_hours": 5.520602647951002,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 17.550294880988076,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick smoke: eqpa_v2_s0.75_n65536_r16 finished in 18.4 s (exit 0) ===
+Saving the dataset (0/1 shards):   0%|          | 0/24 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 7622.54 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 7338.58 examples/s]
+Saving the dataset (0/1 shards):   0%|          | 0/8 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 2349.59 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 2270.41 examples/s]
+
+=== quick: tiny 2-epoch EQPA v2 run (EQPA_SHARING=0.75) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -u src/train.py --gpu 0 --epochs 2 --dropout 0.0 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gemma-2-2b --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 16 --chunk-size 8192 --qnn-depth 8 --dataset outputs/quick/tiny_dataset --output-dir outputs/quick/tiny_full
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.30it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  6.85it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.27it/s]
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 1099.62 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 670.43 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 294800,
+  "qubits": 9,
+  "setup_seconds": 11.540992197114974,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gemma-2-2b/outputs/quick/tiny_full"
+}
+Epoch 1/2 | update 8/24 | global 8 | loss 18.376791 | 0.1323 s/update | lr 8.33e-06
+Epoch 1/2 | update 16/24 | global 16 | loss 19.775949 | 0.1321 s/update | lr 6.67e-06
+Epoch 1/2 | update 24/24 | global 24 | loss 14.860731 | 0.1358 s/update | lr 5e-06
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Epoch 1 | test loss 19.060429 | test perplexity 189600369.42396358
+Epoch 2/2 | update 8/24 | global 32 | loss 14.715549 | 0.1400 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 17.359573 | 0.1290 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 15.494242 | 0.1324 s/update | lr 0
+Epoch 2 | test loss 17.709017 | test perplexity 49082704.33130842
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 11.540992197114974,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 17.709017276763916,
+  "final_test_perplexity": 49082704.33130842,
+  "total_training_seconds": 6.743153854040429,
+  "total_evaluation_seconds": 1.4494560430757701,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 19.81985652446747,
+        "last_loss": 14.86073112487793,
+        "seconds": 3.522779976017773,
+        "seconds_per_update": 0.14678249900074056,
+        "median_seconds_per_update": 0.1323899569688365,
+        "peak_allocated_GiB": 11.623972415924072,
+        "quantum_gradient_norm": 0.8541100371889413,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 19.060429096221924,
+        "perplexity": 189600369.42396358,
+        "batches": 4,
+        "seconds": 0.7378340030554682,
+        "seconds_per_batch": 0.18445850076386705,
+        "peak_allocated_GiB": 12.85181999206543
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 16.91065816084544,
+        "last_loss": 15.494241714477539,
+        "seconds": 3.220373878022656,
+        "seconds_per_update": 0.13418224491761066,
+        "median_seconds_per_update": 0.13267834740690887,
+        "peak_allocated_GiB": 11.624338626861572,
+        "quantum_gradient_norm": 0.43423335111627526,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 17.709017276763916,
+        "perplexity": 49082704.33130842,
+        "batches": 4,
+        "seconds": 0.7116220400203019,
+        "seconds_per_batch": 0.17790551000507548,
+        "peak_allocated_GiB": 12.85181999206543
+      }
+    }
+  ],
+  "resumed_from": null,
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 19.851333535043523,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick: tiny 2-epoch EQPA v2 run finished in 20.9 s (exit 0) ===
+
+=== quick: EQPA v2 resume (EQPA_SHARING=0.75) ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -u src/train.py --gpu 0 --epochs 2 --dropout 0.0 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gemma-2-2b --qpa --qpa-file qpa_src/eqpa_v2_lora.py --rank 16 --chunk-size 8192 --qnn-depth 8 --dataset outputs/quick/tiny_dataset --resume outputs/quick/tiny_resume/checkpoint_latest.pt
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.04it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.18it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.92it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.55it/s]
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 1181.61 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 904.82 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "qpa_lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "trainable_parameters": 294800,
+  "qubits": 9,
+  "setup_seconds": 11.250999430892989,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_v2/gemma-2-2b/outputs/quick/tiny_resume"
+}
+Epoch 2/2 | update 8/24 | global 32 | loss 14.715549 | 0.1314 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 17.359573 | 0.1295 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 15.494242 | 0.1318 s/update | lr 0
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Epoch 2 | test loss 17.709017 | test perplexity 49082704.33130842
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 11.250999430892989,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 17.709017276763916,
+  "final_test_perplexity": 49082704.33130842,
+  "total_training_seconds": 6.991957505000755,
+  "total_evaluation_seconds": 1.4693557969294488,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 19.81985652446747,
+        "last_loss": 14.86073112487793,
+        "seconds": 3.522779976017773,
+        "seconds_per_update": 0.14678249900074056,
+        "median_seconds_per_update": 0.1323899569688365,
+        "peak_allocated_GiB": 11.623972415924072,
+        "quantum_gradient_norm": 0.8541100371889413,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 19.060429096221924,
+        "perplexity": 189600369.42396358,
+        "batches": 4,
+        "seconds": 0.7378340030554682,
+        "seconds_per_batch": 0.18445850076386705,
+        "peak_allocated_GiB": 12.85181999206543
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 16.91065816084544,
+        "last_loss": 15.494241714477539,
+        "seconds": 3.469177528982982,
+        "seconds_per_update": 0.14454906370762424,
+        "median_seconds_per_update": 0.130604587495327,
+        "peak_allocated_GiB": 11.623972415924072,
+        "quantum_gradient_norm": 0.43423335111627526,
+        "quantum_parameters_changed": true
+      },
+      "test": {
+        "loss": 17.709017276763916,
+        "perplexity": 49082704.33130842,
+        "batches": 4,
+        "seconds": 0.7315217938739806,
+        "seconds_per_batch": 0.18288044846849516,
+        "peak_allocated_GiB": 12.85181999206543
+      }
+    }
+  ],
+  "resumed_from": "/home/<NANO4_USER>/work/eqpa_v2/gemma-2-2b/outputs/quick/tiny_resume/checkpoint_latest.pt",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 15.513584912987426,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick: EQPA v2 resume finished in 16.4 s (exit 0) ===
+
+QUICK TEST REPORT
+{
+  "status": "PASS",
+  "trainable_parameters": {
+    "eqpa_v2_s0_n1024_r16": 72248,
+    "eqpa_v2_s0.75_n65536_r16": 2187008
+  },
+  "seconds_per_update": {
+    "eqpa_v2_s0_n1024_r16": 0.15994983337198695,
+    "eqpa_v2_s0.75_n65536_r16": 0.09824528449680656
+  },
+  "projected_full_run_hours": {
+    "eqpa_v2_s0_n1024_r16": 8.74,
+    "eqpa_v2_s0.75_n65536_r16": 5.52
+  },
+  "resume_loss_difference": 0.0,
+  "note": "Smoke losses are not results."
+}

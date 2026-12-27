@@ -1,0 +1,15 @@
+index, name, memory.total [MiB]
+0, NVIDIA H200, 143771 MiB
+1, NVIDIA H200, 143771 MiB
+2, NVIDIA H200, 143771 MiB
+3, NVIDIA H200, 143771 MiB
+4, NVIDIA H200, 143771 MiB
+started row 0 on GPU 0: 0	eqpa_v2	4	2048	0.75	16
+started row 1 on GPU 1: 1	eqpa_v2	4	2048	0.75	32
+started row 2 on GPU 2: 2	eqpa_v2	4	2048	0.75	64
+started row 3 on GPU 3: 3	eqpa_v2	4	2048	0.75	128
+started row 4 on GPU 4: 4	eqpa_v2	4	2048	0.75	256
+row 0 done: FINAL eqpa_v2_s0.75_n2048_L16 | test loss 0.455488 | test perplexity 1.576943
+row 1 done: FINAL eqpa_v2_s0.75_n2048_L32 | test loss 0.454684 | test perplexity 1.575676
+row 2 done: FINAL eqpa_v2_s0.75_n2048_L64 | test loss 0.453107 | test perplexity 1.573193
+[2026-12-02T22:44:15.002] error: *** JOB 896348 ON 25a-hgpn024 CANCELLED AT 2026-12-02T22:44:15 DUE TO TIME LIMIT ***

@@ -1,0 +1,15 @@
+index, name, memory.total [MiB]
+0, NVIDIA H200, 143771 MiB
+1, NVIDIA H200, 143771 MiB
+started row 0 on GPU 0: 0	lora	1	0
+started row 6 on GPU 1: 6	qpa	4	1024
+started row 12 on GPU 0: 12	eqpa	4	1024
+started row 18 on GPU 1: 18	eqpa0	4	1024
+started row 1 on GPU 0: 1	lora	2	0
+started row 7 on GPU 1: 7	qpa	4	4096
+row 0 done: FINAL lora_r1 | test loss 0.368243 | test perplexity 1.445194
+row 6 done: FINAL qpa_n1024 | test loss 0.370717 | test perplexity 1.448773
+row 12 done: FINAL eqpa_n1024 | test loss 0.369303 | test perplexity 1.446726
+row 18 done: FINAL eqpa0_n1024 | test loss 0.369680 | test perplexity 1.447271
+row 1 done: FINAL lora_r2 | test loss 0.357063 | test perplexity 1.429126
+row 7 done: FINAL qpa_n4096 | test loss 0.359964 | test perplexity 1.433277

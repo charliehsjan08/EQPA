@@ -1,0 +1,11 @@
+{
+  "phase": "Smoke measured",
+  "update_in_epoch": 30,
+  "updates_in_epoch": 30,
+  "global_step": 40,
+  "total_steps": 110154,
+  "loss": 10.311192512512207,
+  "learning_rate": 9.99636872015542e-06,
+  "elapsed_phase_seconds": 2.657671820372343,
+  "updated_utc": "2026-11-16T12:08:06.040449+00:00"
+}

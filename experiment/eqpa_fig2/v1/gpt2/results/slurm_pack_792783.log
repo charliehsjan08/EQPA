@@ -1,0 +1,14 @@
+name, memory.total [MiB]
+NVIDIA H200, 143771 MiB
+started row 1: 1	lora	2	0 (pid 838477)
+started row 4: 4	lora	16	0 (pid 838484)
+started row 7: 7	qpa	4	512 (pid 838493)
+started row 10: 10	qpa	4	4096 (pid 838499)
+started row 13: 13	eqpa	4	512 (pid 838505)
+started row 16: 16	eqpa	4	4096 (pid 838511)
+row 1 done: FINAL lora_r2 | test loss 0.465042 | test perplexity 1.592082
+row 4 done: FINAL lora_r16 | test loss 0.444972 | test perplexity 1.560446
+row 7 done: FINAL qpa_n512 | test loss 0.471039 | test perplexity 1.601657
+row 10 done: FINAL qpa_n4096 | test loss 0.455611 | test perplexity 1.577136
+row 13 done: FINAL eqpa_n512 | test loss 0.474351 | test perplexity 1.606970
+row 16 done: FINAL eqpa_n4096 | test loss 0.451999 | test perplexity 1.571450

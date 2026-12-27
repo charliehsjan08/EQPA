@@ -1,0 +1,11 @@
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/home/<USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -m pip install --upgrade pip' command.
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/home/<USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -m pip install --upgrade pip' command.
+linked data/gemma-2-2b -> /home/<USER>/work/fig2_gemma_check/data/gemma-2-2b
+torch 2.5.1+cu121 | transformers 4.44.2 | datasets 2.19.2 | numpy 1.26.4 | qiskit 0.45.0 | torchquantum 0.1.7
+gemma config: gemma2 vocab 256000 hidden 2304 layers 26
+tokenizer OK: [2, 17534, 2134]
+torchquantum OK: torch.Size([1, 4])
+weights: 10.46 GB
+Setup done. Next: sbatch job_quick.sbatch

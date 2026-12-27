@@ -1,0 +1,348 @@
+run.py: {"warmup_percent": 3, "method": "lora", "rank": 2, "chunk": 0, "depth": 8, "out": "outputs/w3/lora_r2", "resume": false}
+
+=== lora_r2 ===
+$ /home/<NANO4_USER>/work/eqpa_fig2/gemma-2-2b/.venv/bin/python -u src/train.py --gpu 1 --epochs 5 --dropout 0.0 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 1000 --model data/gemma-2-2b --no-qpa --rank 2 --lr-schedule cosine --warmup-ratio 0.03 --dataset data/wikitext-2-raw-v1 --output-dir outputs/w3/lora_r2
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 15.46it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.93it/s]
+Map:   0%|          | 0/36718 [00:00<?, ? examples/s]Map:   3%|▎         | 1000/36718 [00:00<00:05, 7042.73 examples/s]Map:   5%|▌         | 2000/36718 [00:00<00:04, 7299.34 examples/s]Map:   8%|▊         | 3000/36718 [00:00<00:04, 7583.46 examples/s]Map:  11%|█         | 4000/36718 [00:00<00:04, 7860.73 examples/s]Map:  14%|█▎        | 5000/36718 [00:00<00:03, 8037.39 examples/s]Map:  16%|█▋        | 6000/36718 [00:00<00:03, 8124.18 examples/s]Map:  19%|█▉        | 7000/36718 [00:00<00:03, 8197.45 examples/s]Map:  22%|██▏       | 8000/36718 [00:01<00:03, 8229.87 examples/s]Map:  25%|██▍       | 9000/36718 [00:01<00:03, 8243.07 examples/s]Map:  27%|██▋       | 10000/36718 [00:01<00:03, 8289.57 examples/s]Map:  30%|██▉       | 11000/36718 [00:01<00:03, 8309.14 examples/s]Map:  33%|███▎      | 12000/36718 [00:01<00:02, 8281.68 examples/s]Map:  35%|███▌      | 13000/36718 [00:01<00:02, 8315.78 examples/s]Map:  38%|███▊      | 14000/36718 [00:01<00:02, 8336.23 examples/s]Map:  41%|████      | 15000/36718 [00:01<00:02, 8311.83 examples/s]Map:  44%|████▎     | 16000/36718 [00:01<00:02, 8304.55 examples/s]Map:  46%|████▋     | 17000/36718 [00:02<00:02, 8317.37 examples/s]Map:  49%|████▉     | 18000/36718 [00:02<00:02, 8297.97 examples/s]Map:  52%|█████▏    | 19000/36718 [00:02<00:02, 8311.36 examples/s]Map:  54%|█████▍    | 20000/36718 [00:02<00:02, 8316.85 examples/s]Map:  57%|█████▋    | 21000/36718 [00:02<00:01, 8185.69 examples/s]Map:  60%|█████▉    | 22000/36718 [00:02<00:01, 8228.56 examples/s]Map:  63%|██████▎   | 23000/36718 [00:02<00:01, 8275.73 examples/s]Map:  65%|██████▌   | 24000/36718 [00:02<00:01, 8302.22 examples/s]Map:  68%|██████▊   | 25000/36718 [00:03<00:01, 8306.26 examples/s]Map:  71%|███████   | 26000/36718 [00:03<00:01, 8310.15 examples/s]Map:  74%|███████▎  | 27000/36718 [00:03<00:01, 8290.40 examples/s]Map:  76%|███████▋  | 28000/36718 [00:03<00:01, 8202.35 examples/s]Map:  79%|███████▉  | 29000/36718 [00:03<00:00, 8232.06 examples/s]Map:  82%|████████▏ | 30000/36718 [00:03<00:00, 8150.48 examples/s]Map:  84%|████████▍ | 31000/36718 [00:03<00:00, 7954.94 examples/s]Map:  87%|████████▋ | 32000/36718 [00:03<00:00, 8021.07 examples/s]Map:  90%|████████▉ | 33000/36718 [00:04<00:00, 7960.57 examples/s]Map:  93%|█████████▎| 34000/36718 [00:04<00:00, 8046.99 examples/s]Map:  95%|█████████▌| 35000/36718 [00:04<00:00, 8033.46 examples/s]Map:  98%|█████████▊| 36000/36718 [00:04<00:00, 8074.91 examples/s]Map: 100%|██████████| 36718/36718 [00:04<00:00, 7850.58 examples/s]
+Map:   0%|          | 0/4358 [00:00<?, ? examples/s]Map:  23%|██▎       | 1000/4358 [00:00<00:00, 7919.49 examples/s]Map:  46%|████▌     | 2000/4358 [00:00<00:00, 5471.82 examples/s]Map:  69%|██████▉   | 3000/4358 [00:00<00:00, 6465.23 examples/s]Map:  92%|█████████▏| 4000/4358 [00:00<00:00, 7049.46 examples/s]Map: 100%|██████████| 4358/4358 [00:00<00:00, 5770.31 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4"
+  },
+  "trainable_parameters": 516608,
+  "qubits": null,
+  "setup_seconds": 14.859841288998723,
+  "output_dir": "/home/<NANO4_USER>/work/eqpa_test/gemma-2-2b/outputs/w3/lora_r2"
+}
+Epoch 1/5 | update 1000/36718 | global 1000 | loss 1.388254 | 0.0349 s/update | lr 1.82e-06
+Epoch 1/5 | update 2000/36718 | global 2000 | loss 0.474270 | 0.0352 s/update | lr 3.63e-06
+Epoch 1/5 | update 3000/36718 | global 3000 | loss 0.562169 | 0.0351 s/update | lr 5.45e-06
+Epoch 1/5 | update 4000/36718 | global 4000 | loss 0.196386 | 0.0390 s/update | lr 7.26e-06
+Epoch 1/5 | update 5000/36718 | global 5000 | loss 0.795957 | 0.0559 s/update | lr 9.08e-06
+Epoch 1/5 | update 6000/36718 | global 6000 | loss 2.343589 | 0.0562 s/update | lr 1e-05
+Epoch 1/5 | update 7000/36718 | global 7000 | loss 1.089562 | 0.0491 s/update | lr 1e-05
+Epoch 1/5 | update 8000/36718 | global 8000 | loss 0.880986 | 0.0487 s/update | lr 1e-05
+Epoch 1/5 | update 9000/36718 | global 9000 | loss 0.601748 | 0.0390 s/update | lr 9.99e-06
+Epoch 1/5 | update 10000/36718 | global 10000 | loss 0.014271 | 0.0389 s/update | lr 9.98e-06
+Epoch 1/5 | update 11000/36718 | global 11000 | loss 1.991260 | 0.0828 s/update | lr 9.98e-06
+Epoch 1/5 | update 12000/36718 | global 12000 | loss 0.627563 | 0.0765 s/update | lr 9.97e-06
+Epoch 1/5 | update 13000/36718 | global 13000 | loss 0.116378 | 0.0567 s/update | lr 9.96e-06
+Epoch 1/5 | update 14000/36718 | global 14000 | loss 0.408348 | 0.0512 s/update | lr 9.94e-06
+Epoch 1/5 | update 15000/36718 | global 15000 | loss 0.014207 | 0.0529 s/update | lr 9.93e-06
+Epoch 1/5 | update 16000/36718 | global 16000 | loss 0.105010 | 0.0485 s/update | lr 9.91e-06
+Epoch 1/5 | update 17000/36718 | global 17000 | loss 0.121779 | 0.0567 s/update | lr 9.9e-06
+Epoch 1/5 | update 18000/36718 | global 18000 | loss 0.014175 | 0.0514 s/update | lr 9.88e-06
+Epoch 1/5 | update 19000/36718 | global 19000 | loss 0.014171 | 0.0390 s/update | lr 9.86e-06
+Epoch 1/5 | update 20000/36718 | global 20000 | loss 0.014170 | 0.0461 s/update | lr 9.84e-06
+Epoch 1/5 | update 21000/36718 | global 21000 | loss 0.014178 | 0.0389 s/update | lr 9.81e-06
+Epoch 1/5 | update 22000/36718 | global 22000 | loss 0.064742 | 0.0390 s/update | lr 9.79e-06
+Epoch 1/5 | update 23000/36718 | global 23000 | loss 0.064249 | 0.0485 s/update | lr 9.76e-06
+Epoch 1/5 | update 24000/36718 | global 24000 | loss 0.503464 | 0.0673 s/update | lr 9.74e-06
+Epoch 1/5 | update 25000/36718 | global 25000 | loss 0.904622 | 0.0484 s/update | lr 9.71e-06
+Epoch 1/5 | update 26000/36718 | global 26000 | loss 0.057815 | 0.0526 s/update | lr 9.68e-06
+Epoch 1/5 | update 27000/36718 | global 27000 | loss 0.014164 | 0.0507 s/update | lr 9.64e-06
+Epoch 1/5 | update 28000/36718 | global 28000 | loss 0.581285 | 0.0530 s/update | lr 9.61e-06
+Epoch 1/5 | update 29000/36718 | global 29000 | loss 0.932753 | 0.0767 s/update | lr 9.58e-06
+Epoch 1/5 | update 30000/36718 | global 30000 | loss 1.051089 | 0.0847 s/update | lr 9.54e-06
+Epoch 1/5 | update 31000/36718 | global 31000 | loss 0.014169 | 0.0387 s/update | lr 9.5e-06
+Epoch 1/5 | update 32000/36718 | global 32000 | loss 1.139158 | 0.0513 s/update | lr 9.46e-06
+Epoch 1/5 | update 33000/36718 | global 33000 | loss 0.014182 | 0.0501 s/update | lr 9.42e-06
+Epoch 1/5 | update 34000/36718 | global 34000 | loss 0.632115 | 0.0760 s/update | lr 9.38e-06
+Epoch 1/5 | update 35000/36718 | global 35000 | loss 0.214916 | 0.0566 s/update | lr 9.34e-06
+Epoch 1/5 | update 36000/36718 | global 36000 | loss 0.942980 | 0.0508 s/update | lr 9.29e-06
+Epoch 1/5 | update 36718/36718 | global 36718 | loss 0.014228 | 0.0852 s/update | lr 9.26e-06
+Epoch 1 | test loss 0.364854 | test perplexity 1.4403032979501889
+Epoch 2/5 | update 1000/36718 | global 37718 | loss 0.045976 | 0.0567 s/update | lr 9.21e-06
+Epoch 2/5 | update 2000/36718 | global 38718 | loss 0.874217 | 0.0388 s/update | lr 9.17e-06
+Epoch 2/5 | update 3000/36718 | global 39718 | loss 0.658040 | 0.0590 s/update | lr 9.12e-06
+Epoch 2/5 | update 4000/36718 | global 40718 | loss 0.061286 | 0.0566 s/update | lr 9.07e-06
+Epoch 2/5 | update 5000/36718 | global 41718 | loss 0.673669 | 0.0592 s/update | lr 9.01e-06
+Epoch 2/5 | update 6000/36718 | global 42718 | loss 0.014203 | 0.0738 s/update | lr 8.96e-06
+Epoch 2/5 | update 7000/36718 | global 43718 | loss 0.187127 | 0.0563 s/update | lr 8.91e-06
+Epoch 2/5 | update 8000/36718 | global 44718 | loss 0.014228 | 0.0484 s/update | lr 8.85e-06
+Epoch 2/5 | update 9000/36718 | global 45718 | loss 0.175118 | 0.0390 s/update | lr 8.79e-06
+Epoch 2/5 | update 10000/36718 | global 46718 | loss 0.071901 | 0.0452 s/update | lr 8.74e-06
+Epoch 2/5 | update 11000/36718 | global 47718 | loss 0.188545 | 0.0390 s/update | lr 8.68e-06
+Epoch 2/5 | update 12000/36718 | global 48718 | loss 0.146031 | 0.0388 s/update | lr 8.62e-06
+Epoch 2/5 | update 13000/36718 | global 49718 | loss 0.014172 | 0.0392 s/update | lr 8.55e-06
+Epoch 2/5 | update 14000/36718 | global 50718 | loss 0.014203 | 0.0489 s/update | lr 8.49e-06
+Epoch 2/5 | update 15000/36718 | global 51718 | loss 0.014184 | 0.0648 s/update | lr 8.43e-06
+Epoch 2/5 | update 16000/36718 | global 52718 | loss 0.209098 | 0.0744 s/update | lr 8.36e-06
+Epoch 2/5 | update 17000/36718 | global 53718 | loss 0.681263 | 0.0435 s/update | lr 8.3e-06
+Epoch 2/5 | update 18000/36718 | global 54718 | loss 0.104752 | 0.0490 s/update | lr 8.23e-06
+Epoch 2/5 | update 19000/36718 | global 55718 | loss 0.096542 | 0.0478 s/update | lr 8.16e-06
+Epoch 2/5 | update 20000/36718 | global 56718 | loss 0.178736 | 0.0567 s/update | lr 8.09e-06
+Epoch 2/5 | update 21000/36718 | global 57718 | loss 0.132162 | 0.0590 s/update | lr 8.02e-06
+Epoch 2/5 | update 22000/36718 | global 58718 | loss 0.014184 | 0.0483 s/update | lr 7.95e-06
+Epoch 2/5 | update 23000/36718 | global 59718 | loss 0.224365 | 0.0619 s/update | lr 7.88e-06
+Epoch 2/5 | update 24000/36718 | global 60718 | loss 0.111041 | 0.0385 s/update | lr 7.81e-06
+Epoch 2/5 | update 25000/36718 | global 61718 | loss 0.718212 | 0.0655 s/update | lr 7.74e-06
+Epoch 2/5 | update 26000/36718 | global 62718 | loss 0.342882 | 0.0525 s/update | lr 7.66e-06
+Epoch 2/5 | update 27000/36718 | global 63718 | loss 0.014183 | 0.0543 s/update | lr 7.59e-06
+Epoch 2/5 | update 28000/36718 | global 64718 | loss 0.014184 | 0.0392 s/update | lr 7.51e-06
+Epoch 2/5 | update 29000/36718 | global 65718 | loss 0.486699 | 0.0717 s/update | lr 7.43e-06
+Epoch 2/5 | update 30000/36718 | global 66718 | loss 0.141194 | 0.0526 s/update | lr 7.36e-06
+Epoch 2/5 | update 31000/36718 | global 67718 | loss 0.056111 | 0.0516 s/update | lr 7.28e-06
+Epoch 2/5 | update 32000/36718 | global 68718 | loss 0.459453 | 0.0590 s/update | lr 7.2e-06
+Epoch 2/5 | update 33000/36718 | global 69718 | loss 0.374474 | 0.0531 s/update | lr 7.12e-06
+Epoch 2/5 | update 34000/36718 | global 70718 | loss 0.182183 | 0.0532 s/update | lr 7.04e-06
+Epoch 2/5 | update 35000/36718 | global 71718 | loss 0.077812 | 0.0839 s/update | lr 6.96e-06
+Epoch 2/5 | update 36000/36718 | global 72718 | loss 0.014184 | 0.0663 s/update | lr 6.88e-06
+Epoch 2/5 | update 36718/36718 | global 73436 | loss 0.014166 | 0.0483 s/update | lr 6.82e-06
+Epoch 2 | test loss 0.359777 | test perplexity 1.4330099291776346
+Epoch 3/5 | update 1000/36718 | global 74436 | loss 0.014203 | 0.0502 s/update | lr 6.74e-06
+Epoch 3/5 | update 2000/36718 | global 75436 | loss 1.263241 | 0.0384 s/update | lr 6.65e-06
+Epoch 3/5 | update 3000/36718 | global 76436 | loss 0.014203 | 0.0648 s/update | lr 6.57e-06
+Epoch 3/5 | update 4000/36718 | global 77436 | loss 2.166487 | 0.0585 s/update | lr 6.49e-06
+Epoch 3/5 | update 5000/36718 | global 78436 | loss 0.014184 | 0.0514 s/update | lr 6.4e-06
+Epoch 3/5 | update 6000/36718 | global 79436 | loss 0.686282 | 0.0464 s/update | lr 6.32e-06
+Epoch 3/5 | update 7000/36718 | global 80436 | loss 0.449836 | 0.0483 s/update | lr 6.23e-06
+Epoch 3/5 | update 8000/36718 | global 81436 | loss 0.014203 | 0.0733 s/update | lr 6.15e-06
+Epoch 3/5 | update 9000/36718 | global 82436 | loss 0.014203 | 0.0615 s/update | lr 6.06e-06
+Epoch 3/5 | update 10000/36718 | global 83436 | loss 0.049632 | 0.0781 s/update | lr 5.97e-06
+Epoch 3/5 | update 11000/36718 | global 84436 | loss 0.697766 | 0.0498 s/update | lr 5.89e-06
+Epoch 3/5 | update 12000/36718 | global 85436 | loss 0.014183 | 0.0386 s/update | lr 5.8e-06
+Epoch 3/5 | update 13000/36718 | global 86436 | loss 0.014183 | 0.0571 s/update | lr 5.71e-06
+Epoch 3/5 | update 14000/36718 | global 87436 | loss 0.014183 | 0.0389 s/update | lr 5.63e-06
+Epoch 3/5 | update 15000/36718 | global 88436 | loss 0.700516 | 0.0388 s/update | lr 5.54e-06
+Epoch 3/5 | update 16000/36718 | global 89436 | loss 0.267170 | 0.0478 s/update | lr 5.45e-06
+Epoch 3/5 | update 17000/36718 | global 90436 | loss 0.124321 | 0.0581 s/update | lr 5.36e-06
+Epoch 3/5 | update 18000/36718 | global 91436 | loss 0.014203 | 0.0531 s/update | lr 5.27e-06
+Epoch 3/5 | update 19000/36718 | global 92436 | loss 0.014184 | 0.0484 s/update | lr 5.19e-06
+Epoch 3/5 | update 20000/36718 | global 93436 | loss 0.014183 | 0.0801 s/update | lr 5.1e-06
+Epoch 3/5 | update 21000/36718 | global 94436 | loss 0.014183 | 0.0828 s/update | lr 5.01e-06
+Epoch 3/5 | update 22000/36718 | global 95436 | loss 0.364084 | 0.0526 s/update | lr 4.92e-06
+Epoch 3/5 | update 23000/36718 | global 96436 | loss 0.014183 | 0.0507 s/update | lr 4.83e-06
+Epoch 3/5 | update 24000/36718 | global 97436 | loss 0.419966 | 0.0933 s/update | lr 4.75e-06
+Epoch 3/5 | update 25000/36718 | global 98436 | loss 0.014183 | 0.0801 s/update | lr 4.66e-06
+Epoch 3/5 | update 26000/36718 | global 99436 | loss 0.177105 | 0.0385 s/update | lr 4.57e-06
+Epoch 3/5 | update 27000/36718 | global 100436 | loss 0.014184 | 0.0820 s/update | lr 4.48e-06
+Epoch 3/5 | update 28000/36718 | global 101436 | loss 0.082131 | 0.0666 s/update | lr 4.39e-06
+Epoch 3/5 | update 29000/36718 | global 102436 | loss 0.060152 | 0.0719 s/update | lr 4.31e-06
+Epoch 3/5 | update 30000/36718 | global 103436 | loss 0.014183 | 0.0935 s/update | lr 4.22e-06
+Epoch 3/5 | update 31000/36718 | global 104436 | loss 0.495278 | 0.0750 s/update | lr 4.13e-06
+Epoch 3/5 | update 32000/36718 | global 105436 | loss 0.608375 | 0.0757 s/update | lr 4.05e-06
+Epoch 3/5 | update 33000/36718 | global 106436 | loss 0.014184 | 0.0485 s/update | lr 3.96e-06
+Epoch 3/5 | update 34000/36718 | global 107436 | loss 0.014203 | 0.0724 s/update | lr 3.87e-06
+Epoch 3/5 | update 35000/36718 | global 108436 | loss 0.699036 | 0.0783 s/update | lr 3.79e-06
+Epoch 3/5 | update 36000/36718 | global 109436 | loss 0.014203 | 0.0755 s/update | lr 3.7e-06
+Epoch 3/5 | update 36718/36718 | global 110154 | loss 0.334766 | 0.0388 s/update | lr 3.64e-06
+Epoch 3 | test loss 0.357810 | test perplexity 1.4301934712821933
+Epoch 4/5 | update 1000/36718 | global 111154 | loss 1.846686 | 0.0387 s/update | lr 3.56e-06
+Epoch 4/5 | update 2000/36718 | global 112154 | loss 0.122065 | 0.0593 s/update | lr 3.47e-06
+Epoch 4/5 | update 3000/36718 | global 113154 | loss 0.014203 | 0.0391 s/update | lr 3.39e-06
+Epoch 4/5 | update 4000/36718 | global 114154 | loss 0.577595 | 0.0665 s/update | lr 3.3e-06
+Epoch 4/5 | update 5000/36718 | global 115154 | loss 0.066024 | 0.0387 s/update | lr 3.22e-06
+Epoch 4/5 | update 6000/36718 | global 116154 | loss 0.014203 | 0.0461 s/update | lr 3.14e-06
+Epoch 4/5 | update 7000/36718 | global 117154 | loss 0.840755 | 0.0386 s/update | lr 3.06e-06
+Epoch 4/5 | update 8000/36718 | global 118154 | loss 0.014203 | 0.0505 s/update | lr 2.98e-06
+Epoch 4/5 | update 9000/36718 | global 119154 | loss 0.014228 | 0.0389 s/update | lr 2.9e-06
+Epoch 4/5 | update 10000/36718 | global 120154 | loss 0.102319 | 0.0588 s/update | lr 2.82e-06
+Epoch 4/5 | update 11000/36718 | global 121154 | loss 0.729383 | 0.0596 s/update | lr 2.74e-06
+Epoch 4/5 | update 12000/36718 | global 122154 | loss 0.014228 | 0.0676 s/update | lr 2.66e-06
+Epoch 4/5 | update 13000/36718 | global 123154 | loss 0.436435 | 0.0392 s/update | lr 2.58e-06
+Epoch 4/5 | update 14000/36718 | global 124154 | loss 0.014203 | 0.0533 s/update | lr 2.51e-06
+Epoch 4/5 | update 15000/36718 | global 125154 | loss 0.014203 | 0.0587 s/update | lr 2.43e-06
+Epoch 4/5 | update 16000/36718 | global 126154 | loss 0.071376 | 0.0632 s/update | lr 2.35e-06
+Epoch 4/5 | update 17000/36718 | global 127154 | loss 0.054817 | 0.0587 s/update | lr 2.28e-06
+Epoch 4/5 | update 18000/36718 | global 128154 | loss 0.014184 | 0.0587 s/update | lr 2.21e-06
+Epoch 4/5 | update 19000/36718 | global 129154 | loss 0.014228 | 0.0539 s/update | lr 2.13e-06
+Epoch 4/5 | update 20000/36718 | global 130154 | loss 0.345588 | 0.0545 s/update | lr 2.06e-06
+Epoch 4/5 | update 21000/36718 | global 131154 | loss 0.078729 | 0.0761 s/update | lr 1.99e-06
+Epoch 4/5 | update 22000/36718 | global 132154 | loss 0.472489 | 0.0479 s/update | lr 1.92e-06
+Epoch 4/5 | update 23000/36718 | global 133154 | loss 0.054769 | 0.0585 s/update | lr 1.85e-06
+Epoch 4/5 | update 24000/36718 | global 134154 | loss 0.874829 | 0.0563 s/update | lr 1.78e-06
+Epoch 4/5 | update 25000/36718 | global 135154 | loss 0.014184 | 0.0761 s/update | lr 1.72e-06
+Epoch 4/5 | update 26000/36718 | global 136154 | loss 0.058916 | 0.0567 s/update | lr 1.65e-06
+Epoch 4/5 | update 27000/36718 | global 137154 | loss 0.014184 | 0.0506 s/update | lr 1.59e-06
+Epoch 4/5 | update 28000/36718 | global 138154 | loss 0.651580 | 0.0474 s/update | lr 1.52e-06
+Epoch 4/5 | update 29000/36718 | global 139154 | loss 0.082423 | 0.0793 s/update | lr 1.46e-06
+Epoch 4/5 | update 30000/36718 | global 140154 | loss 0.084451 | 0.0601 s/update | lr 1.4e-06
+Epoch 4/5 | update 31000/36718 | global 141154 | loss 0.014184 | 0.0380 s/update | lr 1.34e-06
+Epoch 4/5 | update 32000/36718 | global 142154 | loss 0.014184 | 0.0562 s/update | lr 1.28e-06
+Epoch 4/5 | update 33000/36718 | global 143154 | loss 0.014184 | 0.0542 s/update | lr 1.22e-06
+Epoch 4/5 | update 34000/36718 | global 144154 | loss 0.014203 | 0.0384 s/update | lr 1.16e-06
+Epoch 4/5 | update 35000/36718 | global 145154 | loss 1.094469 | 0.0379 s/update | lr 1.11e-06
+Epoch 4/5 | update 36000/36718 | global 146154 | loss 0.091672 | 0.0578 s/update | lr 1.05e-06
+Epoch 4/5 | update 36718/36718 | global 146872 | loss 1.354877 | 0.0523 s/update | lr 1.01e-06
+Epoch 4 | test loss 0.357215 | test perplexity 1.4293433248848855
+Epoch 5/5 | update 1000/36718 | global 147872 | loss 1.553502 | 0.0383 s/update | lr 9.6e-07
+Epoch 5/5 | update 2000/36718 | global 148872 | loss 0.485907 | 0.0482 s/update | lr 9.09e-07
+Epoch 5/5 | update 3000/36718 | global 149872 | loss 0.014203 | 0.0387 s/update | lr 8.59e-07
+Epoch 5/5 | update 4000/36718 | global 150872 | loss 0.014203 | 0.0385 s/update | lr 8.1e-07
+Epoch 5/5 | update 5000/36718 | global 151872 | loss 0.014203 | 0.0681 s/update | lr 7.63e-07
+Epoch 5/5 | update 6000/36718 | global 152872 | loss 0.014184 | 0.0604 s/update | lr 7.16e-07
+Epoch 5/5 | update 7000/36718 | global 153872 | loss 1.099717 | 0.0507 s/update | lr 6.72e-07
+Epoch 5/5 | update 8000/36718 | global 154872 | loss 0.654949 | 0.0507 s/update | lr 6.28e-07
+Epoch 5/5 | update 9000/36718 | global 155872 | loss 0.746235 | 0.0814 s/update | lr 5.86e-07
+Epoch 5/5 | update 10000/36718 | global 156872 | loss 0.408821 | 0.0488 s/update | lr 5.45e-07
+Epoch 5/5 | update 11000/36718 | global 157872 | loss 0.014184 | 0.0785 s/update | lr 5.06e-07
+Epoch 5/5 | update 12000/36718 | global 158872 | loss 0.014184 | 0.0527 s/update | lr 4.68e-07
+Epoch 5/5 | update 13000/36718 | global 159872 | loss 1.691249 | 0.0389 s/update | lr 4.31e-07
+Epoch 5/5 | update 14000/36718 | global 160872 | loss 0.014184 | 0.0637 s/update | lr 3.96e-07
+Epoch 5/5 | update 15000/36718 | global 161872 | loss 0.277224 | 0.0504 s/update | lr 3.63e-07
+Epoch 5/5 | update 16000/36718 | global 162872 | loss 0.054813 | 0.0651 s/update | lr 3.3e-07
+Epoch 5/5 | update 17000/36718 | global 163872 | loss 0.014203 | 0.0505 s/update | lr 2.99e-07
+Epoch 5/5 | update 18000/36718 | global 164872 | loss 0.014203 | 0.0801 s/update | lr 2.7e-07
+Epoch 5/5 | update 19000/36718 | global 165872 | loss 0.812435 | 0.0389 s/update | lr 2.42e-07
+Epoch 5/5 | update 20000/36718 | global 166872 | loss 1.116224 | 0.0712 s/update | lr 2.16e-07
+Epoch 5/5 | update 21000/36718 | global 167872 | loss 0.014203 | 0.0501 s/update | lr 1.91e-07
+Epoch 5/5 | update 22000/36718 | global 168872 | loss 0.451371 | 0.0383 s/update | lr 1.68e-07
+Epoch 5/5 | update 23000/36718 | global 169872 | loss 0.014203 | 0.0904 s/update | lr 1.46e-07
+Epoch 5/5 | update 24000/36718 | global 170872 | loss 1.022612 | 0.0755 s/update | lr 1.25e-07
+Epoch 5/5 | update 25000/36718 | global 171872 | loss 0.014184 | 0.0919 s/update | lr 1.06e-07
+Epoch 5/5 | update 26000/36718 | global 172872 | loss 0.066175 | 0.0877 s/update | lr 8.91e-08
+Epoch 5/5 | update 27000/36718 | global 173872 | loss 0.046683 | 0.0819 s/update | lr 7.33e-08
+Epoch 5/5 | update 28000/36718 | global 174872 | loss 0.014203 | 0.0685 s/update | lr 5.9e-08
+Epoch 5/5 | update 29000/36718 | global 175872 | loss 0.014203 | 0.0779 s/update | lr 4.63e-08
+Epoch 5/5 | update 30000/36718 | global 176872 | loss 0.014184 | 0.0636 s/update | lr 3.51e-08
+Epoch 5/5 | update 31000/36718 | global 177872 | loss 0.014184 | 0.0755 s/update | lr 2.54e-08
+Epoch 5/5 | update 32000/36718 | global 178872 | loss 0.070705 | 0.0552 s/update | lr 1.73e-08
+Epoch 5/5 | update 33000/36718 | global 179872 | loss 1.087859 | 0.0567 s/update | lr 1.08e-08
+Epoch 5/5 | update 34000/36718 | global 180872 | loss 0.120494 | 0.0549 s/update | lr 5.75e-09
+Epoch 5/5 | update 35000/36718 | global 181872 | loss 0.928070 | 0.0754 s/update | lr 2.3e-09
+Epoch 5/5 | update 36000/36718 | global 182872 | loss 0.014203 | 0.0886 s/update | lr 4.01e-10
+Epoch 5/5 | update 36718/36718 | global 183590 | loss 1.597136 | 0.0847 s/update | lr 0
+Epoch 5 | test loss 0.357133 | test perplexity 1.4292262132822846
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 14.859841288998723,
+  "completed_epochs": 5,
+  "global_step": 183590,
+  "final_test_loss": 0.35713318822637863,
+  "final_test_perplexity": 1.4292262132822846,
+  "total_training_seconds": 10401.38017829202,
+  "total_evaluation_seconds": 2699.198295729002,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 36718,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.439738444514265,
+        "last_loss": 0.014227970503270626,
+        "seconds": 1939.291333873989,
+        "seconds_per_update": 0.05281582150100738,
+        "median_seconds_per_update": 0.05196978049934842,
+        "peak_allocated_GiB": 11.596943855285645,
+        "lora_gradient_norm": 4.639118193988794,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.36485371498639785,
+        "perplexity": 1.4403032979501889,
+        "batches": 2179,
+        "seconds": 536.6337780750182,
+        "seconds_per_batch": 0.24627525382056825,
+        "peak_allocated_GiB": 12.824247360229492
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 73436,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.36179577253764084,
+        "last_loss": 0.014165601693093777,
+        "seconds": 2030.5299021640094,
+        "seconds_per_update": 0.05530066730660737,
+        "median_seconds_per_update": 0.054583447999903,
+        "peak_allocated_GiB": 11.595990180969238,
+        "lora_gradient_norm": 0.4907666328994235,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.35977707776664564,
+        "perplexity": 1.4330099291776346,
+        "batches": 2179,
+        "seconds": 536.3951700269827,
+        "seconds_per_batch": 0.24616575035657765,
+        "peak_allocated_GiB": 12.824247360229492
+      }
+    },
+    {
+      "epoch": 3,
+      "global_step": 110154,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.35763789320197087,
+        "last_loss": 0.33476582169532776,
+        "seconds": 2207.744108168001,
+        "seconds_per_update": 0.06012702511487556,
+        "median_seconds_per_update": 0.058548951987177134,
+        "peak_allocated_GiB": 11.595990180969238,
+        "lora_gradient_norm": 0.5194925996558036,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.357809729723259,
+        "perplexity": 1.4301934712821933,
+        "batches": 2179,
+        "seconds": 536.47283629101,
+        "seconds_per_batch": 0.24620139343323086,
+        "peak_allocated_GiB": 12.824247360229492
+      }
+    },
+    {
+      "epoch": 4,
+      "global_step": 146872,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.3560307501709288,
+        "last_loss": 1.3548774719238281,
+        "seconds": 2023.4473104890203,
+        "seconds_per_update": 0.05510777576363147,
+        "median_seconds_per_update": 0.054309156505041756,
+        "peak_allocated_GiB": 11.595990180969238,
+        "lora_gradient_norm": 0.3093527208178865,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.3572151254338544,
+        "perplexity": 1.4293433248848855,
+        "batches": 2179,
+        "seconds": 535.9123747060075,
+        "seconds_per_batch": 0.24594418297659823,
+        "peak_allocated_GiB": 12.824247360229492
+      }
+    },
+    {
+      "epoch": 5,
+      "global_step": 183590,
+      "training": {
+        "updates": 36718,
+        "mean_loss": 0.35558236984473046,
+        "last_loss": 1.5971359014511108,
+        "seconds": 2200.3675235970004,
+        "seconds_per_update": 0.05992612679331664,
+        "median_seconds_per_update": 0.05677060601010453,
+        "peak_allocated_GiB": 11.595990180969238,
+        "lora_gradient_norm": 0.04001681592770561,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 0.35713318822637863,
+        "perplexity": 1.4292262132822846,
+        "batches": 2179,
+        "seconds": 553.7841366299835,
+        "seconds_per_batch": 0.2541460012069681,
+        "peak_allocated_GiB": 12.824247360229492
+      }
+    }
+  ],
+  "resumed_from": null,
+  "adapter_method": "lora",
+  "elapsed_to_report_seconds": 13115.72793771801,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== lora_r2 finished in 13116.5 s (exit 0) ===
+FINAL w3 lora_r2 | test loss 0.357133 | test perplexity 1.429226

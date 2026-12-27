@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 3.332016604952514,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 24.1483434677124,
+    "last_loss": 17.04721450805664,
+    "seconds": 1.14914661902003,
+    "seconds_per_update": 0.11491466190200299,
+    "median_seconds_per_update": 0.09217809251276776,
+    "peak_allocated_GiB": 0.7354965209960938,
+    "quantum_gradient_norm": 6.953939373807326,
+    "quantum_parameters_changed": true
+  },
+  "training": {
+    "updates": 100,
+    "mean_loss": 22.003273944854737,
+    "last_loss": 13.938257217407227,
+    "seconds": 9.624319777009077,
+    "seconds_per_update": 0.09624319777009077,
+    "median_seconds_per_update": 0.09188113850541413,
+    "peak_allocated_GiB": 0.7354698181152344
+  },
+  "test": {
+    "loss": 19.481476402282716,
+    "perplexity": 288866846.8273001,
+    "batches": 10,
+    "seconds": 2.2065977409947664,
+    "seconds_per_batch": 0.22065977409947662,
+    "peak_allocated_GiB": 1.179306983947754
+  },
+  "global_step": 110,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 10601.573207166579,
+  "projected_full_evaluation_seconds": 1442.4529432882787,
+  "projected_full_run_compute_hours": 3.345562819570794,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "qpa_lora",
+  "elapsed_to_report_seconds": 16.325387454009615,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}

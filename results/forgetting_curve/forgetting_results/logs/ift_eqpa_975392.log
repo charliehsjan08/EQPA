@@ -1,0 +1,548 @@
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+NCCL version 2.21.5+cuda12.4
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.91s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.85s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.08s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.19s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.88s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.82s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.82s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.83s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.83s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.83s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.87s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.88s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.03s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.02s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.05s/it]
+CUDA placement | NVIDIA H200 | compute 9.0 | 132 SMs | VRAM 139,755 MiB free of 143,156 MiB | available system RAM 1,583,413 MiB | base projections bfloat16 | 26 blocks | 5,069 MiB parameters
+CUDA data parallelism | 8 GPUs | NVIDIA H200, NVIDIA H200, NVIDIA H200, NVIDIA H200, NVIDIA H200, NVIDIA H200, NVIDIA H200, NVIDIA H200
+{
+  "mode": "full",
+  "training_mode": "ift",
+  "model": "gemma2",
+  "adapter_method": "eqpa_lora",
+  "train": "metamathqa",
+  "eval": [],
+  "device": "cuda",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4",
+    "torchquantum": "0.1.7"
+  },
+  "gpu_count": 8,
+  "target_module": "transformer_blocks",
+  "trainable_parameters": 21525478,
+  "batched_circuits": true,
+  "circuit_batch_blocks": 4,
+  "batched_optimizer": true,
+  "qubits": {
+    "q_proj": 5,
+    "k_proj": 5,
+    "v_proj": 5,
+    "o_proj": 5,
+    "gate_proj": 6,
+    "up_proj": 6,
+    "down_proj": 6
+  },
+  "setup_seconds": 40.236543871986214,
+  "output_dir": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_eqpa"
+}
+CUDA placement | calibrating training | workload (8, 1024)
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 1/16 | update 10/513 | global 10 | tokens 1,878,204 | loss 0.472104 | 16.3271 s/update | lr 9.99e-06
+Epoch 1/16 | update 20/513 | global 20 | tokens 3,770,734 | loss 0.377031 | 16.5693 s/update | lr 9.98e-06
+Epoch 1/16 | update 30/513 | global 30 | tokens 5,663,527 | loss 0.346704 | 16.2174 s/update | lr 9.96e-06
+Epoch 1/16 | update 40/513 | global 40 | tokens 7,562,598 | loss 0.326235 | 16.3779 s/update | lr 9.95e-06
+Epoch 1/16 | update 50/513 | global 50 | tokens 9,449,351 | loss 0.319002 | 16.2422 s/update | lr 9.94e-06
+Epoch 1/16 | update 60/513 | global 60 | tokens 11,347,380 | loss 0.291987 | 16.5036 s/update | lr 9.93e-06
+Epoch 1/16 | update 70/513 | global 70 | tokens 13,260,202 | loss 0.296738 | 16.2595 s/update | lr 9.91e-06
+Epoch 1/16 | update 80/513 | global 80 | tokens 15,123,409 | loss 0.285449 | 16.5796 s/update | lr 9.9e-06
+Epoch 1/16 | update 90/513 | global 90 | tokens 17,011,690 | loss 0.282864 | 16.5064 s/update | lr 9.89e-06
+Epoch 1/16 | update 100/513 | global 100 | tokens 18,903,206 | loss 0.290116 | 16.5166 s/update | lr 9.88e-06
+Epoch 1/16 | update 110/513 | global 110 | tokens 20,775,129 | loss 0.286255 | 16.5015 s/update | lr 9.87e-06
+Epoch 1/16 | update 120/513 | global 120 | tokens 22,651,517 | loss 0.277137 | 16.2151 s/update | lr 9.85e-06
+Epoch 1/16 | update 130/513 | global 130 | tokens 24,554,322 | loss 0.269465 | 16.5411 s/update | lr 9.84e-06
+Epoch 1/16 | update 140/513 | global 140 | tokens 26,431,142 | loss 0.280696 | 16.2378 s/update | lr 9.83e-06
+Epoch 1/16 | update 150/513 | global 150 | tokens 28,319,840 | loss 0.262311 | 16.0538 s/update | lr 9.82e-06
+Epoch 1/16 | update 160/513 | global 160 | tokens 30,206,932 | loss 0.261922 | 16.2411 s/update | lr 9.81e-06
+Epoch 1/16 | update 170/513 | global 170 | tokens 32,079,226 | loss 0.254593 | 16.3972 s/update | lr 9.79e-06
+Epoch 1/16 | update 180/513 | global 180 | tokens 33,959,504 | loss 0.267528 | 16.1937 s/update | lr 9.78e-06
+Epoch 1/16 | update 190/513 | global 190 | tokens 35,865,782 | loss 0.270378 | 16.5221 s/update | lr 9.77e-06
+Epoch 1/16 | update 200/513 | global 200 | tokens 37,729,665 | loss 0.257208 | 16.4734 s/update | lr 9.76e-06
+Epoch 1/16 | update 210/513 | global 210 | tokens 39,628,376 | loss 0.258108 | 16.5173 s/update | lr 9.74e-06
+Epoch 1/16 | update 220/513 | global 220 | tokens 41,519,934 | loss 0.250529 | 16.5386 s/update | lr 9.73e-06
+Epoch 1/16 | update 230/513 | global 230 | tokens 43,411,997 | loss 0.259058 | 16.1495 s/update | lr 9.72e-06
+Epoch 1/16 | update 240/513 | global 240 | tokens 45,292,172 | loss 0.254639 | 16.5599 s/update | lr 9.71e-06
+Epoch 1/16 | update 250/513 | global 250 | tokens 47,190,006 | loss 0.247839 | 16.2255 s/update | lr 9.7e-06
+Epoch 1/16 | update 260/513 | global 260 | tokens 49,067,381 | loss 0.259924 | 16.5333 s/update | lr 9.68e-06
+Epoch 1/16 | update 270/513 | global 270 | tokens 50,953,544 | loss 0.249073 | 16.2540 s/update | lr 9.67e-06
+Epoch 1/16 | update 280/513 | global 280 | tokens 52,827,539 | loss 0.254816 | 16.4912 s/update | lr 9.66e-06
+Epoch 1/16 | update 290/513 | global 290 | tokens 54,710,530 | loss 0.250790 | 16.1227 s/update | lr 9.65e-06
+Epoch 1/16 | update 300/513 | global 300 | tokens 56,599,388 | loss 0.258172 | 16.4899 s/update | lr 9.63e-06
+Epoch 1/16 | update 310/513 | global 310 | tokens 58,497,235 | loss 0.241760 | 16.4643 s/update | lr 9.62e-06
+Epoch 1/16 | update 320/513 | global 320 | tokens 60,383,912 | loss 0.243034 | 16.4813 s/update | lr 9.61e-06
+Epoch 1/16 | update 330/513 | global 330 | tokens 62,299,894 | loss 0.249959 | 16.5017 s/update | lr 9.6e-06
+Epoch 1/16 | update 340/513 | global 340 | tokens 64,181,105 | loss 0.251765 | 16.2118 s/update | lr 9.59e-06
+Epoch 1/16 | update 350/513 | global 350 | tokens 66,076,939 | loss 0.235562 | 16.5391 s/update | lr 9.57e-06
+Epoch 1/16 | update 360/513 | global 360 | tokens 67,970,618 | loss 0.238598 | 16.2136 s/update | lr 9.56e-06
+Epoch 1/16 | update 370/513 | global 370 | tokens 69,869,215 | loss 0.242418 | 16.5436 s/update | lr 9.55e-06
+Epoch 1/16 | update 380/513 | global 380 | tokens 71,763,716 | loss 0.244724 | 16.2101 s/update | lr 9.54e-06
+Epoch 1/16 | update 390/513 | global 390 | tokens 73,651,939 | loss 0.236533 | 16.4681 s/update | lr 9.52e-06
+Epoch 1/16 | update 400/513 | global 400 | tokens 75,534,537 | loss 0.237107 | 16.1525 s/update | lr 9.51e-06
+Epoch 1/16 | update 410/513 | global 410 | tokens 77,420,813 | loss 0.246492 | 16.4285 s/update | lr 9.5e-06
+Epoch 1/16 | update 420/513 | global 420 | tokens 79,313,421 | loss 0.243694 | 16.1228 s/update | lr 9.49e-06
+Epoch 1/16 | update 430/513 | global 430 | tokens 81,207,994 | loss 0.236307 | 16.2762 s/update | lr 9.48e-06
+Epoch 1/16 | update 440/513 | global 440 | tokens 83,100,336 | loss 0.244067 | 16.4375 s/update | lr 9.46e-06
+Epoch 1/16 | update 450/513 | global 450 | tokens 85,001,374 | loss 0.239958 | 16.0881 s/update | lr 9.45e-06
+Epoch 1/16 | update 460/513 | global 460 | tokens 86,893,654 | loss 0.234793 | 16.4486 s/update | lr 9.44e-06
+Epoch 1/16 | update 470/513 | global 470 | tokens 88,783,340 | loss 0.238863 | 16.1504 s/update | lr 9.43e-06
+Epoch 1/16 | update 480/513 | global 480 | tokens 90,680,282 | loss 0.241947 | 16.4065 s/update | lr 9.42e-06
+Epoch 1/16 | update 490/513 | global 490 | tokens 92,569,013 | loss 0.232877 | 16.0116 s/update | lr 9.4e-06
+Epoch 1/16 | update 500/513 | global 500 | tokens 94,468,332 | loss 0.235969 | 16.2017 s/update | lr 9.39e-06
+Epoch 1/16 | update 510/513 | global 510 | tokens 96,355,786 | loss 0.236542 | 16.1186 s/update | lr 9.38e-06
+Epoch 1/16 | update 513/513 | global 513 | tokens 96,911,232 | loss 0.237899 | 16.3783 s/update | lr 9.38e-06
+CUDA placement | calibrating held-out evaluation | workload (1, 1024)
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 1 | held-out loss 0.237776 | perplexity 1.268424928794135 | token accuracy 0.919594
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 2/16 | update 10/513 | global 523 | tokens 98,804,880 | loss 0.233087 | 16.1243 s/update | lr 9.36e-06
+Epoch 2/16 | update 20/513 | global 533 | tokens 100,710,125 | loss 0.223355 | 16.5281 s/update | lr 9.35e-06
+Epoch 2/16 | update 30/513 | global 543 | tokens 102,593,135 | loss 0.231646 | 16.7486 s/update | lr 9.34e-06
+Epoch 2/16 | update 40/513 | global 553 | tokens 104,492,128 | loss 0.222858 | 16.4687 s/update | lr 9.33e-06
+Epoch 2/16 | update 50/513 | global 563 | tokens 106,389,512 | loss 0.237461 | 16.2203 s/update | lr 9.31e-06
+Epoch 2/16 | update 60/513 | global 573 | tokens 108,304,878 | loss 0.235439 | 16.2291 s/update | lr 9.3e-06
+Epoch 2/16 | update 70/513 | global 583 | tokens 110,189,569 | loss 0.239502 | 16.2435 s/update | lr 9.29e-06
+Epoch 2/16 | update 80/513 | global 593 | tokens 112,073,930 | loss 0.226302 | 16.8264 s/update | lr 9.28e-06
+Epoch 2/16 | update 90/513 | global 603 | tokens 113,971,596 | loss 0.218330 | 16.4925 s/update | lr 9.27e-06
+Epoch 2/16 | update 100/513 | global 613 | tokens 115,857,460 | loss 0.223246 | 16.4009 s/update | lr 9.25e-06
+Epoch 2/16 | update 110/513 | global 623 | tokens 117,753,398 | loss 0.233070 | 16.2496 s/update | lr 9.24e-06
+Epoch 2/16 | update 120/513 | global 633 | tokens 119,635,467 | loss 0.237937 | 16.2529 s/update | lr 9.23e-06
+Epoch 2/16 | update 130/513 | global 643 | tokens 121,517,436 | loss 0.233307 | 16.5400 s/update | lr 9.22e-06
+Epoch 2/16 | update 140/513 | global 653 | tokens 123,414,372 | loss 0.217727 | 16.3354 s/update | lr 9.2e-06
+Epoch 2/16 | update 150/513 | global 663 | tokens 125,316,908 | loss 0.231404 | 16.5332 s/update | lr 9.19e-06
+Epoch 2/16 | update 160/513 | global 673 | tokens 127,201,112 | loss 0.226600 | 16.5089 s/update | lr 9.18e-06
+Epoch 2/16 | update 170/513 | global 683 | tokens 129,076,155 | loss 0.223876 | 16.2486 s/update | lr 9.17e-06
+Epoch 2/16 | update 180/513 | global 693 | tokens 130,966,018 | loss 0.229147 | 16.2282 s/update | lr 9.16e-06
+Epoch 2/16 | update 190/513 | global 703 | tokens 132,853,823 | loss 0.229132 | 16.1860 s/update | lr 9.14e-06
+Epoch 2/16 | update 200/513 | global 713 | tokens 134,727,249 | loss 0.224938 | 16.4712 s/update | lr 9.13e-06
+Epoch 2/16 | update 210/513 | global 723 | tokens 136,621,472 | loss 0.223068 | 16.4617 s/update | lr 9.12e-06
+Epoch 2/16 | update 220/513 | global 733 | tokens 138,520,002 | loss 0.225515 | 16.1371 s/update | lr 9.11e-06
+Epoch 2/16 | update 230/513 | global 743 | tokens 140,431,518 | loss 0.229874 | 16.1862 s/update | lr 9.09e-06
+Epoch 2/16 | update 240/513 | global 753 | tokens 142,299,073 | loss 0.219437 | 16.1979 s/update | lr 9.08e-06
+Epoch 2/16 | update 250/513 | global 763 | tokens 144,189,779 | loss 0.214544 | 16.4778 s/update | lr 9.07e-06
+Epoch 2/16 | update 260/513 | global 773 | tokens 146,084,907 | loss 0.217371 | 16.7753 s/update | lr 9.06e-06
+Epoch 2/16 | update 270/513 | global 783 | tokens 147,962,597 | loss 0.217498 | 16.4533 s/update | lr 9.05e-06
+Epoch 2/16 | update 280/513 | global 793 | tokens 149,863,842 | loss 0.219290 | 16.2013 s/update | lr 9.03e-06
+Epoch 2/16 | update 290/513 | global 803 | tokens 151,746,930 | loss 0.219355 | 16.4561 s/update | lr 9.02e-06
+Epoch 2/16 | update 300/513 | global 813 | tokens 153,617,822 | loss 0.225107 | 16.2020 s/update | lr 9.01e-06
+Epoch 2/16 | update 310/513 | global 823 | tokens 155,515,207 | loss 0.221726 | 16.6442 s/update | lr 9e-06
+Epoch 2/16 | update 320/513 | global 833 | tokens 157,390,159 | loss 0.217259 | 16.3767 s/update | lr 8.99e-06
+Epoch 2/16 | update 330/513 | global 843 | tokens 159,268,998 | loss 0.226436 | 16.4367 s/update | lr 8.97e-06
+Epoch 2/16 | update 340/513 | global 853 | tokens 161,169,961 | loss 0.217733 | 16.4753 s/update | lr 8.96e-06
+Epoch 2/16 | update 350/513 | global 863 | tokens 163,050,685 | loss 0.214184 | 16.1416 s/update | lr 8.95e-06
+Epoch 2/16 | update 360/513 | global 873 | tokens 164,936,103 | loss 0.212020 | 15.9671 s/update | lr 8.94e-06
+Epoch 2/16 | update 370/513 | global 883 | tokens 166,827,366 | loss 0.225492 | 16.4056 s/update | lr 8.92e-06
+Epoch 2/16 | update 380/513 | global 893 | tokens 168,726,805 | loss 0.226352 | 16.2353 s/update | lr 8.91e-06
+Epoch 2/16 | update 390/513 | global 903 | tokens 170,621,283 | loss 0.220276 | 16.3316 s/update | lr 8.9e-06
+Epoch 2/16 | update 400/513 | global 913 | tokens 172,516,348 | loss 0.214722 | 15.9745 s/update | lr 8.89e-06
+Epoch 2/16 | update 410/513 | global 923 | tokens 174,409,238 | loss 0.216094 | 16.1062 s/update | lr 8.88e-06
+Epoch 2/16 | update 420/513 | global 933 | tokens 176,302,503 | loss 0.220784 | 16.3552 s/update | lr 8.86e-06
+Epoch 2/16 | update 430/513 | global 943 | tokens 178,191,619 | loss 0.226148 | 16.2250 s/update | lr 8.85e-06
+Epoch 2/16 | update 440/513 | global 953 | tokens 180,092,184 | loss 0.210915 | 16.3163 s/update | lr 8.84e-06
+Epoch 2/16 | update 450/513 | global 963 | tokens 181,951,780 | loss 0.212792 | 16.1060 s/update | lr 8.83e-06
+Epoch 2/16 | update 460/513 | global 973 | tokens 183,828,747 | loss 0.215724 | 16.0766 s/update | lr 8.81e-06
+Epoch 2/16 | update 470/513 | global 983 | tokens 185,738,542 | loss 0.210730 | 16.3893 s/update | lr 8.8e-06
+Epoch 2/16 | update 480/513 | global 993 | tokens 187,612,427 | loss 0.217627 | 16.0589 s/update | lr 8.79e-06
+Epoch 2/16 | update 490/513 | global 1003 | tokens 189,488,351 | loss 0.216736 | 16.2392 s/update | lr 8.78e-06
+Epoch 2/16 | update 500/513 | global 1013 | tokens 191,381,812 | loss 0.227556 | 16.3383 s/update | lr 8.77e-06
+Epoch 2/16 | update 510/513 | global 1023 | tokens 193,258,594 | loss 0.211802 | 16.0296 s/update | lr 8.75e-06
+Epoch 2/16 | update 513/513 | global 1026 | tokens 193,822,464 | loss 0.217008 | 16.3141 s/update | lr 8.75e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 2 | held-out loss 0.222703 | perplexity 1.2494496334003975 | token accuracy 0.923990
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 3/16 | update 10/513 | global 1036 | tokens 195,714,193 | loss 0.214823 | 16.2058 s/update | lr 8.74e-06
+Epoch 3/16 | update 20/513 | global 1046 | tokens 197,621,436 | loss 0.226835 | 16.6422 s/update | lr 8.73e-06
+Epoch 3/16 | update 30/513 | global 1056 | tokens 199,504,213 | loss 0.216853 | 16.3520 s/update | lr 8.71e-06
+Epoch 3/16 | update 40/513 | global 1066 | tokens 201,409,660 | loss 0.213709 | 16.3617 s/update | lr 8.7e-06
+Epoch 3/16 | update 50/513 | global 1076 | tokens 203,310,623 | loss 0.216541 | 16.6288 s/update | lr 8.69e-06
+Epoch 3/16 | update 60/513 | global 1086 | tokens 205,183,678 | loss 0.212353 | 16.3720 s/update | lr 8.68e-06
+Epoch 3/16 | update 70/513 | global 1096 | tokens 207,070,325 | loss 0.219025 | 16.3809 s/update | lr 8.66e-06
+Epoch 3/16 | update 80/513 | global 1106 | tokens 208,974,538 | loss 0.212194 | 16.1336 s/update | lr 8.65e-06
+Epoch 3/16 | update 90/513 | global 1116 | tokens 210,847,120 | loss 0.219219 | 16.4010 s/update | lr 8.64e-06
+Epoch 3/16 | update 100/513 | global 1126 | tokens 212,738,106 | loss 0.212957 | 16.6590 s/update | lr 8.63e-06
+Epoch 3/16 | update 110/513 | global 1136 | tokens 214,640,282 | loss 0.217341 | 16.3378 s/update | lr 8.62e-06
+Epoch 3/16 | update 120/513 | global 1146 | tokens 216,546,479 | loss 0.213179 | 16.3618 s/update | lr 8.6e-06
+Epoch 3/16 | update 130/513 | global 1156 | tokens 218,451,015 | loss 0.217861 | 16.3520 s/update | lr 8.59e-06
+Epoch 3/16 | update 140/513 | global 1166 | tokens 220,333,186 | loss 0.217002 | 16.3383 s/update | lr 8.58e-06
+Epoch 3/16 | update 150/513 | global 1176 | tokens 222,201,879 | loss 0.217274 | 16.6570 s/update | lr 8.57e-06
+Epoch 3/16 | update 160/513 | global 1186 | tokens 224,094,049 | loss 0.212055 | 16.1819 s/update | lr 8.56e-06
+Epoch 3/16 | update 170/513 | global 1196 | tokens 225,971,945 | loss 0.218453 | 16.3477 s/update | lr 8.54e-06
+Epoch 3/16 | update 180/513 | global 1206 | tokens 227,846,909 | loss 0.216012 | 16.6260 s/update | lr 8.53e-06
+Epoch 3/16 | update 190/513 | global 1216 | tokens 229,751,427 | loss 0.217118 | 16.3642 s/update | lr 8.52e-06
+Epoch 3/16 | update 200/513 | global 1226 | tokens 231,639,792 | loss 0.221289 | 16.3882 s/update | lr 8.51e-06
+Epoch 3/16 | update 210/513 | global 1236 | tokens 233,531,217 | loss 0.215507 | 16.5835 s/update | lr 8.49e-06
+Epoch 3/16 | update 220/513 | global 1246 | tokens 235,422,928 | loss 0.215123 | 16.4242 s/update | lr 8.48e-06
+Epoch 3/16 | update 230/513 | global 1256 | tokens 237,288,103 | loss 0.210968 | 16.6503 s/update | lr 8.47e-06
+Epoch 3/16 | update 240/513 | global 1266 | tokens 239,169,193 | loss 0.220239 | 16.3559 s/update | lr 8.46e-06
+Epoch 3/16 | update 250/513 | global 1276 | tokens 241,043,974 | loss 0.212391 | 16.4024 s/update | lr 8.45e-06
+Epoch 3/16 | update 260/513 | global 1286 | tokens 242,931,929 | loss 0.218296 | 16.3593 s/update | lr 8.43e-06
+Epoch 3/16 | update 270/513 | global 1296 | tokens 244,806,628 | loss 0.212939 | 16.3873 s/update | lr 8.42e-06
+Epoch 3/16 | update 280/513 | global 1306 | tokens 246,686,239 | loss 0.207737 | 16.6412 s/update | lr 8.41e-06
+Epoch 3/16 | update 290/513 | global 1316 | tokens 248,587,621 | loss 0.207633 | 16.1325 s/update | lr 8.4e-06
+Epoch 3/16 | update 300/513 | global 1326 | tokens 250,476,020 | loss 0.220858 | 16.3817 s/update | lr 8.38e-06
+Epoch 3/16 | update 310/513 | global 1336 | tokens 252,359,605 | loss 0.211459 | 16.6120 s/update | lr 8.37e-06
+Epoch 3/16 | update 320/513 | global 1346 | tokens 254,240,972 | loss 0.221817 | 16.6094 s/update | lr 8.36e-06
+Epoch 3/16 | update 330/513 | global 1356 | tokens 256,128,563 | loss 0.204189 | 16.6452 s/update | lr 8.35e-06
+Epoch 3/16 | update 340/513 | global 1366 | tokens 258,002,360 | loss 0.221744 | 16.3545 s/update | lr 8.34e-06
+Epoch 3/16 | update 350/513 | global 1376 | tokens 259,907,267 | loss 0.208068 | 16.4074 s/update | lr 8.32e-06
+Epoch 3/16 | update 360/513 | global 1386 | tokens 261,794,848 | loss 0.206520 | 16.3270 s/update | lr 8.31e-06
+Epoch 3/16 | update 370/513 | global 1396 | tokens 263,679,395 | loss 0.211162 | 16.4003 s/update | lr 8.3e-06
+Epoch 3/16 | update 380/513 | global 1406 | tokens 265,568,628 | loss 0.210100 | 16.3734 s/update | lr 8.29e-06
+Epoch 3/16 | update 390/513 | global 1416 | tokens 267,472,178 | loss 0.212718 | 16.2158 s/update | lr 8.27e-06
+Epoch 3/16 | update 400/513 | global 1426 | tokens 269,374,577 | loss 0.212937 | 16.3403 s/update | lr 8.26e-06
+Epoch 3/16 | update 410/513 | global 1436 | tokens 271,261,433 | loss 0.208311 | 16.5496 s/update | lr 8.25e-06
+Epoch 3/16 | update 420/513 | global 1446 | tokens 273,154,791 | loss 0.211188 | 16.0637 s/update | lr 8.24e-06
+Epoch 3/16 | update 430/513 | global 1456 | tokens 275,039,716 | loss 0.205140 | 16.4884 s/update | lr 8.23e-06
+Epoch 3/16 | update 440/513 | global 1466 | tokens 276,935,305 | loss 0.217832 | 16.5992 s/update | lr 8.21e-06
+Epoch 3/16 | update 450/513 | global 1476 | tokens 278,823,214 | loss 0.209838 | 16.3391 s/update | lr 8.2e-06
+Epoch 3/16 | update 460/513 | global 1486 | tokens 280,704,163 | loss 0.205948 | 16.2323 s/update | lr 8.19e-06
+Epoch 3/16 | update 470/513 | global 1496 | tokens 282,605,124 | loss 0.218630 | 16.3223 s/update | lr 8.18e-06
+Epoch 3/16 | update 480/513 | global 1506 | tokens 284,486,258 | loss 0.213619 | 16.3445 s/update | lr 8.17e-06
+Epoch 3/16 | update 490/513 | global 1516 | tokens 286,379,193 | loss 0.208066 | 16.6455 s/update | lr 8.15e-06
+Epoch 3/16 | update 500/513 | global 1526 | tokens 288,278,841 | loss 0.217803 | 16.3224 s/update | lr 8.14e-06
+Epoch 3/16 | update 510/513 | global 1536 | tokens 290,169,465 | loss 0.206868 | 16.3368 s/update | lr 8.13e-06
+Epoch 3/16 | update 513/513 | global 1539 | tokens 290,733,696 | loss 0.208967 | 15.7472 s/update | lr 8.13e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 3 | held-out loss 0.215180 | perplexity 1.2400849404346868 | token accuracy 0.926194
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 4/16 | update 10/513 | global 1549 | tokens 292,607,247 | loss 0.209087 | 16.1305 s/update | lr 8.11e-06
+Epoch 4/16 | update 20/513 | global 1559 | tokens 294,499,602 | loss 0.208490 | 16.1118 s/update | lr 8.1e-06
+Epoch 4/16 | update 30/513 | global 1569 | tokens 296,385,934 | loss 0.206912 | 15.9473 s/update | lr 8.09e-06
+Epoch 4/16 | update 40/513 | global 1579 | tokens 298,263,620 | loss 0.210528 | 16.0300 s/update | lr 8.08e-06
+Epoch 4/16 | update 50/513 | global 1589 | tokens 300,155,183 | loss 0.213062 | 15.7241 s/update | lr 8.06e-06
+Epoch 4/16 | update 60/513 | global 1599 | tokens 302,058,115 | loss 0.210593 | 15.7236 s/update | lr 8.05e-06
+Epoch 4/16 | update 70/513 | global 1609 | tokens 303,929,166 | loss 0.212421 | 16.2477 s/update | lr 8.04e-06
+Epoch 4/16 | update 80/513 | global 1619 | tokens 305,833,335 | loss 0.215048 | 15.9799 s/update | lr 8.03e-06
+Epoch 4/16 | update 90/513 | global 1629 | tokens 307,719,438 | loss 0.210314 | 15.7599 s/update | lr 8.02e-06
+Epoch 4/16 | update 100/513 | global 1639 | tokens 309,623,658 | loss 0.212006 | 15.7404 s/update | lr 8e-06
+Epoch 4/16 | update 110/513 | global 1649 | tokens 311,509,203 | loss 0.209548 | 15.7258 s/update | lr 7.99e-06
+Epoch 4/16 | update 120/513 | global 1659 | tokens 313,406,766 | loss 0.202403 | 15.9721 s/update | lr 7.98e-06
+Epoch 4/16 | update 130/513 | global 1669 | tokens 315,302,405 | loss 0.216354 | 16.0054 s/update | lr 7.97e-06
+Epoch 4/16 | update 140/513 | global 1679 | tokens 317,195,031 | loss 0.211132 | 16.0283 s/update | lr 7.95e-06
+Epoch 4/16 | update 150/513 | global 1689 | tokens 319,090,645 | loss 0.211092 | 15.7166 s/update | lr 7.94e-06
+Epoch 4/16 | update 160/513 | global 1699 | tokens 320,987,477 | loss 0.219751 | 15.7238 s/update | lr 7.93e-06
+Epoch 4/16 | update 170/513 | global 1709 | tokens 322,877,858 | loss 0.204261 | 16.0175 s/update | lr 7.92e-06
+Epoch 4/16 | update 180/513 | global 1719 | tokens 324,759,924 | loss 0.203176 | 15.7289 s/update | lr 7.91e-06
+Epoch 4/16 | update 190/513 | global 1729 | tokens 326,656,899 | loss 0.209121 | 15.8104 s/update | lr 7.89e-06
+Epoch 4/16 | update 200/513 | global 1739 | tokens 328,557,968 | loss 0.215113 | 16.2322 s/update | lr 7.88e-06
+Epoch 4/16 | update 210/513 | global 1749 | tokens 330,437,683 | loss 0.205998 | 15.7189 s/update | lr 7.87e-06
+Epoch 4/16 | update 220/513 | global 1759 | tokens 332,331,155 | loss 0.207670 | 15.7331 s/update | lr 7.86e-06
+Epoch 4/16 | update 230/513 | global 1769 | tokens 334,221,958 | loss 0.215984 | 15.7281 s/update | lr 7.84e-06
+Epoch 4/16 | update 240/513 | global 1779 | tokens 336,115,754 | loss 0.209978 | 16.0027 s/update | lr 7.83e-06
+Epoch 4/16 | update 250/513 | global 1789 | tokens 338,002,607 | loss 0.205739 | 16.2767 s/update | lr 7.82e-06
+Epoch 4/16 | update 260/513 | global 1799 | tokens 339,866,266 | loss 0.216438 | 15.9745 s/update | lr 7.81e-06
+Epoch 4/16 | update 270/513 | global 1809 | tokens 341,782,493 | loss 0.199340 | 15.7392 s/update | lr 7.8e-06
+Epoch 4/16 | update 280/513 | global 1819 | tokens 343,656,193 | loss 0.205661 | 15.7360 s/update | lr 7.78e-06
+Epoch 4/16 | update 290/513 | global 1829 | tokens 345,544,027 | loss 0.205939 | 15.7286 s/update | lr 7.77e-06
+Epoch 4/16 | update 300/513 | global 1839 | tokens 347,437,447 | loss 0.213832 | 16.2646 s/update | lr 7.76e-06
+Epoch 4/16 | update 310/513 | global 1849 | tokens 349,312,801 | loss 0.220036 | 16.0095 s/update | lr 7.75e-06
+Epoch 4/16 | update 320/513 | global 1859 | tokens 351,196,265 | loss 0.214438 | 15.8936 s/update | lr 7.74e-06
+Epoch 4/16 | update 330/513 | global 1869 | tokens 353,085,777 | loss 0.196386 | 15.9251 s/update | lr 7.72e-06
+Epoch 4/16 | update 340/513 | global 1879 | tokens 354,977,291 | loss 0.218346 | 15.7293 s/update | lr 7.71e-06
+Epoch 4/16 | update 350/513 | global 1889 | tokens 356,869,669 | loss 0.210049 | 15.9901 s/update | lr 7.7e-06
+Epoch 4/16 | update 360/513 | global 1899 | tokens 358,753,339 | loss 0.197307 | 15.9307 s/update | lr 7.69e-06
+Epoch 4/16 | update 370/513 | global 1909 | tokens 360,642,765 | loss 0.210063 | 16.0215 s/update | lr 7.67e-06
+Epoch 4/16 | update 380/513 | global 1919 | tokens 362,528,318 | loss 0.204412 | 16.2248 s/update | lr 7.66e-06
+Epoch 4/16 | update 390/513 | global 1929 | tokens 364,401,983 | loss 0.213125 | 15.7362 s/update | lr 7.65e-06
+Epoch 4/16 | update 400/513 | global 1939 | tokens 366,287,536 | loss 0.217271 | 15.7295 s/update | lr 7.64e-06
+Epoch 4/16 | update 410/513 | global 1949 | tokens 368,173,242 | loss 0.205181 | 15.7415 s/update | lr 7.63e-06
+Epoch 4/16 | update 420/513 | global 1959 | tokens 370,072,932 | loss 0.206925 | 15.9923 s/update | lr 7.61e-06
+Epoch 4/16 | update 430/513 | global 1969 | tokens 371,940,772 | loss 0.204903 | 16.2624 s/update | lr 7.6e-06
+Epoch 4/16 | update 440/513 | global 1979 | tokens 373,821,285 | loss 0.204918 | 15.7335 s/update | lr 7.59e-06
+Epoch 4/16 | update 450/513 | global 1989 | tokens 375,707,805 | loss 0.196629 | 15.7241 s/update | lr 7.58e-06
+Epoch 4/16 | update 460/513 | global 1999 | tokens 377,588,013 | loss 0.209540 | 15.9700 s/update | lr 7.56e-06
+Epoch 4/16 | update 470/513 | global 2009 | tokens 379,480,174 | loss 0.201313 | 15.7178 s/update | lr 7.55e-06
+Epoch 4/16 | update 480/513 | global 2019 | tokens 381,387,662 | loss 0.201879 | 15.9726 s/update | lr 7.54e-06
+Epoch 4/16 | update 490/513 | global 2029 | tokens 383,284,529 | loss 0.205833 | 15.9834 s/update | lr 7.53e-06
+Epoch 4/16 | update 500/513 | global 2039 | tokens 385,186,441 | loss 0.212995 | 15.7453 s/update | lr 7.52e-06
+Epoch 4/16 | update 510/513 | global 2049 | tokens 387,075,408 | loss 0.201249 | 16.0079 s/update | lr 7.5e-06
+Epoch 4/16 | update 513/513 | global 2052 | tokens 387,644,928 | loss 0.194441 | 16.0255 s/update | lr 7.5e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 4 | held-out loss 0.210368 | perplexity 1.2341321563595553 | token accuracy 0.927754
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 5/16 | update 10/513 | global 2062 | tokens 389,546,447 | loss 0.205305 | 16.4788 s/update | lr 7.49e-06
+Epoch 5/16 | update 20/513 | global 2072 | tokens 391,428,365 | loss 0.219641 | 16.0224 s/update | lr 7.48e-06
+Epoch 5/16 | update 30/513 | global 2082 | tokens 393,329,067 | loss 0.202709 | 16.2808 s/update | lr 7.46e-06
+Epoch 5/16 | update 40/513 | global 2092 | tokens 395,222,679 | loss 0.204315 | 16.0229 s/update | lr 7.45e-06
+Epoch 5/16 | update 50/513 | global 2102 | tokens 397,111,419 | loss 0.209934 | 16.0170 s/update | lr 7.44e-06
+Epoch 5/16 | update 60/513 | global 2112 | tokens 398,999,087 | loss 0.211335 | 16.2795 s/update | lr 7.43e-06
+Epoch 5/16 | update 70/513 | global 2122 | tokens 400,901,921 | loss 0.205003 | 16.2247 s/update | lr 7.41e-06
+Epoch 5/16 | update 80/513 | global 2132 | tokens 402,776,514 | loss 0.207525 | 15.8862 s/update | lr 7.4e-06
+Epoch 5/16 | update 90/513 | global 2142 | tokens 404,658,948 | loss 0.212014 | 16.4918 s/update | lr 7.39e-06
+Epoch 5/16 | update 100/513 | global 2152 | tokens 406,562,934 | loss 0.207397 | 15.9967 s/update | lr 7.38e-06
+Epoch 5/16 | update 110/513 | global 2162 | tokens 408,461,224 | loss 0.199628 | 16.0168 s/update | lr 7.37e-06
+Epoch 5/16 | update 120/513 | global 2172 | tokens 410,334,429 | loss 0.211995 | 16.0020 s/update | lr 7.35e-06
+Epoch 5/16 | update 130/513 | global 2182 | tokens 412,226,880 | loss 0.203478 | 16.0244 s/update | lr 7.34e-06
+Epoch 5/16 | update 140/513 | global 2192 | tokens 414,091,072 | loss 0.205925 | 16.3118 s/update | lr 7.33e-06
+Epoch 5/16 | update 150/513 | global 2202 | tokens 415,975,898 | loss 0.214199 | 16.0295 s/update | lr 7.32e-06
+Epoch 5/16 | update 160/513 | global 2212 | tokens 417,889,040 | loss 0.196973 | 16.0204 s/update | lr 7.31e-06
+Epoch 5/16 | update 170/513 | global 2222 | tokens 419,768,480 | loss 0.201060 | 15.9929 s/update | lr 7.29e-06
+Epoch 5/16 | update 180/513 | global 2232 | tokens 421,650,209 | loss 0.209130 | 16.2383 s/update | lr 7.28e-06
+Epoch 5/16 | update 190/513 | global 2242 | tokens 423,559,125 | loss 0.204362 | 16.2702 s/update | lr 7.27e-06
+Epoch 5/16 | update 200/513 | global 2252 | tokens 425,426,106 | loss 0.197792 | 16.2365 s/update | lr 7.26e-06
+Epoch 5/16 | update 210/513 | global 2262 | tokens 427,303,619 | loss 0.203208 | 16.0250 s/update | lr 7.24e-06
+Epoch 5/16 | update 220/513 | global 2272 | tokens 429,189,089 | loss 0.204680 | 16.1953 s/update | lr 7.23e-06
+Epoch 5/16 | update 230/513 | global 2282 | tokens 431,062,118 | loss 0.206866 | 16.0105 s/update | lr 7.22e-06
+Epoch 5/16 | update 240/513 | global 2292 | tokens 432,944,368 | loss 0.199233 | 15.9375 s/update | lr 7.21e-06
+Epoch 5/16 | update 250/513 | global 2302 | tokens 434,831,873 | loss 0.197879 | 15.9713 s/update | lr 7.2e-06
+Epoch 5/16 | update 260/513 | global 2312 | tokens 436,706,545 | loss 0.207551 | 15.9845 s/update | lr 7.18e-06
+Epoch 5/16 | update 270/513 | global 2322 | tokens 438,618,323 | loss 0.200266 | 15.9990 s/update | lr 7.17e-06
+Epoch 5/16 | update 280/513 | global 2332 | tokens 440,507,313 | loss 0.206121 | 15.7236 s/update | lr 7.16e-06
+Epoch 5/16 | update 290/513 | global 2342 | tokens 442,401,638 | loss 0.197667 | 15.9690 s/update | lr 7.15e-06
+Epoch 5/16 | update 300/513 | global 2352 | tokens 444,299,475 | loss 0.210163 | 15.7361 s/update | lr 7.13e-06
+Epoch 5/16 | update 310/513 | global 2362 | tokens 446,193,114 | loss 0.195279 | 15.9802 s/update | lr 7.12e-06
+Epoch 5/16 | update 320/513 | global 2372 | tokens 448,082,375 | loss 0.199725 | 16.0183 s/update | lr 7.11e-06
+Epoch 5/16 | update 330/513 | global 2382 | tokens 449,956,055 | loss 0.203386 | 15.7590 s/update | lr 7.1e-06
+Epoch 5/16 | update 340/513 | global 2392 | tokens 451,841,711 | loss 0.200217 | 15.7386 s/update | lr 7.09e-06
+Epoch 5/16 | update 350/513 | global 2402 | tokens 453,714,640 | loss 0.198451 | 15.8545 s/update | lr 7.07e-06
+Epoch 5/16 | update 360/513 | global 2412 | tokens 455,612,757 | loss 0.205319 | 15.7487 s/update | lr 7.06e-06
+Epoch 5/16 | update 370/513 | global 2422 | tokens 457,514,836 | loss 0.203081 | 16.0169 s/update | lr 7.05e-06
+Epoch 5/16 | update 380/513 | global 2432 | tokens 459,392,298 | loss 0.193185 | 15.7002 s/update | lr 7.04e-06
+Epoch 5/16 | update 390/513 | global 2442 | tokens 461,287,551 | loss 0.196322 | 15.4349 s/update | lr 7.02e-06
+Epoch 5/16 | update 400/513 | global 2452 | tokens 463,177,578 | loss 0.199726 | 16.2003 s/update | lr 7.01e-06
+Epoch 5/16 | update 410/513 | global 2462 | tokens 465,071,036 | loss 0.200681 | 15.6594 s/update | lr 7e-06
+Epoch 5/16 | update 420/513 | global 2472 | tokens 466,973,240 | loss 0.203540 | 15.9805 s/update | lr 6.99e-06
+Epoch 5/16 | update 430/513 | global 2482 | tokens 468,853,811 | loss 0.202464 | 15.5081 s/update | lr 6.98e-06
+Epoch 5/16 | update 440/513 | global 2492 | tokens 470,731,479 | loss 0.206276 | 15.7383 s/update | lr 6.96e-06
+Epoch 5/16 | update 450/513 | global 2502 | tokens 472,624,828 | loss 0.206896 | 16.0077 s/update | lr 6.95e-06
+Epoch 5/16 | update 460/513 | global 2512 | tokens 474,507,038 | loss 0.199846 | 15.6536 s/update | lr 6.94e-06
+Epoch 5/16 | update 470/513 | global 2522 | tokens 476,402,444 | loss 0.206652 | 15.7461 s/update | lr 6.93e-06
+Epoch 5/16 | update 480/513 | global 2532 | tokens 478,306,341 | loss 0.188272 | 15.9342 s/update | lr 6.92e-06
+Epoch 5/16 | update 490/513 | global 2542 | tokens 480,212,824 | loss 0.199892 | 15.7027 s/update | lr 6.9e-06
+Epoch 5/16 | update 500/513 | global 2552 | tokens 482,112,959 | loss 0.201954 | 15.7353 s/update | lr 6.89e-06
+Epoch 5/16 | update 510/513 | global 2562 | tokens 484,003,201 | loss 0.207660 | 15.9681 s/update | lr 6.88e-06
+Epoch 5/16 | update 513/513 | global 2565 | tokens 484,556,160 | loss 0.210273 | 16.0013 s/update | lr 6.88e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 5 | held-out loss 0.207148 | perplexity 1.2301644725673557 | token accuracy 0.928799
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 6/16 | update 10/513 | global 2575 | tokens 486,441,105 | loss 0.205019 | 15.9808 s/update | lr 6.86e-06
+Epoch 6/16 | update 20/513 | global 2585 | tokens 488,358,034 | loss 0.207121 | 15.7349 s/update | lr 6.85e-06
+Epoch 6/16 | update 30/513 | global 2595 | tokens 490,278,861 | loss 0.205867 | 15.9777 s/update | lr 6.84e-06
+Epoch 6/16 | update 40/513 | global 2605 | tokens 492,185,269 | loss 0.195199 | 15.7274 s/update | lr 6.83e-06
+Epoch 6/16 | update 50/513 | global 2615 | tokens 494,079,971 | loss 0.200221 | 16.0093 s/update | lr 6.81e-06
+Epoch 6/16 | update 60/513 | global 2625 | tokens 495,960,821 | loss 0.198434 | 16.2007 s/update | lr 6.8e-06
+Epoch 6/16 | update 70/513 | global 2635 | tokens 497,855,317 | loss 0.201114 | 15.6513 s/update | lr 6.79e-06
+Epoch 6/16 | update 80/513 | global 2645 | tokens 499,754,069 | loss 0.193449 | 15.9924 s/update | lr 6.78e-06
+Epoch 6/16 | update 90/513 | global 2655 | tokens 501,648,081 | loss 0.203231 | 15.6156 s/update | lr 6.77e-06
+Epoch 6/16 | update 100/513 | global 2665 | tokens 503,533,265 | loss 0.194816 | 15.7297 s/update | lr 6.75e-06
+Epoch 6/16 | update 110/513 | global 2675 | tokens 505,426,815 | loss 0.196584 | 16.4549 s/update | lr 6.74e-06
+Epoch 6/16 | update 120/513 | global 2685 | tokens 507,325,549 | loss 0.201687 | 15.9710 s/update | lr 6.73e-06
+Epoch 6/16 | update 130/513 | global 2695 | tokens 509,216,231 | loss 0.195457 | 15.7252 s/update | lr 6.72e-06
+Epoch 6/16 | update 140/513 | global 2705 | tokens 511,110,660 | loss 0.206755 | 15.7145 s/update | lr 6.7e-06
+Epoch 6/16 | update 150/513 | global 2715 | tokens 513,008,250 | loss 0.202294 | 15.7281 s/update | lr 6.69e-06
+Epoch 6/16 | update 160/513 | global 2725 | tokens 514,879,530 | loss 0.189989 | 16.0519 s/update | lr 6.68e-06
+Epoch 6/16 | update 170/513 | global 2735 | tokens 516,748,994 | loss 0.200831 | 16.0034 s/update | lr 6.67e-06
+Epoch 6/16 | update 180/513 | global 2745 | tokens 518,642,659 | loss 0.206183 | 15.9816 s/update | lr 6.66e-06
+Epoch 6/16 | update 190/513 | global 2755 | tokens 520,500,037 | loss 0.201506 | 15.7179 s/update | lr 6.64e-06
+Epoch 6/16 | update 200/513 | global 2765 | tokens 522,399,730 | loss 0.198709 | 15.7091 s/update | lr 6.63e-06
+Epoch 6/16 | update 210/513 | global 2775 | tokens 524,269,793 | loss 0.201280 | 15.9872 s/update | lr 6.62e-06
+Epoch 6/16 | update 220/513 | global 2785 | tokens 526,157,931 | loss 0.199006 | 15.9648 s/update | lr 6.61e-06
+Epoch 6/16 | update 230/513 | global 2795 | tokens 528,044,312 | loss 0.198260 | 16.0010 s/update | lr 6.59e-06
+Epoch 6/16 | update 240/513 | global 2805 | tokens 529,931,836 | loss 0.203542 | 16.2129 s/update | lr 6.58e-06
+Epoch 6/16 | update 250/513 | global 2815 | tokens 531,814,206 | loss 0.206833 | 15.7194 s/update | lr 6.57e-06
+Epoch 6/16 | update 260/513 | global 2825 | tokens 533,710,310 | loss 0.195562 | 15.7277 s/update | lr 6.56e-06
+Epoch 6/16 | update 270/513 | global 2835 | tokens 535,601,648 | loss 0.193316 | 15.4631 s/update | lr 6.55e-06
+Epoch 6/16 | update 280/513 | global 2845 | tokens 537,498,999 | loss 0.199965 | 15.8094 s/update | lr 6.53e-06
+Epoch 6/16 | update 290/513 | global 2855 | tokens 539,380,400 | loss 0.205052 | 16.2507 s/update | lr 6.52e-06
+Epoch 6/16 | update 300/513 | global 2865 | tokens 541,280,291 | loss 0.201225 | 15.9622 s/update | lr 6.51e-06
+Epoch 6/16 | update 310/513 | global 2875 | tokens 543,148,245 | loss 0.201698 | 15.4449 s/update | lr 6.5e-06
+Epoch 6/16 | update 320/513 | global 2885 | tokens 545,045,208 | loss 0.198935 | 15.9637 s/update | lr 6.49e-06
+Epoch 6/16 | update 330/513 | global 2895 | tokens 546,920,763 | loss 0.205855 | 15.7221 s/update | lr 6.47e-06
+Epoch 6/16 | update 340/513 | global 2905 | tokens 548,806,015 | loss 0.194583 | 16.1794 s/update | lr 6.46e-06
+Epoch 6/16 | update 350/513 | global 2915 | tokens 550,687,188 | loss 0.194608 | 15.9779 s/update | lr 6.45e-06
+Epoch 6/16 | update 360/513 | global 2925 | tokens 552,573,414 | loss 0.203346 | 15.7239 s/update | lr 6.44e-06
+Epoch 6/16 | update 370/513 | global 2935 | tokens 554,450,925 | loss 0.187499 | 16.1990 s/update | lr 6.42e-06
+Epoch 6/16 | update 380/513 | global 2945 | tokens 556,345,147 | loss 0.200819 | 15.7055 s/update | lr 6.41e-06
+Epoch 6/16 | update 390/513 | global 2955 | tokens 558,258,708 | loss 0.204671 | 15.9804 s/update | lr 6.4e-06
+Epoch 6/16 | update 400/513 | global 2965 | tokens 560,150,721 | loss 0.199341 | 15.9662 s/update | lr 6.39e-06
+Epoch 6/16 | update 410/513 | global 2975 | tokens 562,019,802 | loss 0.200054 | 15.9630 s/update | lr 6.38e-06
+Epoch 6/16 | update 420/513 | global 2985 | tokens 563,906,448 | loss 0.205899 | 15.9578 s/update | lr 6.36e-06
+Epoch 6/16 | update 430/513 | global 2995 | tokens 565,792,162 | loss 0.198814 | 15.7225 s/update | lr 6.35e-06
+Epoch 6/16 | update 440/513 | global 3005 | tokens 567,676,546 | loss 0.188577 | 15.6872 s/update | lr 6.34e-06
+Epoch 6/16 | update 450/513 | global 3015 | tokens 569,556,222 | loss 0.195005 | 16.1679 s/update | lr 6.33e-06
+Epoch 6/16 | update 460/513 | global 3025 | tokens 571,445,394 | loss 0.199055 | 15.9851 s/update | lr 6.31e-06
+Epoch 6/16 | update 470/513 | global 3035 | tokens 573,344,116 | loss 0.194227 | 16.0003 s/update | lr 6.3e-06
+Epoch 6/16 | update 480/513 | global 3045 | tokens 575,226,538 | loss 0.202973 | 15.7343 s/update | lr 6.29e-06
+Epoch 6/16 | update 490/513 | global 3055 | tokens 577,124,980 | loss 0.201420 | 15.7348 s/update | lr 6.28e-06
+Epoch 6/16 | update 500/513 | global 3065 | tokens 579,016,818 | loss 0.202154 | 16.2151 s/update | lr 6.27e-06
+Epoch 6/16 | update 510/513 | global 3075 | tokens 580,906,991 | loss 0.196274 | 15.9907 s/update | lr 6.25e-06
+Epoch 6/16 | update 513/513 | global 3078 | tokens 581,467,392 | loss 0.207245 | 16.1930 s/update | lr 6.25e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 6 | held-out loss 0.204505 | perplexity 1.2269173620048692 | token accuracy 0.929394
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 7/16 | update 10/513 | global 3088 | tokens 583,363,619 | loss 0.185422 | 15.9687 s/update | lr 6.24e-06
+Epoch 7/16 | update 20/513 | global 3098 | tokens 585,241,065 | loss 0.202467 | 16.2570 s/update | lr 6.23e-06
+Epoch 7/16 | update 30/513 | global 3108 | tokens 587,138,623 | loss 0.197687 | 15.9540 s/update | lr 6.21e-06
+Epoch 7/16 | update 40/513 | global 3118 | tokens 589,016,585 | loss 0.201805 | 16.2208 s/update | lr 6.2e-06
+Epoch 7/16 | update 50/513 | global 3128 | tokens 590,893,957 | loss 0.200743 | 16.2029 s/update | lr 6.19e-06
+Epoch 7/16 | update 60/513 | global 3138 | tokens 592,789,984 | loss 0.203928 | 15.9845 s/update | lr 6.18e-06
+Epoch 7/16 | update 70/513 | global 3148 | tokens 594,667,362 | loss 0.190864 | 16.0056 s/update | lr 6.16e-06
+Epoch 7/16 | update 80/513 | global 3158 | tokens 596,567,729 | loss 0.199015 | 15.9844 s/update | lr 6.15e-06
+Epoch 7/16 | update 90/513 | global 3168 | tokens 598,458,424 | loss 0.197572 | 15.9110 s/update | lr 6.14e-06
+Epoch 7/16 | update 100/513 | global 3178 | tokens 600,345,666 | loss 0.201701 | 16.2542 s/update | lr 6.13e-06
+Epoch 7/16 | update 110/513 | global 3188 | tokens 602,230,705 | loss 0.196199 | 15.7076 s/update | lr 6.12e-06
+Epoch 7/16 | update 120/513 | global 3198 | tokens 604,118,543 | loss 0.199746 | 16.0025 s/update | lr 6.1e-06
+Epoch 7/16 | update 130/513 | global 3208 | tokens 606,015,161 | loss 0.196851 | 16.1990 s/update | lr 6.09e-06
+Epoch 7/16 | update 140/513 | global 3218 | tokens 607,883,704 | loss 0.200782 | 15.9501 s/update | lr 6.08e-06
+Epoch 7/16 | update 150/513 | global 3228 | tokens 609,771,311 | loss 0.198960 | 16.2062 s/update | lr 6.07e-06
+Epoch 7/16 | update 160/513 | global 3238 | tokens 611,672,252 | loss 0.197708 | 15.9419 s/update | lr 6.06e-06
+Epoch 7/16 | update 170/513 | global 3248 | tokens 613,561,125 | loss 0.199209 | 15.9684 s/update | lr 6.04e-06
+Epoch 7/16 | update 180/513 | global 3258 | tokens 615,453,633 | loss 0.198336 | 16.2176 s/update | lr 6.03e-06
+Epoch 7/16 | update 190/513 | global 3268 | tokens 617,347,683 | loss 0.192400 | 15.8698 s/update | lr 6.02e-06
+Epoch 7/16 | update 200/513 | global 3278 | tokens 619,225,308 | loss 0.197246 | 15.9685 s/update | lr 6.01e-06
+Epoch 7/16 | update 210/513 | global 3288 | tokens 621,138,625 | loss 0.198886 | 15.9695 s/update | lr 5.99e-06
+Epoch 7/16 | update 220/513 | global 3298 | tokens 623,035,074 | loss 0.196228 | 15.9463 s/update | lr 5.98e-06
+Epoch 7/16 | update 230/513 | global 3308 | tokens 624,929,324 | loss 0.197284 | 16.1698 s/update | lr 5.97e-06
+Epoch 7/16 | update 240/513 | global 3318 | tokens 626,832,603 | loss 0.201974 | 16.0275 s/update | lr 5.96e-06
+Epoch 7/16 | update 250/513 | global 3328 | tokens 628,726,464 | loss 0.195140 | 16.0658 s/update | lr 5.95e-06
+Epoch 7/16 | update 260/513 | global 3338 | tokens 630,617,578 | loss 0.198089 | 16.4331 s/update | lr 5.93e-06
+Epoch 7/16 | update 270/513 | global 3348 | tokens 632,518,269 | loss 0.205985 | 15.9614 s/update | lr 5.92e-06
+Epoch 7/16 | update 280/513 | global 3358 | tokens 634,418,930 | loss 0.205353 | 15.8789 s/update | lr 5.91e-06
+Epoch 7/16 | update 290/513 | global 3368 | tokens 636,306,926 | loss 0.202920 | 15.9511 s/update | lr 5.9e-06
+Epoch 7/16 | update 300/513 | global 3378 | tokens 638,197,020 | loss 0.198214 | 16.0009 s/update | lr 5.88e-06
+Epoch 7/16 | update 310/513 | global 3388 | tokens 640,091,755 | loss 0.195848 | 16.2269 s/update | lr 5.87e-06
+Epoch 7/16 | update 320/513 | global 3398 | tokens 641,979,775 | loss 0.199024 | 15.9807 s/update | lr 5.86e-06
+Epoch 7/16 | update 330/513 | global 3408 | tokens 643,867,189 | loss 0.206002 | 15.9686 s/update | lr 5.85e-06
+Epoch 7/16 | update 340/513 | global 3418 | tokens 645,750,533 | loss 0.200325 | 15.9498 s/update | lr 5.84e-06
+Epoch 7/16 | update 350/513 | global 3428 | tokens 647,632,153 | loss 0.196891 | 15.8756 s/update | lr 5.82e-06
+Epoch 7/16 | update 360/513 | global 3438 | tokens 649,527,704 | loss 0.198634 | 16.2224 s/update | lr 5.81e-06
+Epoch 7/16 | update 370/513 | global 3448 | tokens 651,404,115 | loss 0.200388 | 16.1910 s/update | lr 5.8e-06
+Epoch 7/16 | update 380/513 | global 3458 | tokens 653,294,665 | loss 0.201623 | 15.8414 s/update | lr 5.79e-06
+Epoch 7/16 | update 390/513 | global 3468 | tokens 655,154,310 | loss 0.192414 | 16.2180 s/update | lr 5.77e-06
+Epoch 7/16 | update 400/513 | global 3478 | tokens 657,058,107 | loss 0.192986 | 15.9421 s/update | lr 5.76e-06
+Epoch 7/16 | update 410/513 | global 3488 | tokens 658,933,224 | loss 0.193387 | 16.2216 s/update | lr 5.75e-06
+Epoch 7/16 | update 420/513 | global 3498 | tokens 660,807,668 | loss 0.183128 | 15.9601 s/update | lr 5.74e-06
+Epoch 7/16 | update 430/513 | global 3508 | tokens 662,711,433 | loss 0.193340 | 15.9931 s/update | lr 5.73e-06
+Epoch 7/16 | update 440/513 | global 3518 | tokens 664,594,958 | loss 0.199363 | 16.1857 s/update | lr 5.71e-06
+Epoch 7/16 | update 450/513 | global 3528 | tokens 666,497,157 | loss 0.199652 | 15.9036 s/update | lr 5.7e-06
+Epoch 7/16 | update 460/513 | global 3538 | tokens 668,371,948 | loss 0.213031 | 15.9115 s/update | lr 5.69e-06
+Epoch 7/16 | update 470/513 | global 3548 | tokens 670,242,100 | loss 0.188998 | 15.8361 s/update | lr 5.68e-06
+Epoch 7/16 | update 480/513 | global 3558 | tokens 672,132,270 | loss 0.189099 | 16.1334 s/update | lr 5.67e-06
+Epoch 7/16 | update 490/513 | global 3568 | tokens 674,030,432 | loss 0.207082 | 16.1580 s/update | lr 5.65e-06
+Epoch 7/16 | update 500/513 | global 3578 | tokens 675,918,928 | loss 0.209130 | 15.8504 s/update | lr 5.64e-06
+Epoch 7/16 | update 510/513 | global 3588 | tokens 677,819,555 | loss 0.184445 | 15.9084 s/update | lr 5.63e-06
+Epoch 7/16 | update 513/513 | global 3591 | tokens 678,378,624 | loss 0.198448 | 15.8549 s/update | lr 5.63e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 7 | held-out loss 0.202725 | perplexity 1.2247360596344117 | token accuracy 0.930129
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 8/16 | update 10/513 | global 3601 | tokens 680,277,436 | loss 0.197022 | 15.9862 s/update | lr 5.61e-06
+Epoch 8/16 | update 20/513 | global 3611 | tokens 682,187,487 | loss 0.192624 | 15.8887 s/update | lr 5.6e-06
+Epoch 8/16 | update 30/513 | global 3621 | tokens 684,076,988 | loss 0.192418 | 15.9455 s/update | lr 5.59e-06
+Epoch 8/16 | update 40/513 | global 3631 | tokens 685,975,342 | loss 0.203595 | 15.9615 s/update | lr 5.58e-06
+Epoch 8/16 | update 50/513 | global 3641 | tokens 687,835,441 | loss 0.197142 | 15.9276 s/update | lr 5.56e-06
+Epoch 8/16 | update 60/513 | global 3651 | tokens 689,705,950 | loss 0.188684 | 15.4655 s/update | lr 5.55e-06
+Epoch 8/16 | update 70/513 | global 3661 | tokens 691,611,310 | loss 0.196206 | 15.8233 s/update | lr 5.54e-06
+Epoch 8/16 | update 80/513 | global 3671 | tokens 693,492,540 | loss 0.200073 | 15.9720 s/update | lr 5.53e-06
+Epoch 8/16 | update 90/513 | global 3681 | tokens 695,373,413 | loss 0.194442 | 15.9554 s/update | lr 5.52e-06
+Epoch 8/16 | update 100/513 | global 3691 | tokens 697,266,019 | loss 0.197024 | 15.9349 s/update | lr 5.5e-06
+Epoch 8/16 | update 110/513 | global 3701 | tokens 699,147,039 | loss 0.202353 | 15.7141 s/update | lr 5.49e-06
+Epoch 8/16 | update 120/513 | global 3711 | tokens 701,017,339 | loss 0.196071 | 15.9718 s/update | lr 5.48e-06
+Epoch 8/16 | update 130/513 | global 3721 | tokens 702,944,595 | loss 0.196038 | 15.9682 s/update | lr 5.47e-06
+Epoch 8/16 | update 140/513 | global 3731 | tokens 704,837,234 | loss 0.196544 | 15.9882 s/update | lr 5.45e-06
+Epoch 8/16 | update 150/513 | global 3741 | tokens 706,734,918 | loss 0.200822 | 15.8872 s/update | lr 5.44e-06
+Epoch 8/16 | update 160/513 | global 3751 | tokens 708,622,896 | loss 0.201522 | 15.7028 s/update | lr 5.43e-06
+Epoch 8/16 | update 170/513 | global 3761 | tokens 710,499,615 | loss 0.198525 | 15.7129 s/update | lr 5.42e-06
+Epoch 8/16 | update 180/513 | global 3771 | tokens 712,384,477 | loss 0.197956 | 15.9281 s/update | lr 5.41e-06
+Epoch 8/16 | update 190/513 | global 3781 | tokens 714,263,112 | loss 0.198475 | 15.9985 s/update | lr 5.39e-06
+Epoch 8/16 | update 200/513 | global 3791 | tokens 716,145,715 | loss 0.198933 | 16.2385 s/update | lr 5.38e-06
+Epoch 8/16 | update 210/513 | global 3801 | tokens 718,057,616 | loss 0.192687 | 15.7120 s/update | lr 5.37e-06
+Epoch 8/16 | update 220/513 | global 3811 | tokens 719,935,126 | loss 0.201156 | 15.7096 s/update | lr 5.36e-06
+Epoch 8/16 | update 230/513 | global 3821 | tokens 721,824,892 | loss 0.185673 | 15.9383 s/update | lr 5.34e-06
+Epoch 8/16 | update 240/513 | global 3831 | tokens 723,709,771 | loss 0.201773 | 15.7118 s/update | lr 5.33e-06
+Epoch 8/16 | update 250/513 | global 3841 | tokens 725,594,125 | loss 0.201311 | 16.2462 s/update | lr 5.32e-06
+Epoch 8/16 | update 260/513 | global 3851 | tokens 727,473,036 | loss 0.190749 | 15.9703 s/update | lr 5.31e-06
+Epoch 8/16 | update 270/513 | global 3861 | tokens 729,352,529 | loss 0.191472 | 15.7222 s/update | lr 5.3e-06
+Epoch 8/16 | update 280/513 | global 3871 | tokens 731,238,399 | loss 0.200156 | 16.1763 s/update | lr 5.28e-06
+Epoch 8/16 | update 290/513 | global 3881 | tokens 733,123,408 | loss 0.204345 | 15.7114 s/update | lr 5.27e-06
+Epoch 8/16 | update 300/513 | global 3891 | tokens 735,012,974 | loss 0.195381 | 15.9958 s/update | lr 5.26e-06
+Epoch 8/16 | update 310/513 | global 3901 | tokens 736,887,763 | loss 0.198794 | 15.6679 s/update | lr 5.25e-06
+Epoch 8/16 | update 320/513 | global 3911 | tokens 738,759,837 | loss 0.193139 | 15.9458 s/update | lr 5.24e-06
+Epoch 8/16 | update 330/513 | global 3921 | tokens 740,659,286 | loss 0.195791 | 15.9672 s/update | lr 5.22e-06
+Epoch 8/16 | update 340/513 | global 3931 | tokens 742,540,984 | loss 0.197778 | 15.6354 s/update | lr 5.21e-06
+Epoch 8/16 | update 350/513 | global 3941 | tokens 744,412,032 | loss 0.191144 | 15.4804 s/update | lr 5.2e-06
+Epoch 8/16 | update 360/513 | global 3951 | tokens 746,300,948 | loss 0.199776 | 16.2044 s/update | lr 5.19e-06
+Epoch 8/16 | update 370/513 | global 3961 | tokens 748,211,272 | loss 0.193315 | 15.9676 s/update | lr 5.17e-06
+Epoch 8/16 | update 380/513 | global 3971 | tokens 750,104,628 | loss 0.195385 | 15.9846 s/update | lr 5.16e-06
+Epoch 8/16 | update 390/513 | global 3981 | tokens 752,002,356 | loss 0.199282 | 15.5824 s/update | lr 5.15e-06
+Epoch 8/16 | update 400/513 | global 3991 | tokens 753,903,437 | loss 0.204931 | 15.7060 s/update | lr 5.14e-06
+Epoch 8/16 | update 410/513 | global 4001 | tokens 755,792,678 | loss 0.202036 | 15.9610 s/update | lr 5.13e-06
+Epoch 8/16 | update 420/513 | global 4011 | tokens 757,688,983 | loss 0.195883 | 15.9708 s/update | lr 5.11e-06
+Epoch 8/16 | update 430/513 | global 4021 | tokens 759,569,276 | loss 0.200135 | 16.2521 s/update | lr 5.1e-06
+Epoch 8/16 | update 440/513 | global 4031 | tokens 761,468,794 | loss 0.193226 | 15.9652 s/update | lr 5.09e-06
+Epoch 8/16 | update 450/513 | global 4041 | tokens 763,362,690 | loss 0.204605 | 15.6490 s/update | lr 5.08e-06
+Epoch 8/16 | update 460/513 | global 4051 | tokens 765,263,122 | loss 0.187873 | 15.9481 s/update | lr 5.06e-06
+Epoch 8/16 | update 470/513 | global 4061 | tokens 767,145,856 | loss 0.196908 | 15.6760 s/update | lr 5.05e-06
+Epoch 8/16 | update 480/513 | global 4071 | tokens 769,036,527 | loss 0.196932 | 15.9613 s/update | lr 5.04e-06
+Epoch 8/16 | update 490/513 | global 4081 | tokens 770,940,799 | loss 0.189963 | 16.1571 s/update | lr 5.03e-06
+Epoch 8/16 | update 500/513 | global 4091 | tokens 772,842,699 | loss 0.193847 | 15.7155 s/update | lr 5.02e-06
+Epoch 8/16 | update 510/513 | global 4101 | tokens 774,731,248 | loss 0.192848 | 15.9833 s/update | lr 5e-06
+Epoch 8/16 | update 513/513 | global 4104 | tokens 775,289,856 | loss 0.195936 | 15.9491 s/update | lr 5e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 8 | held-out loss 0.201306 | perplexity 1.2229988213050857 | token accuracy 0.930477
+CUDA placement | training | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 69,319 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 9/16 | update 10/513 | global 4114 | tokens 777,186,764 | loss 0.191187 | 16.2096 s/update | lr 4.99e-06
+Epoch 9/16 | update 20/513 | global 4124 | tokens 779,074,065 | loss 0.206089 | 16.0016 s/update | lr 4.98e-06
+Epoch 9/16 | update 30/513 | global 4134 | tokens 780,963,493 | loss 0.194087 | 16.2860 s/update | lr 4.96e-06
+Epoch 9/16 | update 40/513 | global 4144 | tokens 782,856,268 | loss 0.192921 | 16.2734 s/update | lr 4.95e-06
+Epoch 9/16 | update 50/513 | global 4154 | tokens 784,767,156 | loss 0.192949 | 16.0086 s/update | lr 4.94e-06
+Epoch 9/16 | update 60/513 | global 4164 | tokens 786,631,299 | loss 0.197544 | 16.0266 s/update | lr 4.93e-06
+Epoch 9/16 | update 70/513 | global 4174 | tokens 788,521,204 | loss 0.205783 | 15.6840 s/update | lr 4.91e-06
+Epoch 9/16 | update 80/513 | global 4184 | tokens 790,393,426 | loss 0.201347 | 15.6844 s/update | lr 4.9e-06
+Epoch 9/16 | update 90/513 | global 4194 | tokens 792,283,042 | loss 0.190831 | 15.7295 s/update | lr 4.89e-06
+Epoch 9/16 | update 100/513 | global 4204 | tokens 794,163,457 | loss 0.193538 | 15.6877 s/update | lr 4.88e-06
+Epoch 9/16 | update 110/513 | global 4214 | tokens 796,054,419 | loss 0.198653 | 15.6960 s/update | lr 4.87e-06
+Epoch 9/16 | update 120/513 | global 4224 | tokens 797,923,837 | loss 0.200985 | 15.9268 s/update | lr 4.85e-06
+Epoch 9/16 | update 130/513 | global 4234 | tokens 799,812,813 | loss 0.196707 | 15.6833 s/update | lr 4.84e-06
+Epoch 9/16 | update 140/513 | global 4244 | tokens 801,717,996 | loss 0.188805 | 15.9610 s/update | lr 4.83e-06
+Epoch 9/16 | update 150/513 | global 4254 | tokens 803,607,139 | loss 0.191172 | 15.6802 s/update | lr 4.82e-06
+Epoch 9/16 | update 160/513 | global 4264 | tokens 805,500,709 | loss 0.191422 | 15.6922 s/update | lr 4.81e-06
+Epoch 9/16 | update 170/513 | global 4274 | tokens 807,396,401 | loss 0.194772 | 15.9314 s/update | lr 4.79e-06
+Epoch 9/16 | update 180/513 | global 4284 | tokens 809,287,528 | loss 0.189561 | 15.6725 s/update | lr 4.78e-06
+Epoch 9/16 | update 190/513 | global 4294 | tokens 811,169,183 | loss 0.191782 | 15.6965 s/update | lr 4.77e-06
+Epoch 9/16 | update 200/513 | global 4304 | tokens 813,058,253 | loss 0.197343 | 15.6785 s/update | lr 4.76e-06
+Epoch 9/16 | update 210/513 | global 4314 | tokens 814,938,511 | loss 0.198908 | 15.2489 s/update | lr 4.74e-06
+Epoch 9/16 | update 220/513 | global 4324 | tokens 816,831,244 | loss 0.191813 | 15.9526 s/update | lr 4.73e-06
+Epoch 9/16 | update 230/513 | global 4334 | tokens 818,711,458 | loss 0.191128 | 15.9188 s/update | lr 4.72e-06
+Epoch 9/16 | update 240/513 | global 4344 | tokens 820,616,329 | loss 0.202126 | 15.6895 s/update | lr 4.71e-06
+Epoch 9/16 | update 250/513 | global 4354 | tokens 822,500,936 | loss 0.194958 | 15.9116 s/update | lr 4.7e-06
+Epoch 9/16 | update 260/513 | global 4364 | tokens 824,392,921 | loss 0.185857 | 15.6861 s/update | lr 4.68e-06
+Epoch 9/16 | update 270/513 | global 4374 | tokens 826,285,527 | loss 0.202937 | 15.9426 s/update | lr 4.67e-06
+Epoch 9/16 | update 280/513 | global 4384 | tokens 828,161,357 | loss 0.201126 | 15.6716 s/update | lr 4.66e-06
+Epoch 9/16 | update 290/513 | global 4394 | tokens 830,057,370 | loss 0.191957 | 15.6919 s/update | lr 4.65e-06
+Epoch 9/16 | update 300/513 | global 4404 | tokens 831,968,676 | loss 0.196974 | 15.7987 s/update | lr 4.63e-06
+Epoch 9/16 | update 310/513 | global 4414 | tokens 833,861,803 | loss 0.192405 | 15.6703 s/update | lr 4.62e-06
+Epoch 9/16 | update 320/513 | global 4424 | tokens 835,743,537 | loss 0.197980 | 15.6724 s/update | lr 4.61e-06
+Epoch 9/16 | update 330/513 | global 4434 | tokens 837,624,711 | loss 0.195179 | 15.6358 s/update | lr 4.6e-06
+Epoch 9/16 | update 340/513 | global 4444 | tokens 839,496,036 | loss 0.188693 | 15.8756 s/update | lr 4.59e-06
+Epoch 9/16 | update 350/513 | global 4454 | tokens 841,377,310 | loss 0.187312 | 15.9439 s/update | lr 4.57e-06
+Epoch 9/16 | update 360/513 | global 4464 | tokens 843,279,255 | loss 0.191377 | 15.8390 s/update | lr 4.56e-06
+Epoch 9/16 | update 370/513 | global 4474 | tokens 845,176,764 | loss 0.193977 | 15.6766 s/update | lr 4.55e-06
+Epoch 9/16 | update 380/513 | global 4484 | tokens 847,075,290 | loss 0.189804 | 15.6843 s/update | lr 4.54e-06
+Epoch 9/16 | update 390/513 | global 4494 | tokens 848,965,094 | loss 0.201219 | 15.6810 s/update | lr 4.52e-06
+Epoch 9/16 | update 400/513 | global 4504 | tokens 850,829,955 | loss 0.198852 | 15.9613 s/update | lr 4.51e-06
+Epoch 9/16 | update 410/513 | global 4514 | tokens 852,718,663 | loss 0.194682 | 15.6830 s/update | lr 4.5e-06
+Epoch 9/16 | update 420/513 | global 4524 | tokens 854,624,444 | loss 0.192318 | 15.6008 s/update | lr 4.49e-06
+Epoch 9/16 | update 430/513 | global 4534 | tokens 856,519,471 | loss 0.197066 | 15.9406 s/update | lr 4.48e-06
+Epoch 9/16 | update 440/513 | global 4544 | tokens 858,418,899 | loss 0.195508 | 15.3852 s/update | lr 4.46e-06
+Epoch 9/16 | update 450/513 | global 4554 | tokens 860,315,543 | loss 0.192485 | 15.9639 s/update | lr 4.45e-06
+Epoch 9/16 | update 460/513 | global 4564 | tokens 862,191,046 | loss 0.191474 | 15.6849 s/update | lr 4.44e-06
+Epoch 9/16 | update 470/513 | global 4574 | tokens 864,092,308 | loss 0.194067 | 15.9221 s/update | lr 4.43e-06
+Epoch 9/16 | update 480/513 | global 4584 | tokens 865,983,809 | loss 0.189978 | 15.9103 s/update | lr 4.42e-06
+Epoch 9/16 | update 490/513 | global 4594 | tokens 867,879,266 | loss 0.193373 | 15.4278 s/update | lr 4.4e-06
+Epoch 9/16 | update 500/513 | global 4604 | tokens 869,751,630 | loss 0.194043 | 15.6877 s/update | lr 4.39e-06
+Epoch 9/16 | update 510/513 | global 4614 | tokens 871,638,392 | loss 0.189882 | 15.4343 s/update | lr 4.38e-06
+Epoch 9/16 | update 513/513 | global 4617 | tokens 872,201,088 | loss 0.199618 | 15.9411 s/update | lr 4.38e-06
+CUDA placement | held-out evaluation | 26/26 blocks resident | 0 streamed | 0 staging slots | block weights in VRAM 3,861 MiB | pageable CPU weights 0 MiB | measured workload peak 2,005 MiB above placement | VRAM headroom 2,863 MiB
+Epoch 9 | held-out loss 0.200105 | perplexity 1.2215310401297002 | token accuracy 0.930681

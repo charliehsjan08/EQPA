@@ -1,0 +1,30 @@
+== DLA dimensions ==
+ N  so(2^N)  QPA RY+CNOT  so(2N)  Z2-FF EQNN
+ 2        6            6       6           6
+ 3       28           28      15          15
+ 4      120          120      28          28
+ 5      496          496      45          45
+
+== theta-gradient variance, ||s||=1, L=2N, 300 samples ==
+white = i.i.d. Gaussian s;  nnZZ = s proportional to Z_j Z_{j+1} (middle pair)
+ N      s model  Var[grad]   Var_shot   SNR/shot      2^-N
+ 4  white   QPA  3.830e-03  4.963e-02  7.717e-02  6.25e-02
+ 4  white  EQNN  7.268e-04  5.554e-02  1.309e-02  6.25e-02
+ 4   nnZZ   QPA  3.591e-03  5.527e-02  6.498e-02  6.25e-02
+ 4   nnZZ  EQNN  3.681e-03  5.411e-02  6.802e-02  6.25e-02
+ 6  white   QPA  2.664e-04  1.543e-02  1.727e-02  1.56e-02
+ 6  white  EQNN  1.042e-04  1.498e-02  6.955e-03  1.56e-02
+ 6   nnZZ   QPA  2.434e-04  1.520e-02  1.601e-02  1.56e-02
+ 6   nnZZ  EQNN  3.070e-04  1.425e-02  2.154e-02  1.56e-02
+ 8  white   QPA  1.314e-05  3.764e-03  3.491e-03  3.91e-03
+ 8  white  EQNN  7.924e-06  3.785e-03  2.093e-03  3.91e-03
+ 8   nnZZ   QPA  1.560e-05  3.876e-03  4.024e-03  3.91e-03
+ 8   nnZZ  EQNN  4.518e-05  3.645e-03  1.239e-02  3.91e-03
+10  white   QPA  8.741e-07  9.722e-04  8.991e-04  9.77e-04
+10  white  EQNN  8.867e-07  9.730e-04  9.112e-04  9.77e-04
+10   nnZZ   QPA  9.013e-07  9.748e-04  9.246e-04  9.77e-04
+10   nnZZ  EQNN  4.002e-06  9.258e-04  4.323e-03  9.77e-04
+12  white   QPA  5.587e-08  2.440e-04  2.290e-04  2.44e-04
+12  white  EQNN  6.462e-08  2.435e-04  2.654e-04  2.44e-04
+12   nnZZ   QPA  5.844e-08  2.440e-04  2.395e-04  2.44e-04
+12   nnZZ  EQNN  3.037e-07  2.336e-04  1.300e-03  2.44e-04

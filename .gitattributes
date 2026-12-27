@@ -1,0 +1,12 @@
+# Nano4 帳號與計畫代號只在本機保留，commit 時自動換成 placeholder（filter 設在本機 .git/config）
+*.json   filter=redact
+*.log    filter=redact
+*.md     filter=redact
+*.py     filter=redact
+*.sbatch filter=redact
+*.sh     filter=redact
+*.txt    filter=redact
+*.ps1    filter=redact
+*.tex    filter=redact
+*.csv    filter=redact
+*.tsv    filter=redact

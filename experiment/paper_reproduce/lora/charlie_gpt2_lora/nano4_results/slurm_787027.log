@@ -1,0 +1,295 @@
+Mon Nov 16 20:06:42 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:3A:00.0 Off |                    0 |
+| N/A   36C    P0             76W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+run.py config: {"quick": true, "resume": false, "out": "outputs", "cpu_shim": false, "paper_args": ["--no-qpa", "--epochs", "3", "--rank", "4", "--dropout", "0.05", "--learning-rate", "1e-5", "--train-batch-size", "1", "--eval-batch-size", "2", "--seq-length", "512", "--seed", "2025", "--log-every", "100", "--model", "data/gpt2"], "dataset": "data/wikitext-2-raw-v1"}
+
+=== quick 1/3: smoke ===
+$ /home/<NANO4_USER>/miniconda3/envs/lora39/bin/python -u src/train.py --no-qpa --epochs 3 --rank 4 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 100 --model data/gpt2 --dataset data/wikitext-2-raw-v1 --smoke --warmup-steps 10 --measure-steps 30 --eval-steps 10 --output-dir outputs/quick/smoke
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/40 [00:00<?, ? examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 107.90 examples/s]Map: 100%|██████████| 40/40 [00:00<00:00, 101.87 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 109.99 examples/s]Map: 100%|██████████| 20/20 [00:00<00:00, 100.16 examples/s]
+{
+  "mode": "smoke",
+  "adapter_method": "lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4"
+  },
+  "trainable_parameters": 204100,
+  "qubits": null,
+  "setup_seconds": 75.33998746564612,
+  "output_dir": "/home/<NANO4_USER>/work/charlie_gpt2_lora/outputs/quick/smoke"
+}
+Smoke warm-up | update 10/10 | global 10 | loss 9.926438 | 0.0886 s/update | lr 1e-05
+Smoke measured | update 30/30 | global 40 | loss 10.311193 | 0.0890 s/update | lr 1e-05
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "setup_seconds": 75.33998746564612,
+  "warmup": {
+    "updates": 10,
+    "mean_loss": 9.58608283996582,
+    "last_loss": 9.926438331604004,
+    "seconds": 4.605923905968666,
+    "seconds_per_update": 0.46059239059686663,
+    "median_seconds_per_update": 0.08924496988765895,
+    "peak_allocated_GiB": 0.7819514274597168,
+    "lora_gradient_norm": 8.093886444237823,
+    "lora_parameters_changed": true
+  },
+  "training": {
+    "updates": 30,
+    "mean_loss": 9.387511189778646,
+    "last_loss": 10.311192512512207,
+    "seconds": 2.679101938381791,
+    "seconds_per_update": 0.08930339794605971,
+    "median_seconds_per_update": 0.08851078245788813,
+    "peak_allocated_GiB": 0.7811908721923828
+  },
+  "test": {
+    "loss": 11.267891120910644,
+    "perplexity": 78267.765745217,
+    "batches": 10,
+    "seconds": 0.9630594593472779,
+    "seconds_per_batch": 0.09630594593472779,
+    "peak_allocated_GiB": 1.2251529693603516
+  },
+  "global_step": 40,
+  "full_train_rows": 36718,
+  "full_test_rows": 4358,
+  "projected_full_training_seconds": 9837.126497350262,
+  "projected_full_evaluation_seconds": 629.5519685753155,
+  "projected_full_run_compute_hours": 2.907410684979327,
+  "notes": "Projection excludes full-data preprocessing, checkpoint I/O and startup. Smoke loss/perplexity is not a reproduced paper result.",
+  "adapter_method": "lora",
+  "elapsed_to_report_seconds": 83.64658478088677,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick 1/3: smoke finished in 88.0 s (exit 0) ===
+Saving the dataset (0/1 shards):   0%|          | 0/24 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 1177.93 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 24/24 [00:00<00:00, 1086.98 examples/s]
+Saving the dataset (0/1 shards):   0%|          | 0/8 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 205.85 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 8/8 [00:00<00:00, 193.31 examples/s]
+
+=== quick 2/3: tiny 2-epoch run ===
+$ /home/<NANO4_USER>/miniconda3/envs/lora39/bin/python -u src/train.py --no-qpa --epochs 2 --rank 4 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gpt2 --dataset outputs/quick/tiny_dataset --output-dir outputs/quick/tiny_full
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 59.63 examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 56.70 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 79.78 examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 69.93 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4"
+  },
+  "trainable_parameters": 204100,
+  "qubits": null,
+  "setup_seconds": 65.7748355041258,
+  "output_dir": "/home/<NANO4_USER>/work/charlie_gpt2_lora/outputs/quick/tiny_full"
+}
+Epoch 1/2 | update 8/24 | global 8 | loss 7.175840 | 0.0879 s/update | lr 8.33e-06
+Epoch 1/2 | update 16/24 | global 16 | loss 5.684613 | 0.0883 s/update | lr 6.67e-06
+Epoch 1/2 | update 24/24 | global 24 | loss 8.273781 | 0.0872 s/update | lr 5e-06
+Epoch 1 | test loss 11.622958 | test perplexity 111631.40614974791
+Epoch 2/2 | update 8/24 | global 32 | loss 6.295707 | 0.0883 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 10.047143 | 0.0885 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 10.932775 | 0.0885 s/update | lr 0
+Epoch 2 | test loss 11.619931 | test perplexity 111294.0395244004
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 65.7748355041258,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 11.619930982589722,
+  "final_test_perplexity": 111294.0395244004,
+  "total_training_seconds": 7.297676544170827,
+  "total_evaluation_seconds": 0.7887231698259711,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 8.860149582227072,
+        "last_loss": 8.273780822753906,
+        "seconds": 5.085674203932285,
+        "seconds_per_update": 0.2119030918305119,
+        "median_seconds_per_update": 0.08858143351972103,
+        "peak_allocated_GiB": 0.7819514274597168,
+        "lora_gradient_norm": 8.096137559966023,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 11.622957706451416,
+        "perplexity": 111631.40614974791,
+        "batches": 4,
+        "seconds": 0.48823456605896354,
+        "seconds_per_batch": 0.12205864151474088,
+        "peak_allocated_GiB": 1.2251529693603516
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 8.91732887427012,
+        "last_loss": 10.932775497436523,
+        "seconds": 2.2120023402385414,
+        "seconds_per_update": 0.0921667641766059,
+        "median_seconds_per_update": 0.08842226746492088,
+        "peak_allocated_GiB": 0.7819514274597168,
+        "lora_gradient_norm": 8.335954203137554,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 11.619930982589722,
+        "perplexity": 111294.0395244004,
+        "batches": 4,
+        "seconds": 0.3004886037670076,
+        "seconds_per_batch": 0.0751221509417519,
+        "peak_allocated_GiB": 1.2251529693603516
+      }
+    }
+  ],
+  "resumed_from": null,
+  "adapter_method": "lora",
+  "elapsed_to_report_seconds": 74.11455953400582,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick 2/3: tiny 2-epoch run finished in 78.6 s (exit 0) ===
+
+=== quick 3/3: resume ===
+$ /home/<NANO4_USER>/miniconda3/envs/lora39/bin/python -u src/train.py --no-qpa --epochs 2 --rank 4 --dropout 0.05 --learning-rate 1e-5 --train-batch-size 1 --eval-batch-size 2 --seq-length 512 --seed 2025 --log-every 8 --model data/gpt2 --dataset outputs/quick/tiny_dataset --resume outputs/quick/tiny_resume/checkpoint_latest.pt
+/home/<NANO4_USER>/miniconda3/envs/lora39/lib/python3.9/site-packages/transformers/modeling_utils.py:461: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+Map:   0%|          | 0/24 [00:00<?, ? examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 63.59 examples/s]Map: 100%|██████████| 24/24 [00:00<00:00, 60.59 examples/s]
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 69.98 examples/s]
+{
+  "mode": "full",
+  "adapter_method": "lora",
+  "gpu": "NVIDIA H200",
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.20.0",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4"
+  },
+  "trainable_parameters": 204100,
+  "qubits": null,
+  "setup_seconds": 65.192567194812,
+  "output_dir": "/home/<NANO4_USER>/work/charlie_gpt2_lora/outputs/quick/tiny_resume"
+}
+Epoch 2/2 | update 8/24 | global 32 | loss 6.295707 | 0.0882 s/update | lr 3.33e-06
+Epoch 2/2 | update 16/24 | global 40 | loss 10.047143 | 0.0877 s/update | lr 1.67e-06
+Epoch 2/2 | update 24/24 | global 48 | loss 10.932775 | 0.0908 s/update | lr 0
+Epoch 2 | test loss 11.619931 | test perplexity 111294.0395244004
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "setup_seconds": 65.192567194812,
+  "completed_epochs": 2,
+  "global_step": 48,
+  "final_test_loss": 11.619930982589722,
+  "final_test_perplexity": 111294.0395244004,
+  "total_training_seconds": 10.134942288976163,
+  "total_evaluation_seconds": 0.9776060651056468,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 24,
+      "training": {
+        "updates": 24,
+        "mean_loss": 8.860149582227072,
+        "last_loss": 8.273780822753906,
+        "seconds": 5.085674203932285,
+        "seconds_per_update": 0.2119030918305119,
+        "median_seconds_per_update": 0.08858143351972103,
+        "peak_allocated_GiB": 0.7819514274597168,
+        "lora_gradient_norm": 8.096137559966023,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 11.622957706451416,
+        "perplexity": 111631.40614974791,
+        "batches": 4,
+        "seconds": 0.48823456605896354,
+        "seconds_per_batch": 0.12205864151474088,
+        "peak_allocated_GiB": 1.2251529693603516
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 48,
+      "training": {
+        "updates": 24,
+        "mean_loss": 8.91732887427012,
+        "last_loss": 10.932775497436523,
+        "seconds": 5.049268085043877,
+        "seconds_per_update": 0.21038617021016157,
+        "median_seconds_per_update": 0.08882923354394734,
+        "peak_allocated_GiB": 0.7819514274597168,
+        "lora_gradient_norm": 8.335954203137554,
+        "lora_parameters_changed": true
+      },
+      "test": {
+        "loss": 11.619930982589722,
+        "perplexity": 111294.0395244004,
+        "batches": 4,
+        "seconds": 0.4893714990466833,
+        "seconds_per_batch": 0.12234287476167083,
+        "peak_allocated_GiB": 1.2251529693603516
+      }
+    }
+  ],
+  "resumed_from": "/home/<NANO4_USER>/work/charlie_gpt2_lora/outputs/quick/tiny_resume/checkpoint_latest.pt",
+  "adapter_method": "lora",
+  "elapsed_to_report_seconds": 70.8663466880098,
+  "timing_scope": "Elapsed covers this invocation through checkpoint/adapter export; excludes final JSON writes and process shutdown. On resume, phase totals include completed epochs from previous invocations."
+}
+=== quick 3/3: resume finished in 75.2 s (exit 0) ===
+
+QUICK TEST REPORT
+{
+  "status": "PASS",
+  "gpu": "NVIDIA H200",
+  "smoke_seconds_per_update": 0.08930339794605971,
+  "smoke_seconds_per_test_batch": 0.09630594593472779,
+  "projected_full_run_compute_hours": 2.907410684979327,
+  "tiny_final_test_loss_straight": 11.619930982589722,
+  "tiny_final_test_loss_resumed": 11.619930982589722,
+  "resume_loss_difference": 0.0,
+  "resume_reproduces_straight_run": true,
+  "note": "Quick-test losses are not results. Only outputs/full/summary.json is."
+}

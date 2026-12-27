@@ -1,0 +1,16 @@
+qiskit 0.45.0 | qiskit-aer 0.13.0 | torch 2.5.1+cu124
+QPA  RY+CNOT |0> n= 5 angles= 40: same init True | max|dp| 7.5e-08 | grad rel.diff 4.9e-07 | QLayer output rel.diff 1.9e-06 | max|p_i-p_ibar| nan -> OK
+QPA  RY+CNOT |0> n= 6 angles= 48: same init True | max|dp| 4.5e-08 | grad rel.diff 3.4e-07 | QLayer output rel.diff 3.7e-06 | max|p_i-p_ibar| nan -> OK
+QPA  RY+CNOT |0> n= 7 angles= 56: same init True | max|dp| 7.1e-08 | grad rel.diff 1.6e-06 | QLayer output rel.diff 4.2e-04 | max|p_i-p_ibar| nan -> OK
+QPA  RY+CNOT |0> n= 8 angles= 64: same init True | max|dp| 3.4e-08 | grad rel.diff 5.8e-07 | QLayer output rel.diff 1.8e-06 | max|p_i-p_ibar| nan -> OK
+QPA  RY+CNOT |0> n= 9 angles= 72: same init True | max|dp| 1.1e-08 | grad rel.diff 3.0e-07 | QLayer output rel.diff 3.1e-05 | max|p_i-p_ibar| nan -> OK
+QPA  RY+CNOT |0> n=10 angles= 80: same init True | max|dp| 5.6e-09 | grad rel.diff 5.3e-07 | QLayer output rel.diff 3.5e-05 | max|p_i-p_ibar| nan -> OK
+EQPA E1     |+> n= 5 angles= 72: same init True | max|dp| 7.5e-08 | grad rel.diff 6.3e-07 | QLayer output rel.diff 4.2e-07 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA E1     |+> n= 6 angles= 88: same init True | max|dp| 6.0e-08 | grad rel.diff 3.5e-07 | QLayer output rel.diff 6.9e-07 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA E1     |+> n= 7 angles=104: same init True | max|dp| 8.2e-08 | grad rel.diff 1.7e-06 | QLayer output rel.diff 1.6e-06 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA E1     |+> n= 8 angles=120: same init True | max|dp| 2.6e-08 | grad rel.diff 6.0e-07 | QLayer output rel.diff 9.8e-07 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA E1     |+> n= 9 angles=136: same init True | max|dp| 6.1e-09 | grad rel.diff 4.8e-07 | QLayer output rel.diff 1.3e-06 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA E1     |+> n=10 angles=152: same init True | max|dp| 5.1e-09 | grad rel.diff 5.6e-07 | QLayer output rel.diff 1.8e-06 | max|p_i-p_ibar| 0.0e+00 -> OK
+EQPA v2 generator s=0.5 n_mlp=256 (10 qubits): weights rel.diff 2.0e-07 | worst grad rel.diff 1.8e-06 (QuantumNN.theta) | s per fwd+bwd: torchquantum 0.099, qiskit 0.150 -> OK
+EQPA v2 generator s=0.5 n_mlp=2048 (7 qubits): weights rel.diff 1.7e-07 | worst grad rel.diff 1.2e-06 (MappingNetwork.hidden_layers.3.odd.weight) | s per fwd+bwd: torchquantum 0.061, qiskit 0.069 -> OK
+check_qiskit: all OK (/tmp/work/outputs/check_qiskit.json)

@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "circuit": "QPA",
+      "n": 5,
+      "angles": 40,
+      "same_init": true,
+      "max_abs_prob_diff": 7.450580596923828e-08,
+      "grad_rel_diff": 4.921947152070061e-07,
+      "qlayer_output_rel_diff": 1.91242975233763e-06,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "QPA",
+      "n": 6,
+      "angles": 48,
+      "same_init": true,
+      "max_abs_prob_diff": 4.470348358154297e-08,
+      "grad_rel_diff": 3.4337253396188316e-07,
+      "qlayer_output_rel_diff": 3.669565785457962e-06,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "QPA",
+      "n": 7,
+      "angles": 56,
+      "same_init": true,
+      "max_abs_prob_diff": 7.078051567077637e-08,
+      "grad_rel_diff": 1.5997608215911896e-06,
+      "qlayer_output_rel_diff": 0.0004247884498909116,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "QPA",
+      "n": 8,
+      "angles": 64,
+      "same_init": true,
+      "max_abs_prob_diff": 3.3527612686157227e-08,
+      "grad_rel_diff": 5.821130457661639e-07,
+      "qlayer_output_rel_diff": 1.836856313275348e-06,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "QPA",
+      "n": 9,
+      "angles": 72,
+      "same_init": true,
+      "max_abs_prob_diff": 1.1175870895385742e-08,
+      "grad_rel_diff": 2.989334006997524e-07,
+      "qlayer_output_rel_diff": 3.103219569311477e-05,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "QPA",
+      "n": 10,
+      "angles": 80,
+      "same_init": true,
+      "max_abs_prob_diff": 5.587935447692871e-09,
+      "grad_rel_diff": 5.257214752418804e-07,
+      "qlayer_output_rel_diff": 3.493082840577699e-05,
+      "symmetry": NaN,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 5,
+      "angles": 72,
+      "same_init": true,
+      "max_abs_prob_diff": 7.450580596923828e-08,
+      "grad_rel_diff": 6.265213983169815e-07,
+      "qlayer_output_rel_diff": 4.1527502503413416e-07,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 6,
+      "angles": 88,
+      "same_init": true,
+      "max_abs_prob_diff": 5.960464477539063e-08,
+      "grad_rel_diff": 3.5196211456423043e-07,
+      "qlayer_output_rel_diff": 6.90200522512896e-07,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 7,
+      "angles": 104,
+      "same_init": true,
+      "max_abs_prob_diff": 8.195638656616211e-08,
+      "grad_rel_diff": 1.7285091189478408e-06,
+      "qlayer_output_rel_diff": 1.6417612869190634e-06,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 8,
+      "angles": 120,
+      "same_init": true,
+      "max_abs_prob_diff": 2.60770320892334e-08,
+      "grad_rel_diff": 6.039485924702603e-07,
+      "qlayer_output_rel_diff": 9.822440460993676e-07,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 9,
+      "angles": 136,
+      "same_init": true,
+      "max_abs_prob_diff": 6.05359673500061e-09,
+      "grad_rel_diff": 4.794919732376002e-07,
+      "qlayer_output_rel_diff": 1.287821419282409e-06,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA",
+      "n": 10,
+      "angles": 152,
+      "same_init": true,
+      "max_abs_prob_diff": 5.122274160385132e-09,
+      "grad_rel_diff": 5.619988883154292e-07,
+      "qlayer_output_rel_diff": 1.8444546867613099e-06,
+      "symmetry": 0.0,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA_v2_generator",
+      "n_mlp": 256,
+      "qubits": 10,
+      "weights_rel_diff": 1.986063153935902e-07,
+      "worst_grad_rel_diff": 1.7721949916449375e-06,
+      "ok": true
+    },
+    {
+      "circuit": "EQPA_v2_generator",
+      "n_mlp": 2048,
+      "qubits": 7,
+      "weights_rel_diff": 1.7122067674790742e-07,
+      "worst_grad_rel_diff": 1.1870035905303666e-06,
+      "ok": true
+    }
+  ],
+  "seconds_per_fwd_bwd": {
+    "torchquantum_n256": 0.09855749779999315,
+    "qiskit_n256": 0.14954777780001222,
+    "torchquantum_n2048": 0.061016419199995654,
+    "qiskit_n2048": 0.06855616899999858
+  }
+}

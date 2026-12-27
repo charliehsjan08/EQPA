@@ -1,0 +1,802 @@
+[
+  {
+    "epoch": 1,
+    "global_step": 513,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_001.pt",
+    "training_tokens_seen": 96911232,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.701453893646684,
+        "accuracy_raw": 0.5414260107548298,
+        "correct": 7044,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 65.889349522884
+      },
+      "winogrande": {
+        "accuracy": 0.7032359905288083,
+        "accuracy_raw": 0.7032359905288083,
+        "correct": 891,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.882894093985669
+      },
+      "arc-challenge": {
+        "accuracy": 0.5315699658703071,
+        "accuracy_raw": 0.49573378839590443,
+        "correct": 623,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 8.939746076008305
+      },
+      "gsm8k": {
+        "accuracy": 0.3252463987869598,
+        "exact_match_strict": 0.3252463987869598,
+        "correct": 429,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3742.7734208289767
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 2,
+    "global_step": 1026,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_002.pt",
+    "training_tokens_seen": 193822464,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.7015534754033061,
+        "accuracy_raw": 0.5407289384584744,
+        "correct": 7045,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.74062518496066
+      },
+      "winogrande": {
+        "accuracy": 0.7000789265982637,
+        "accuracy_raw": 0.7000789265982637,
+        "correct": 887,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.526020376943052
+      },
+      "arc-challenge": {
+        "accuracy": 0.5307167235494881,
+        "accuracy_raw": 0.48976109215017066,
+        "correct": 622,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 8.064803826971911
+      },
+      "gsm8k": {
+        "accuracy": 0.3479909021986353,
+        "exact_match_strict": 0.3479909021986353,
+        "correct": 459,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3720.2211476529483
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 3,
+    "global_step": 1539,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_003.pt",
+    "training_tokens_seen": 290733696,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.7015534754033061,
+        "accuracy_raw": 0.5420235012945628,
+        "correct": 7045,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.84977000101935
+      },
+      "winogrande": {
+        "accuracy": 0.6921862667719021,
+        "accuracy_raw": 0.6921862667719021,
+        "correct": 877,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.530184192000888
+      },
+      "arc-challenge": {
+        "accuracy": 0.5273037542662116,
+        "accuracy_raw": 0.4863481228668942,
+        "correct": 618,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 8.536288747913204
+      },
+      "gsm8k": {
+        "accuracy": 0.3593631539044731,
+        "exact_match_strict": 0.3593631539044731,
+        "correct": 474,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3726.180227138917
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 4,
+    "global_step": 2052,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_004.pt",
+    "training_tokens_seen": 387644928,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.7002589125672177,
+        "accuracy_raw": 0.5407289384584744,
+        "correct": 7032,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.86166020890232
+      },
+      "winogrande": {
+        "accuracy": 0.6921862667719021,
+        "accuracy_raw": 0.6921862667719021,
+        "correct": 877,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.565691243042238
+      },
+      "arc-challenge": {
+        "accuracy": 0.5255972696245734,
+        "accuracy_raw": 0.4803754266211604,
+        "correct": 616,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 8.054578404990025
+      },
+      "gsm8k": {
+        "accuracy": 0.3601213040181956,
+        "exact_match_strict": 0.3601213040181956,
+        "correct": 475,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3730.6772971869214
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 5,
+    "global_step": 2565,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_005.pt",
+    "training_tokens_seen": 484556160,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6967735510854411,
+        "accuracy_raw": 0.5401314479187412,
+        "correct": 6997,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.45892618398648
+      },
+      "winogrande": {
+        "accuracy": 0.6985003946329913,
+        "accuracy_raw": 0.6985003946329913,
+        "correct": 885,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.558522772043943
+      },
+      "arc-challenge": {
+        "accuracy": 0.5281569965870307,
+        "accuracy_raw": 0.4812286689419795,
+        "correct": 619,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 8.036799028050154
+      },
+      "gsm8k": {
+        "accuracy": 0.35860500379075055,
+        "exact_match_strict": 0.35860500379075055,
+        "correct": 473,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3726.763455434004
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 6,
+    "global_step": 3078,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_006.pt",
+    "training_tokens_seen": 581467392,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.696673969328819,
+        "accuracy_raw": 0.5382393945429197,
+        "correct": 6996,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.54965522000566
+      },
+      "winogrande": {
+        "accuracy": 0.6953433307024467,
+        "accuracy_raw": 0.6953433307024467,
+        "correct": 881,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.5453991029644385
+      },
+      "arc-challenge": {
+        "accuracy": 0.5204778156996587,
+        "accuracy_raw": 0.47525597269624575,
+        "correct": 610,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.998640900012106
+      },
+      "gsm8k": {
+        "accuracy": 0.3646702047005307,
+        "exact_match_strict": 0.3646702047005307,
+        "correct": 481,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3728.706503015943
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 7,
+    "global_step": 3591,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_007.pt",
+    "training_tokens_seen": 678378624,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6965743875721968,
+        "accuracy_raw": 0.5382393945429197,
+        "correct": 6995,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.41463367501274
+      },
+      "winogrande": {
+        "accuracy": 0.6953433307024467,
+        "accuracy_raw": 0.6953433307024467,
+        "correct": 881,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.511020021978766
+      },
+      "arc-challenge": {
+        "accuracy": 0.5221843003412969,
+        "accuracy_raw": 0.4786689419795222,
+        "correct": 612,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.962027952075005
+      },
+      "gsm8k": {
+        "accuracy": 0.3775587566338135,
+        "exact_match_strict": 0.3775587566338135,
+        "correct": 498,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3738.5136271269294
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 8,
+    "global_step": 4104,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_008.pt",
+    "training_tokens_seen": 775289856,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6949810794662418,
+        "accuracy_raw": 0.5367456681935869,
+        "correct": 6979,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.35931966092903
+      },
+      "winogrande": {
+        "accuracy": 0.6921862667719021,
+        "accuracy_raw": 0.6921862667719021,
+        "correct": 877,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.5523554309038445
+      },
+      "arc-challenge": {
+        "accuracy": 0.5213310580204779,
+        "accuracy_raw": 0.4718430034129693,
+        "correct": 611,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.945350109017454
+      },
+      "gsm8k": {
+        "accuracy": 0.36542835481425323,
+        "exact_match_strict": 0.36542835481425323,
+        "correct": 482,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3731.539873106056
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 9,
+    "global_step": 4617,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_009.pt",
+    "training_tokens_seen": 872201088,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6936865166301533,
+        "accuracy_raw": 0.5365465046803426,
+        "correct": 6966,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 60.59729874203913
+      },
+      "winogrande": {
+        "accuracy": 0.6866614048934491,
+        "accuracy_raw": 0.6866614048934491,
+        "correct": 870,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.549650316941552
+      },
+      "arc-challenge": {
+        "accuracy": 0.5187713310580204,
+        "accuracy_raw": 0.4709897610921502,
+        "correct": 608,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.972909639007412
+      },
+      "gsm8k": {
+        "accuracy": 0.3821076573161486,
+        "exact_match_strict": 0.3821076573161486,
+        "correct": 504,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3689.7424398149597
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 10,
+    "global_step": 5130,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_010.pt",
+    "training_tokens_seen": 969112320,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6944831706831308,
+        "accuracy_raw": 0.5353515236008763,
+        "correct": 6974,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.43878904602025
+      },
+      "winogrande": {
+        "accuracy": 0.6866614048934491,
+        "accuracy_raw": 0.6866614048934491,
+        "correct": 870,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.25539602804929
+      },
+      "arc-challenge": {
+        "accuracy": 0.5187713310580204,
+        "accuracy_raw": 0.47013651877133106,
+        "correct": 608,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.594553997041658
+      },
+      "gsm8k": {
+        "accuracy": 0.38741470811220624,
+        "exact_match_strict": 0.38741470811220624,
+        "correct": 511,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3605.045054603019
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 11,
+    "global_step": 5643,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_011.pt",
+    "training_tokens_seen": 1066023552,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6933877713602868,
+        "accuracy_raw": 0.5344552877912766,
+        "correct": 6963,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.342534324969165
+      },
+      "winogrande": {
+        "accuracy": 0.681136543014996,
+        "accuracy_raw": 0.681136543014996,
+        "correct": 863,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.251105183036998
+      },
+      "arc-challenge": {
+        "accuracy": 0.5170648464163823,
+        "accuracy_raw": 0.4684300341296928,
+        "correct": 606,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.617101545911282
+      },
+      "gsm8k": {
+        "accuracy": 0.379833206974981,
+        "exact_match_strict": 0.379833206974981,
+        "correct": 501,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3606.2506633329904
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 12,
+    "global_step": 6156,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_012.pt",
+    "training_tokens_seen": 1162934784,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6938856801433977,
+        "accuracy_raw": 0.5353515236008763,
+        "correct": 6968,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.34705177100841
+      },
+      "winogrande": {
+        "accuracy": 0.6906077348066298,
+        "accuracy_raw": 0.6906077348066298,
+        "correct": 875,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.246796577004716
+      },
+      "arc-challenge": {
+        "accuracy": 0.5136518771331058,
+        "accuracy_raw": 0.4658703071672355,
+        "correct": 602,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.607204684056342
+      },
+      "gsm8k": {
+        "accuracy": 0.39727065959059893,
+        "exact_match_strict": 0.39727065959059893,
+        "correct": 524,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3604.99492372002
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 13,
+    "global_step": 6669,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_013.pt",
+    "training_tokens_seen": 1259846016,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6921927902808206,
+        "accuracy_raw": 0.5342561242780323,
+        "correct": 6951,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.37120390695054
+      },
+      "winogrande": {
+        "accuracy": 0.6795580110497238,
+        "accuracy_raw": 0.6795580110497238,
+        "correct": 861,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.242080337018706
+      },
+      "arc-challenge": {
+        "accuracy": 0.5162116040955631,
+        "accuracy_raw": 0.4684300341296928,
+        "correct": 605,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.587834922946058
+      },
+      "gsm8k": {
+        "accuracy": 0.3866565579984837,
+        "exact_match_strict": 0.3866565579984837,
+        "correct": 510,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3605.482551065972
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 14,
+    "global_step": 7182,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_014.pt",
+    "training_tokens_seen": 1356757248,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6919936267675761,
+        "accuracy_raw": 0.5352519418442542,
+        "correct": 6949,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.56569105607923
+      },
+      "winogrande": {
+        "accuracy": 0.675611681136543,
+        "accuracy_raw": 0.675611681136543,
+        "correct": 856,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.267510971985757
+      },
+      "arc-challenge": {
+        "accuracy": 0.5162116040955631,
+        "accuracy_raw": 0.4667235494880546,
+        "correct": 605,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.604507828014903
+      },
+      "gsm8k": {
+        "accuracy": 0.3912054586808188,
+        "exact_match_strict": 0.3912054586808188,
+        "correct": 516,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3602.961788475048
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 15,
+    "global_step": 7695,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_015.pt",
+    "training_tokens_seen": 1453668480,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6928898625771759,
+        "accuracy_raw": 0.5334594702250548,
+        "correct": 6958,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.47711984894704
+      },
+      "winogrande": {
+        "accuracy": 0.6835043409629045,
+        "accuracy_raw": 0.6835043409629045,
+        "correct": 866,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.26942028303165
+      },
+      "arc-challenge": {
+        "accuracy": 0.515358361774744,
+        "accuracy_raw": 0.4658703071672355,
+        "correct": 604,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.5922009099740535
+      },
+      "gsm8k": {
+        "accuracy": 0.39272175890826383,
+        "exact_match_strict": 0.39272175890826383,
+        "correct": 518,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3605.2129944179906
+      }
+    },
+    "forgetting": {}
+  },
+  {
+    "epoch": 16,
+    "global_step": 8208,
+    "checkpoint": "/home/<NANO4_USER>/work/ian_1204/runs/ift_metamath_qpa/checkpoints/checkpoint_epoch_016.pt",
+    "training_tokens_seen": 1550579712,
+    "benchmarks": {
+      "hellaswag": {
+        "accuracy": 0.6910973909579765,
+        "accuracy_raw": 0.5345548695478988,
+        "correct": 6940,
+        "examples": 10042,
+        "fewshot": 0,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 58.29541619098745
+      },
+      "winogrande": {
+        "accuracy": 0.6850828729281768,
+        "accuracy_raw": 0.6850828729281768,
+        "correct": 868,
+        "examples": 1267,
+        "fewshot": 5,
+        "split": "validation",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.248933173017576
+      },
+      "arc-challenge": {
+        "accuracy": 0.5136518771331058,
+        "accuracy_raw": 0.4684300341296928,
+        "correct": 602,
+        "examples": 1172,
+        "fewshot": 3,
+        "split": "test",
+        "scoring": "mean_continuation_token_log_probability",
+        "seconds": 7.602543641929515
+      },
+      "gsm8k": {
+        "accuracy": 0.3912054586808188,
+        "exact_match_strict": 0.3912054586808188,
+        "correct": 516,
+        "examples": 1319,
+        "split": "test",
+        "fewshot": 5,
+        "decoding": "greedy",
+        "max_new_tokens": 512,
+        "seconds": 3601.8808433449594
+      }
+    },
+    "forgetting": {}
+  }
+]

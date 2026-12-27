@@ -1,0 +1,71 @@
+[
+  {
+    "epoch": 1,
+    "global_step": 36718,
+    "training": {
+      "updates": 36718,
+      "mean_loss": 1.4344975125831299,
+      "last_loss": 0.008213890716433525,
+      "seconds": 4565.529836638365,
+      "seconds_per_update": 0.12434037356714323,
+      "median_seconds_per_update": 0.09337703278288245,
+      "peak_allocated_GiB": 0.7815170288085938,
+      "quantum_gradient_norm": 4.456037886964243,
+      "quantum_parameters_changed": true
+    },
+    "test": {
+      "loss": 0.4714972679425126,
+      "perplexity": 1.6023916075690186,
+      "batches": 2179,
+      "seconds": 160.31388114579022,
+      "seconds_per_batch": 0.0735722263174806,
+      "peak_allocated_GiB": 1.225327491760254
+    }
+  },
+  {
+    "epoch": 2,
+    "global_step": 73436,
+    "training": {
+      "updates": 36718,
+      "mean_loss": 0.514429779103359,
+      "last_loss": 0.00019997044000774622,
+      "seconds": 3339.7163828499615,
+      "seconds_per_update": 0.09095583590745579,
+      "median_seconds_per_update": 0.09043597057461739,
+      "peak_allocated_GiB": 0.7815170288085938,
+      "quantum_gradient_norm": 0.5841651904598889,
+      "quantum_parameters_changed": true
+    },
+    "test": {
+      "loss": 0.4625287170540978,
+      "perplexity": 1.5880847287761954,
+      "batches": 2179,
+      "seconds": 160.22177224699408,
+      "seconds_per_batch": 0.07352995513859296,
+      "peak_allocated_GiB": 1.225327491760254
+    }
+  },
+  {
+    "epoch": 3,
+    "global_step": 110154,
+    "training": {
+      "updates": 36718,
+      "mean_loss": 0.5098904642456501,
+      "last_loss": 1.7549704313278198,
+      "seconds": 3368.0441320519894,
+      "seconds_per_update": 0.09172733079285335,
+      "median_seconds_per_update": 0.09039581380784512,
+      "peak_allocated_GiB": 0.7815170288085938,
+      "quantum_gradient_norm": 0.3281128088731087,
+      "quantum_parameters_changed": true
+    },
+    "test": {
+      "loss": 0.4606212620144088,
+      "perplexity": 1.5850584157524268,
+      "batches": 2179,
+      "seconds": 159.77384721115232,
+      "seconds_per_batch": 0.07332439064302539,
+      "peak_allocated_GiB": 1.225327491760254
+    }
+  }
+]

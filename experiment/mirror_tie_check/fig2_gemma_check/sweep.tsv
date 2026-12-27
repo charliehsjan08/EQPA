@@ -1,0 +1,12 @@
+task	name	method	model	qpa_file	rank	chunk	seed	extra	question
+0	lora_r4_gemma2-2b	lora	gemma-2-2b	-	4	0	2025	-	Q1: is the positive PPL bias caused by using gemma-2b instead of gemma-2-2b?
+1	eqpa0_n16258	eqpa	gemma-2b	eqpa_zero_lora.py	4	16258	2025	-	Q2: EQPA with |0>^n input (no mirror tie), 6 qubits
+2	eqpa0_n32768	eqpa	gemma-2b	eqpa_zero_lora.py	4	32768	2025	-	Q2: EQPA with |0>^n input (no mirror tie), 5 qubits
+3	eqpa0_n65536	eqpa	gemma-2b	eqpa_zero_lora.py	4	65536	2025	-	Q2: EQPA with |0>^n input (no mirror tie), 4 qubits
+4	eqpa_n65536_seed2026	eqpa	gemma-2b	eqpa_lora.py	4	65536	2026	-	Q3: EQPA |+>^n, 4 qubits, second seed (is the bad point seed luck?)
+5	qpa_n4096_g2_fp32	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--fp32	Q4: QPA bias vs paper - fp32 training (no bf16 autocast)
+6	qpa_n4096_g2_drop05	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--dropout 0.05	Q4: QPA bias vs paper - authors hard-coded QPA dropout 0.05
+7	qpa_n4096_g2_fp32_drop05	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--fp32 --dropout 0.05	Q4: QPA bias vs paper - both
+8	qpa_n4096_g2_lr3e-5	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--learning-rate 3e-5	Q5: QPA underfitting - LR 3e-5 (panel 1e-5)
+9	qpa_n4096_g2_lr1e-4	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--learning-rate 1e-4	Q5: QPA underfitting - LR 1e-4
+10	qpa_n4096_g2_lr3e-4	qpa	gemma-2-2b	qpa_lora.py	4	4096	2025	--learning-rate 3e-4	Q5: QPA underfitting - LR 3e-4

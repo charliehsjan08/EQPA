@@ -1,0 +1,79 @@
+{
+  "status": "COMPLETE",
+  "mode": "eval",
+  "model": "gemma2",
+  "model_path": "/home/<NANO4_USER>/work/fig2_gemma_check/data/gemma-2-2b",
+  "device": "cuda",
+  "evaluation_precision": "bfloat16",
+  "eval": [
+    "hellaswag",
+    "winogrande",
+    "arc-challenge",
+    "gsm8k"
+  ],
+  "output_dir": "/home/<NANO4_USER>/work/ian_1204/runs/eval_base",
+  "benchmarks": {
+    "hellaswag": {
+      "accuracy": 0.7125074686317466,
+      "accuracy_raw": 0.5472017526389166,
+      "correct": 7155,
+      "examples": 10042,
+      "fewshot": 0,
+      "split": "validation",
+      "scoring": "mean_continuation_token_log_probability",
+      "seconds": 41.2581721189199
+    },
+    "winogrande": {
+      "accuracy": 0.7071823204419889,
+      "accuracy_raw": 0.7071823204419889,
+      "correct": 896,
+      "examples": 1267,
+      "fewshot": 5,
+      "split": "validation",
+      "scoring": "mean_continuation_token_log_probability",
+      "seconds": 4.8773984760046005
+    },
+    "arc-challenge": {
+      "accuracy": 0.537542662116041,
+      "accuracy_raw": 0.5017064846416383,
+      "correct": 630,
+      "examples": 1172,
+      "fewshot": 3,
+      "split": "test",
+      "scoring": "mean_continuation_token_log_probability",
+      "seconds": 5.884679488954134
+    },
+    "gsm8k": {
+      "accuracy": 0.24109173616376042,
+      "exact_match_strict": 0.24109173616376042,
+      "correct": 318,
+      "examples": 1319,
+      "split": "test",
+      "fewshot": 5,
+      "decoding": "greedy",
+      "max_new_tokens": 512,
+      "seconds": 2360.304811840062
+    }
+  },
+  "versions": {
+    "python": "3.9.13",
+    "cuda_runtime": "12.1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.44.2",
+    "datasets": "2.19.2",
+    "numpy": "1.26.4"
+  },
+  "seed": 2025,
+  "gpu_count": 8,
+  "gpu_names": [
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200",
+    "NVIDIA H200"
+  ],
+  "elapsed_seconds": 2434.9344486419577
+}
