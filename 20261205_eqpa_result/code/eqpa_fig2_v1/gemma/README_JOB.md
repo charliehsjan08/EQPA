@@ -63,7 +63,7 @@ tar czf gemma_results.tgz outputs/*/summary.json outputs/*/run_config.json outpu
 and on the PC (Windows cmd):
 
 ```
-scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2/gemma/gemma_results.tgz "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\experiment\eqpa_fig2\v1\gemma\results"
+scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2/gemma/gemma_results.tgz "<repo>\experiment\eqpa_fig2\v1\gemma\results"
 ```
 
 ## Resources (estimate; the quick test prints real projections)

@@ -35,7 +35,7 @@ are unchanged. With |+⟩ⁿ input every gate commutes with P = X^⊗n, so p_i =
 **1. Copy to Nano4** (Windows cmd, on the PC):
 
 ```
-cd /d "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\EQPA"
+cd /d "<repo>\EQPA"
 scp -P 2222 -r eqpa_fig2 <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2
 ```
 

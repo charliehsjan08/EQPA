@@ -52,7 +52,7 @@ Your existing read token works, or you can make a new one.
 On the PC (Windows cmd):
 
 ```
-cd /d "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\experiment\mirror_tie_check"
+cd /d "<repo>\experiment\mirror_tie_check"
 scp -P 2222 -r fig2_gemma_check <NANO4_USER>@nano4.nchc.org.tw:~/work/fig2_gemma_check
 ```
 
@@ -75,7 +75,7 @@ When the queue is empty, paste the output of `python tools/compare.py`. To keep 
 tar czf check_results.tgz outputs/*/summary.json outputs/*/run_config.json outputs/*/epoch_metrics.json logs
 ```
 
-On the PC: `scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/fig2_gemma_check/check_results.tgz "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\experiment\mirror_tie_check\fig2_gemma_check"`
+On the PC: `scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/fig2_gemma_check/check_results.tgz "<repo>\experiment\mirror_tie_check\fig2_gemma_check"`
 
 ## Q4 (rows 5–7) and diagnostic (a)
 

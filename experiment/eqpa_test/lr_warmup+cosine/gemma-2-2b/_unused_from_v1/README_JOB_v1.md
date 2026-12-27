@@ -31,7 +31,7 @@ so EQPA |+⟩ⁿ should fail there again and EQPA |0⟩ⁿ should not.
 
 On the PC (Windows cmd):
 ```
-cd /d "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\EQPA\eqpa_fig2"
+cd /d "<repo>\EQPA\eqpa_fig2"
 scp -P 2222 -r gemma-2-2b <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2/gemma-2-2b
 ```
 On Nano4:
@@ -58,7 +58,7 @@ tar czf gemma2_results.tgz outputs/*/summary.json outputs/*/run_config.json outp
 ```
 On the PC:
 ```
-scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2/gemma-2-2b/gemma2_results.tgz "C:\Users\charl\OneDrive\Desktop\量子資訊與計算導論\final project\EQPA\eqpa_fig2\gemma-2-2b\results"
+scp -P 2222 <NANO4_USER>@nano4.nchc.org.tw:~/work/eqpa_fig2/gemma-2-2b/gemma2_results.tgz "<repo>\EQPA\eqpa_fig2\gemma-2-2b\results"
 ```
 
 ## Resources (estimate)

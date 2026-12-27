@@ -1,4 +1,4 @@
 # eqpa_test / gpt2
 
-完整說明與 Nano4 指令見上一層的 `../README.md`。
-v1 原本的 README_JOB 在 `_unused_from_v1/README_JOB_v1.md`。
+Full instructions and Nano4 commands are in `../README.md` one level up.
+The original v1 README_JOB is in `_unused_from_v1/README_JOB_v1.md`.
