@@ -20,7 +20,6 @@ Experiments fine-tune **GPT-2** and **Gemma-2-2B / gemma-2b** on **WikiText-2**;
 | `results/` | Numerical results of each experiment (CSV, logs, summary JSON). |
 | `figures/` | Figures used in the report (PNG / PDF). |
 | `20261205_eqpa_result/` | Consolidated results: `result.md` (all numbers), `data/eqpa_results_summary.json`, and `data/runs_json/` (summary, epoch metrics and config of all 264 runs). See that folder's `README.md` for the figure mapping. |
-| `shared_for_classmates/` | Trimmed-down code previously shared with classmates (includes the `qiskit_code/` demo). |
 
 Each experiment package has its own `README_JOB.md` or `README.md` with step-by-step instructions. Windows paths in them (`<repo>\...`) refer to the root of this repository.
 
