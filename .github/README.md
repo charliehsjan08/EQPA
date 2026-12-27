@@ -1,10 +1,15 @@
 # EQPA: Equivariant Quantum Parameter Adaptation
 
+<<<<<<< HEAD
 This repository contains the **code and experimental results** of our final project for *Introduction to Quantum Information and Computation*. It is meant to let others re-run the experiments and reproduce the numbers and figures in our report.
 The report, notes and paper PDFs are not included.
 
 **EQPA** takes QPA (a parameter-efficient fine-tuning method that uses a parameterized quantum circuit to generate LoRA weights) and replaces its circuit with a symmetry-respecting E1 ansatz (initial state |+⟩ⁿ, L × [RZZ chain → RX]), combined with an MLP sharing mapper.
 Experiments fine-tune **GPT-2** and **Gemma-2-2B / gemma-2b** on **WikiText-2**; the metric is test perplexity (PPL).
+=======
+**EQPA** 是把 QPA（用 parameterized quantum circuit 產生 LoRA 權重的 parameter-efficient fine-tuning 方法）的 circuit 換成具有對稱性的 E1 ansatz（|+⟩ⁿ 初始態，L × [RZZ chain → RX]），再加上 MLP sharing mapper。
+實驗在 **GPT-2** 和 **Gemma-2-2B / gemma-2b** 上用 **WikiText-2** 做 fine-tuning，指標是 test perplexity（PPL）。
+>>>>>>> origin/main
 
 ## Repository layout
 
