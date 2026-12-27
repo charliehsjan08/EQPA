@@ -1,0 +1,4 @@
+qpa  all    Var(dL/dtheta) ~ 2^(-0.16 n)   E|dL/dp|^2 ~ 2^(+4.19 n)   E|dL/dx|^2 ~ 2^(-0.31 n)   Var/E|dL/dx|^2 ~ 2^(+0.15 n)   Var at n=5: 9.787e-01, n=14: 2.485e-01
+qpa  theta  Var(dL/dtheta) ~ 2^(-0.63 n)   E|dL/dp|^2 ~ 2^(+3.36 n)   E|dL/dx|^2 ~ 2^(-0.57 n)   Var/E|dL/dx|^2 ~ 2^(-0.06 n)   Var at n=5: 2.710e+01, n=14: 4.659e-01
+eqpa all    Var(dL/dtheta) ~ 2^(-0.16 n)   E|dL/dp|^2 ~ 2^(+2.49 n)   E|dL/dx|^2 ~ 2^(-0.17 n)   Var/E|dL/dx|^2 ~ 2^(+0.01 n)   Var at n=5: 2.894e-02, n=14: 8.581e-03
+eqpa theta  Var(dL/dtheta) ~ 2^(+0.13 n)   E|dL/dp|^2 ~ 2^(+2.56 n)   E|dL/dx|^2 ~ 2^(+0.09 n)   Var/E|dL/dx|^2 ~ 2^(+0.04 n)   Var at n=5: 2.353e-03, n=14: 7.640e-03

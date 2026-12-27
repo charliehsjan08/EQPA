@@ -79,3 +79,6 @@ papers/
 # ---- 結果壓縮檔（內容已解壓在旁邊，且含 Nano4 帳號）----
 *.tgz
 shared_for_classmates/*.zip
+
+# ---- 手動備份（git 本身就有版本紀錄）----
+*_before_*

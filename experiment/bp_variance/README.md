@@ -40,3 +40,5 @@ python plot_bp.py --csv-dir results --fig-dir ..\..\figures\bp_variance
 → `figures\bp_variance\bp_variance_vs_qubits.pdf` and `bp_variance_vs_L.pdf`; the slopes are written to `results\bp_slopes.txt`.
 
 `preview\`: a local sanity check (n ≤ 10, 100 samples), for preview only; the report uses the Nano4 results.
+
+`real_loss/`: the same QPA vs EQPA comparison, but for the gradient of the real GPT-2 training loss with respect to the circuit parameters (see `real_loss/README.md`). `real_loss/tools/plot_bp_loss.py` draws `bp_loss_vs_qubits.*`; running `plot_bp.py` with `--real-loss <path to bp_loss_results.csv>` adds it as panel (d) of `bp_variance_vs_qubits.*`.

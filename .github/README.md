@@ -12,7 +12,7 @@ Experiments fine-tune **GPT-2** and **Gemma-2-2B / gemma-2b** on **WikiText-2**;
 | `experiment/eqpa_test/` | Sweeps and ablations: `sharing_sweep/`, `rank_sweep/`, `L_sweep/`, `lr_warmup+cosine/`, `s_probe/`, `qpa_sharing/`. |
 | `experiment/qiskit_port/gpt2/` | **Qiskit** version of the main result (circuits run on Qiskit Aer with parameter-shift gradients), plus tools that compare Qiskit and TorchQuantum numerically. |
 | `experiment/mirror_tie_check/` | Mirror-tie / loss-floor diagnostics. |
-| `experiment/bp_variance/` | Barren plateaus: gradient variance vs. number of qubits and circuit depth (pure numpy, no GPU needed). |
+| `experiment/bp_variance/` | Barren plateaus: gradient variance vs. number of qubits and circuit depth (pure numpy, no GPU needed). `real_loss/` measures the variance of the real GPT-2 training-loss gradient with respect to the circuit parameters (needs the `v1/gpt2` environment and a GPU). |
 | `experiment/eqnn_tfim/` | Small equivariant-QNN experiments on the TFIM (has its own `requirements.txt`). |
 | `experiment/paper_reproduce/` | Reproduction of the QPA paper: `QPA_authors_original/` (the authors' code, unmodified) and `lora/charlie_gpt2_lora/` (GPT-2 LoRA baseline). |
 | `experiment/plot_scripts/`, `tools/` | Plotting-only scripts (no training). |

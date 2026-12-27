@@ -1,3 +1,5 @@
+real loss qpa : log2 Var slope = -0.034; Var(n=5) = 9.787e-01, Var(n=14) = 2.485e-01
+real loss eqpa: log2 Var slope = -0.175; Var(n=5) = 2.894e-02, Var(n=14) = 8.581e-03
 vs n  obs=zz   L=2n qpa : log2 Var slope (n>=6) = -1.033  (Var x 0.489 per qubit); Var(n=14) = 4.312e-05
 vs n  obs=zz   L=2n eqpa: log2 Var slope (n>=6) = -0.220  (Var x 0.859 per qubit); Var(n=14) = 8.766e-03
 vs n  obs=zz   L=8  qpa : log2 Var slope (n>=6) = -0.172  (Var x 0.887 per qubit); Var(n=14) = 5.396e-03

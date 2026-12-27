@@ -54,6 +54,7 @@ def main():
     ap.add_argument("--fig-dir", default="figures")
     ap.add_argument("--tag", default="")
     ap.add_argument("--obs", default="zz,rand,readout", help="panels to draw")
+    ap.add_argument("--real-loss", default="", help="2026-12-27: bp_loss_results.csv from real_loss/; adds panel (d)")
     a = ap.parse_args()
     global OBSSEL
     OBSSEL = tuple(a.obs.split(","))
@@ -66,8 +67,30 @@ def main():
     data = {d: load(p) for d, p in dfiles.items() if os.path.exists(p)}
     if data:
         obsl = obs_present(list(data.values()))
-        fig, axs = plt.subplots(1, len(obsl), figsize=(3.5 * len(obsl), 2.9), squeeze=False)
+        npan = len(obsl) + (1 if a.real_loss else 0)
+        if a.real_loss:   # 4 panels across the page: larger fonts so they stay readable
+            plt.rcParams.update({"font.size": 11, "axes.titlesize": 11, "legend.fontsize": 8.5})
+        fig, axs = plt.subplots(1, npan, figsize=(3.5 * npan, 2.9), squeeze=False)
         axs = axs[0]
+        if a.real_loss:   # panel (d): Var of dL/dtheta of the real GPT-2 loss (theta + MLP redrawn), L = 8
+            with open(a.real_loss) as fh:
+                rl = [r for r in csv.DictReader(fh) if r["redraw"] == "all"]
+            ax = axs[-1]
+            for m in ("qpa", "eqpa"):
+                r = sorted([x for x in rl if x["method"] == m], key=lambda x: int(x["n_qubit"]))
+                ns = [int(x["n_qubit"]) for x in r]; vs = np.array([float(x["var_mean"]) for x in r])
+                lo = np.array([float(x["var_mean_lo"]) for x in r]); hi = np.array([float(x["var_mean_hi"]) for x in r])
+                ax.errorbar(ns, vs, yerr=[np.clip(vs - lo, 0, None), np.clip(hi - vs, 0, None)], color=COL[m],
+                            ls="--", marker="s", mfc="none", ms=3.5, lw=1.2, capsize=1.5, label=f"{NAME[m]}, $L=8$")
+                lines.append(f"real loss {m:4s}: log2 Var slope = {slope(ns, vs):+.3f}; Var(n={ns[0]}) = {vs[0]:.3e}, Var(n={ns[-1]}) = {vs[-1]:.3e}")
+            ax.set_yscale("log")
+            ax.set_xlabel("number of qubits $n$")
+            ax.set_ylabel(r"$\overline{\mathrm{Var}}_{\theta,\mathrm{MLP}}[\partial_k \mathcal{L}]$")
+            ax.set_title(r"real GPT-2 loss $\mathcal{L}$")
+            ax.set_xlim(1.5, 14.5)
+            ax.set_ylim(4e-3, 40)
+            ax.grid(alpha=0.3, which="both", lw=0.4)
+            ax.legend(loc="upper right", frameon=False)
         for ax, obs in zip(axs, obsl):
             nall = []
             for d, ls, mk, mfc in (("2n", "-", "o", None), ("8", "--", "s", "none")):
@@ -95,6 +118,9 @@ def main():
             ax.set_title(OBS[obs])
             ax.grid(alpha=0.3, which="both", lw=0.4)
         axs[0].legend(loc="lower left", frameon=False)
+        if a.real_loss:
+            for ax in axs:
+                ax.set_xticks([2, 6, 10, 14])
         fig.tight_layout()
         for ext in ("pdf", "png"):
             fig.savefig(os.path.join(a.fig_dir, f"bp_variance_vs_qubits{a.tag}.{ext}"), dpi=200)
