@@ -6,7 +6,7 @@ All other settings (peak LR 1e-5, epochs, dropout, batch, seed, circuit, MLP) ar
 
 ## Source of the LR schedule (Ian's code)
 
-Both `classmate_ian\20261123-Ian\experiments.py` and `20261125-Ian\experiments.py` have
+Both `From IAN\20261123-Ian\experiments.py` (at the repository root) and `20261125-Ian\experiments.py` have
 `--lr-schedule {linear,cosine}` (default linear) and `--warmup-ratio` (default CPT 0.03, IFT 0.10),
 with `COSINE_WARMUP_RATIOS = {'cpt': 0.03, 'ift': 0.10}`. The formula (Block 11 of the 20261125 version):
 warm-up steps = max(1, round(ratio × total_steps)); the LR rises linearly to the peak, then decays to 0 as 0.5·(1+cos(π·progress)).

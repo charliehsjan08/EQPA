@@ -16,7 +16,7 @@ Experiments fine-tune **GPT-2** and **Gemma-2-2B / gemma-2b** on **WikiText-2**;
 | `experiment/eqnn_tfim/` | Small equivariant-QNN experiments on the TFIM (has its own `requirements.txt`). |
 | `experiment/paper_reproduce/` | Reproduction of the QPA paper: `QPA_authors_original/` (the authors' code, unmodified) and `lora/charlie_gpt2_lora/` (GPT-2 LoRA baseline). |
 | `experiment/plot_scripts/`, `tools/` | Plotting-only scripts (no training). |
-| `experiment/classmate_ian/` | Code by our teammate Ian, kept as is. |
+| `From IAN/` | Everything from our teammate Ian, kept as is: his LoRA / MLP-sharing experiment code (`20261123-Ian` … `20261204-Ian`) and his QPA reproduction (`20261111-Ian`). |
 | `results/` | Numerical results of each experiment (CSV, logs, summary JSON). |
 | `figures/` | Figures used in the report (PNG / PDF). |
 | `20261205_eqpa_result/` | Consolidated results: `result.md` (all numbers), `data/eqpa_results_summary.json`, and `data/runs_json/` (summary, epoch metrics and config of all 264 runs). See that folder's `README.md` for the figure mapping. |
@@ -55,4 +55,4 @@ All training was run on NCHC **Nano4** (Slurm, H200 GPUs). Tested versions:
 ## Credits
 
 - `experiment/paper_reproduce/QPA_authors_original/`: original code by the QPA authors (`CYLphysics/QPA` @ `f98604f`); please follow the license of the original repository.
-- The MLP sharing mapper idea comes from our teammate Ian (`experiment/classmate_ian/`).
+- The MLP sharing mapper idea comes from our teammate Ian (`From IAN/`).
