@@ -1,8 +1,5 @@
 # EQPA：Equivariant Quantum Parameter Adaptation
 
-這個 repo 收錄期末專題（量子資訊與計算導論）的**程式碼與實驗結果**，目的是讓別人可以自己重跑、復現報告裡的數字和圖。
-報告、筆記和論文 PDF 不在這裡。
-
 **EQPA** 是把 QPA（用 parameterized quantum circuit 產生 LoRA 權重的 parameter-efficient fine-tuning 方法）的 circuit 換成具有對稱性的 E1 ansatz（|+⟩ⁿ 初始態，L × [RZZ chain → RX]），再加上 MLP sharing mapper。
 實驗在 **GPT-2** 和 **Gemma-2-2B / gemma-2b** 上用 **WikiText-2** 做 fine-tuning，指標是 test perplexity（PPL）。
 
