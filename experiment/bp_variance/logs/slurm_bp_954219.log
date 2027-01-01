@@ -1,3 +1,0 @@
-numpy 1.26.4
-FD check qpa: max |adjoint - FD| = 1.43e-10
-FD check eqpa: max |adjoint - FD| = 3.25e-10

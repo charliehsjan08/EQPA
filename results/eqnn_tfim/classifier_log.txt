@@ -1,6 +1,0 @@
- eqnn seed=0  final loss=0.151  train acc=1.00  test acc=0.98
- eqnn seed=1  final loss=0.160  train acc=1.00  test acc=0.98
- eqnn seed=2  final loss=0.141  train acc=1.00  test acc=1.00
-  hea seed=0  final loss=0.130  train acc=1.00  test acc=0.98
-  hea seed=1  final loss=0.124  train acc=1.00  test acc=0.98
-  hea seed=2  final loss=0.124  train acc=1.00  test acc=0.98

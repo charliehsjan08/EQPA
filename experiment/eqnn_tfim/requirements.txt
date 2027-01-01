@@ -1,5 +1,0 @@
-pennylane>=0.40      # tested with 0.45.1
-pennylane-lightning  # fast simulator with adjoint differentiation
-numpy
-scipy
-matplotlib
