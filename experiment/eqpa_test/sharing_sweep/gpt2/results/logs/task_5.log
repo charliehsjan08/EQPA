@@ -1,3 +1,0 @@
-run.py: {"method": "eqpa_v2", "rank": 4, "chunk": 8192, "sharing": 0.0, "depth": 8, "out": "outputs/eqpa_v2_s0_n8192", "resume": false}
-outputs/eqpa_v2_s0_n8192 is already complete; nothing to do.
-FINAL eqpa_v2_s0_n8192 | test loss 0.448497 | test perplexity 1.565957
